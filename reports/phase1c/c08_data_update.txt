@@ -1,0 +1,15 @@
+PASS	step 1	start with valid JSON, query product	status=200 pid=20604
+PASS	step 3	record original voltage	voltage=3.6 V cache-control=no-store
+PASS	step 5	same URL after editing voltage to 3.75	status=200 voltage=3.75 V
+PASS	step 7	server PID unchanged	pid before=20604 after=20604
+PASS	step 7.1	other product unaffected	04159 voltage=3.60 V
+PASS	step 9	invalid JSON -> 503	status=503
+PASS	step 9.1	503: no stale/other product data, no leak	voltage_field=None cache-control=no-store
+PASS	step 9.2	503 on other product, zh-TW text	status=503
+PASS	step 9.3	duplicate key data -> 503	status=503
+PASS	step 11	valid JSON restored -> 200 automatically	status=200 voltage=3.75 V
+PASS	step 12	no restart needed (PID unchanged)	pid=20604
+PASS	step 12.1	headers no-store / no cookie	cache-control=no-store
+PASS	step 12.2	product URL unchanged, no QR regeneration	all requests used /FIA01/9875513-04158; output/qr not touched
+PASS	step 13	fixture restored to original -> 3.6 V	voltage=3.6 V
+RESULT: ALL PASS

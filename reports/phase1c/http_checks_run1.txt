@@ -1,0 +1,58 @@
+SAMPLE RESPONSE HEADERS /FIA01/9875513-04158: {"date": "Fri, 27 Nov 2026 09:52:30 GMT", "server": "uvicorn", "cache-control": "no-store", "x-robots-tag": "noindex, nofollow", "x-content-type-options": "nosniff", "referrer-policy": "no-referrer", "content-length": "1683", "content-type": "text/html; charset=utf-8"}
+PASS	C-04	/FIA01/9875513-04158	status=200 got=('FIA01', '9875513-04158', '2026-11-30', '3.6 V', 'UL Information not yet available') other_product_dates=[]
+PASS	C-04	/FIA01/9875513-04159	status=200 got=('FIA01', '9875513-04159', '2026-12-01', '3.60 V', 'UL Information not yet available') other_product_dates=[]
+PASS	C-04	/FIA01/9875513-04160	status=200 got=('FIA01', '9875513-04160', '2026-12-02', '3.8 V', 'UL Information not yet available') other_product_dates=[]
+PASS	C-04	/FIA01/9875513-04161	status=200 got=('FIA01', '9875513-04161', '2026-12-03', '12.8 V', 'UL Information not yet available') other_product_dates=[]
+PASS	C-04	/FIA01/9875513-04162	status=200 got=('FIA01', '9875513-04162', '2026-12-04', '48 V', 'UL Information not yet available') other_product_dates=[]
+PASS	C-04	/static/css/label.css	status=200 type=text/css; charset=utf-8
+PASS	C-04	Host: localhost:8000 (QR URL)	status=200
+PASS	C-05	/FIA01/9875513-04158	status=200 lang=en ul=UL Information not yet available ctype=text/html; charset=utf-8
+PASS	C-05	/FIA01/9875513-04158?lang=en	status=200 lang=en ul=UL Information not yet available ctype=text/html; charset=utf-8
+PASS	C-05	/FIA01/9875513-04158?lang=zh-TW	status=200 lang=zh-TW ul=UL 資訊尚未提供 ctype=text/html; charset=utf-8
+PASS	C-05	/FIA01/9875513-04158?lang=invalid	status=200 lang=en ul=UL Information not yet available ctype=text/html; charset=utf-8
+PASS	C-07	unknown S/N: GET /FIA01/0000000-00000	status=404
+PASS	C-07	unknown Type: GET /FIA99/9875513-04158	status=404
+PASS	C-07	Type/SN combination: GET /TEST02/9875513-04158	status=404
+PASS	C-07	invalid path: GET /a/b/c	status=404
+PASS	C-07	invalid chars: GET /FIA01/%3Cscript%3E	status=404
+PASS	C-07	404 zh-TW: GET /FIA01/0000000-00000?lang=zh-TW	status=404
+PASS	C-07	method POST: POST /FIA01/9875513-04158	status=405
+PASS	C-07	method DELETE: DELETE /FIA01/9875513-04158	status=405
+PASS	C-07	method PUT zh-TW: PUT /FIA01/9875513-04158?lang=zh-TW	status=405
+PASS	C-10	GET /	status=404
+PASS	C-10	GET /data/products.json	status=404
+PASS	C-10	GET /products.json	status=404
+PASS	C-10	GET /docs	status=404
+PASS	C-10	GET /redoc	status=404
+PASS	C-10	GET /openapi.json	status=404
+PASS	C-10	GET /docs/oauth2-redirect	status=404
+PASS	C-10	GET /data	status=404
+PASS	C-10	GET /admin	status=404
+PASS	C-10	GET /api	status=404
+PASS	C-10	GET /api/v1/labels/FIA01/9875513-04158	status=404
+PASS	C-10	GET /debug	status=404
+FAIL	C-10	GET /static	status=307
+PASS	C-10	GET /static/	status=404
+PASS	C-10	GET /static/../data/products.json	status=404
+PASS	C-10	GET /static/%2e%2e/data/products.json	status=404
+PASS	C-10	GET /static/..%2fdata/products.json	status=404
+PASS	C-10	GET /static/%2e%2e%2fdata%2fproducts.json	status=404
+PASS	C-10	GET /static/%252e%252e/data/products.json	status=404
+PASS	C-10	GET /static/..%5cdata%5cproducts.json	status=404
+PASS	C-10	GET /static/..%5c..%5cdata%5cproducts.json	status=404
+PASS	C-10	GET /static/css/../../../data/products.json	status=404
+PASS	C-10	GET /static/css/%2e%2e/%2e%2e/%2e%2e/data/products.json	status=404
+PASS	C-10	GET /FIA01/9875513-04158/../../data/products.json	status=404
+PASS	C-10	GET /FIA01/..%2fdata%2fproducts.json	status=404
+PASS	C-10	GET /%2e%2e/data/products.json	status=404
+PASS	C-10	GET /app/main.py	status=404
+PASS	C-10	GET /static/../app/main.py	status=404
+PASS	C-10	GET /static/..\..\data\products.json	status=404
+PASS	C-10	GET /.venv/pyvenv.cfg	status=404
+PASS	C-10	GET /README.md	status=404
+PASS	C-10	GET /requirements.txt	status=404
+PASS	C-10	headers /FIA01/9875513-04158	status=200 mismatched={} set-cookie=False
+PASS	C-10	headers /FIA01/0000000-00000	status=404 mismatched={} set-cookie=False
+PASS	C-10	headers /static/css/label.css	status=200 mismatched={} set-cookie=False
+PASS	C-10	headers /docs	status=404 mismatched={} set-cookie=False
+TOTAL 56 checks, 55 PASS, 1 FAIL

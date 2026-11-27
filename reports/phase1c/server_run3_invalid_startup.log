@@ -1,0 +1,15 @@
+INFO:     Started server process [54716]
+INFO:     Waiting for application startup.
+FIA01 startup aborted: invalid JSON in C:\Users\Water\AppData\Local\Temp\claude\86ed9f054fff3252\ae1231ea-b226-4ae6-81cd-467bb90071df\scratchpad\fixture_c08\invalid.json: Expecting ',' delimiter: line 1 column 20 (char 19)
+ERROR:    Traceback (most recent call last):
+  File "D:\lewis_ProJ\FIA01\.venv\Lib\site-packages\starlette\routing.py", line 661, in lifespan
+    async with self.lifespan_context(app) as maybe_state:
+               ~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Water\AppData\Local\Programs\Python\Python314\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\lewis_ProJ\FIA01\app\main.py", line 46, in lifespan
+    raise RuntimeError(f"FIA01 startup aborted: label data is unusable: {exc}") from None
+RuntimeError: FIA01 startup aborted: label data is unusable: invalid JSON in C:\Users\Water\AppData\Local\Temp\claude\86ed9f054fff3252\ae1231ea-b226-4ae6-81cd-467bb90071df\scratchpad\fixture_c08\invalid.json: Expecting ',' delimiter: line 1 column 20 (char 19)
+
+ERROR:    Application startup failed. Exiting.
