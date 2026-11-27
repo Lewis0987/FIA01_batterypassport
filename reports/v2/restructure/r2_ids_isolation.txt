@@ -1,0 +1,12 @@
+v2/tests/test_version_isolation.py::test_config_paths_are_separate
+v2/tests/test_version_isolation.py::test_default_data_files
+v2/tests/test_version_isolation.py::test_each_version_reads_own_fixture_in_same_process
+v2/tests/test_version_isolation.py::test_modules_and_apps_are_distinct
+v2/tests/test_version_isolation.py::test_official_demo_files_untouched_by_isolation_tests
+v2/tests/test_version_isolation.py::test_static_mounts_point_to_own_directory
+v2/tests/test_version_isolation.py::test_v1_env_does_not_affect_v2
+v2/tests/test_version_isolation.py::test_v1_update_and_failure_do_not_affect_v2
+v2/tests/test_version_isolation.py::test_v2_app_package_files_live_under_v2
+v2/tests/test_version_isolation.py::test_v2_env_does_not_affect_v1
+v2/tests/test_version_isolation.py::test_v2_templates_come_from_v2_config
+v2/tests/test_version_isolation.py::test_v2_update_and_failure_do_not_affect_v1

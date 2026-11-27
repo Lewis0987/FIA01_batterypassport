@@ -1,0 +1,102 @@
+=== HEAD:app/main.py -> v1/app/main.py
+--- HEAD:app/main.py
++++ v1/app/main.py
+@@ -14,9 +14,9 @@
+ from fastapi.templating import Jinja2Templates
+ from starlette.exceptions import HTTPException as StarletteHTTPException
+ 
+-from app import config, i18n
+-from app.models import is_valid_identifier
+-from app.repository import DataUnavailableError, JsonLabelRepository
++from . import config, i18n
++from .models import is_valid_identifier
++from .repository import DataUnavailableError, JsonLabelRepository
+ 
+ logger = logging.getLogger("fia01")
+ 
+=== HEAD:app/repository.py -> v1/app/repository.py
+--- HEAD:app/repository.py
++++ v1/app/repository.py
+@@ -10,7 +10,7 @@
+ 
+ from pydantic import ValidationError
+ 
+-from app.models import Label
++from .models import Label
+ 
+ 
+ class DataUnavailableError(Exception):
+=== HEAD:tests/conftest.py -> v1/tests/conftest.py
+--- HEAD:tests/conftest.py
++++ v1/tests/conftest.py
+@@ -5,7 +5,7 @@
+ import pytest
+ from fastapi.testclient import TestClient
+ 
+-from app.main import create_app
++from v1.app.main import create_app
+ 
+ PROJECT_ROOT = Path(__file__).resolve().parent.parent
+ DEMO_DATA_FILE = PROJECT_ROOT / "data" / "products.json"
+=== HEAD:tests/test_data.py -> v1/tests/test_data.py
+--- HEAD:tests/test_data.py
++++ v1/tests/test_data.py
+@@ -5,8 +5,8 @@
+ 
+ import pytest
+ 
+-from app.repository import DataUnavailableError, JsonLabelRepository
+-from tests.conftest import DEMO_DATA_FILE, make_record, write_json
++from v1.app.repository import DataUnavailableError, JsonLabelRepository
++from v1.tests.conftest import DEMO_DATA_FILE, make_record, write_json
+ 
+ 
+ def load(tmp_path: Path, data):
+=== HEAD:tests/test_routes.py -> v1/tests/test_routes.py
+--- HEAD:tests/test_routes.py
++++ v1/tests/test_routes.py
+@@ -9,9 +9,9 @@
+ import pytest
+ from fastapi.testclient import TestClient
+ 
+-from app.main import create_app
+-from app.repository import JsonLabelRepository
+-from tests.conftest import DEMO_DATA_FILE, fixture_records, make_record, write_json
++from v1.app.main import create_app
++from v1.app.repository import JsonLabelRepository
++from v1.tests.conftest import DEMO_DATA_FILE, fixture_records, make_record, write_json
+ 
+ DEMO_RECORDS = json.loads(DEMO_DATA_FILE.read_text(encoding="utf-8"))
+ LEAK_MARKERS = ("Traceback", "DataUnavailableError", "products.json", 'File "', "record #", ".py")
+=== HEAD:tests/test_qr.py -> v1/tests/test_qr.py
+--- HEAD:tests/test_qr.py
++++ v1/tests/test_qr.py
+@@ -10,8 +10,8 @@
+ import zxingcpp
+ from PIL import Image
+ 
+-from app.models import is_valid_identifier as model_is_valid
+-from tests.svg_qr import (
++from v1.app.models import is_valid_identifier as model_is_valid
++from v1.tests.svg_qr import (
+     UnsupportedSvgError,
+     matrix_to_image,
+     parse_segno_svg,
+@@ -20,7 +20,7 @@
+ from tools import gen_qr
+ 
+ PROJECT_ROOT = Path(__file__).resolve().parent.parent
+-GEN_QR = PROJECT_ROOT / "tools" / "gen_qr.py"
++GEN_QR = PROJECT_ROOT.parent / "tools" / "gen_qr.py"
+ EXPECTED = "http://localhost:8000/FIA01/9875513-04158"
+ 
+ 
+=== HEAD:pytest.ini -> pytest.ini
+--- HEAD:pytest.ini
++++ pytest.ini
+@@ -1,4 +1,4 @@
+ [pytest]
+-testpaths = tests
++testpaths = v1/tests
+ pythonpath = .
+ addopts = -p no:cacheprovider

@@ -1,0 +1,52 @@
+[
+    {
+        "product_sn": "9875513-04158",
+        "product_type": "FIA01",
+        "label_date": "2026-11-30",
+        "voltage": "3.6",
+        "voltage_unit": "V",
+        "ul_status": "not_provided",
+        "ul_number": null,
+        "ul_info": null
+    },
+    {
+        "product_sn": "9875513-04159",
+        "product_type": "FIA01",
+        "label_date": "2026-12-01",
+        "voltage": "3.60",
+        "voltage_unit": "V",
+        "ul_status": "not_provided",
+        "ul_number": null,
+        "ul_info": null
+    },
+    {
+        "product_sn": "9875513-04160",
+        "product_type": "FIA01",
+        "label_date": "2026-12-02",
+        "voltage": "3.8",
+        "voltage_unit": "V",
+        "ul_status": "not_provided",
+        "ul_number": null,
+        "ul_info": null
+    },
+    {
+        "product_sn": "9875513-04161",
+        "product_type": "FIA01",
+        "label_date": "2026-12-03",
+        "voltage": "12.8",
+        "voltage_unit": "V",
+        "ul_status": "not_provided",
+        "ul_number": null,
+        "ul_info": null
+    },
+    {
+        "product_sn": "9875513-04162",
+        "product_type": "FIA01",
+        "label_date": "2026-12-04",
+        "voltage": "48",
+        "voltage_unit": "V",
+        "ul_status": "not_provided",
+        "ul_number": null,
+        "ul_info": null
+    }
+]

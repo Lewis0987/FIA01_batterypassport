@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% block title %}{{ label.product_type }} {{ label.product_sn }}{% endblock %}
+{% block content %}
+<section class="ident">
+  <dl>
+    <div class="ident-row">
+      <dt>{{ t.product_type }}</dt>
+      <dd data-field="product_type">{{ label.product_type }}</dd>
+    </div>
+    <div class="ident-row">
+      <dt>{{ t.product_sn }}</dt>
+      <dd data-field="product_sn">{{ label.product_sn }}</dd>
+    </div>
+  </dl>
+</section>
+
+<section class="field">
+  <h2>{{ t.label_date }}</h2>
+  <p class="value" data-field="label_date">{{ label.label_date.isoformat() }}</p>
+</section>
+
+<section class="field">
+  <h2>{{ t.voltage }}</h2>
+  <p class="value" data-field="voltage">{{ label.voltage }} {{ label.voltage_unit }}</p>
+</section>
+
+<section class="field">
+  <h2>{{ t.ul_information }}</h2>
+  {% if label.ul_status == "not_provided" %}
+  <p class="value value-muted" data-field="ul_information">{{ t.ul_not_provided }}</p>
+  {% endif %}
+</section>
+{% endblock %}

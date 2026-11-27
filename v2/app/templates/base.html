@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="{{ lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>{% block title %}{{ t.subtitle }}{% endblock %} · {{ t.brand }}</title>
+  <link rel="stylesheet" href="/static/css/label.css">
+</head>
+<body>
+  <main class="card">
+    <header class="card-header">
+      <div class="brand-row">
+        <div>
+          <div class="brand">{{ t.brand }}</div>
+          <div class="subtitle">{{ t.subtitle }}</div>
+        </div>
+        <nav class="lang" aria-label="{{ t.lang_switch }}">
+          <a href="?lang=zh-TW"{% if lang == "zh-TW" %} aria-current="true"{% endif %}>中文</a>
+          <span aria-hidden="true">|</span>
+          <a href="?lang=en"{% if lang == "en" %} aria-current="true"{% endif %}>EN</a>
+        </nav>
+      </div>
+    </header>
+
+    <p class="demo-notice">{{ t.demo_notice }}</p>
+
+    {% block content %}{% endblock %}
+
+    <footer class="card-footer">
+      <div class="brand small">{{ t.brand }}</div>
+      <div>{{ t.footer }}</div>
+    </footer>
+  </main>
+</body>
+</html>

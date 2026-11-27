@@ -1,0 +1,8 @@
+--- HEAD:pytest.ini
++++ pytest.ini
+@@ -1,4 +1,4 @@
+ [pytest]
+-testpaths = tests
++testpaths = v1/tests v2/tests
+ pythonpath = .
+ addopts = -p no:cacheprovider

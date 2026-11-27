@@ -1,0 +1,85 @@
+diff -ru -x __pycache__ v1/app/config.py v2/app/config.py
+--- v1/app/config.py	2026-11-27 17:34:43.321510100 +0800
++++ v2/app/config.py	2026-11-28 01:43:56.423358900 +0800
+@@ -13,10 +13,10 @@
+ STATIC_DIR = APP_DIR / "static"
+ 
+ DEFAULT_DATA_FILE = PROJECT_ROOT / "data" / "products.json"
+-DATA_FILE_ENV = "FIA01_DATA_FILE"
++DATA_FILE_ENV = "FIA01_V2_DATA_FILE"
+ 
+ 
+ def data_file() -> Path:
+-    """Data file path: FIA01_DATA_FILE env var, else data/products.json."""
++    """Data file path: FIA01_V2_DATA_FILE env var, else v2/data/products.json."""
+     value = os.environ.get(DATA_FILE_ENV, "").strip()
+     return Path(value) if value else DEFAULT_DATA_FILE
+diff -ru -x __pycache__ v1/app/main.py v2/app/main.py
+--- v1/app/main.py	2026-11-28 01:33:47.541663200 +0800
++++ v2/app/main.py	2026-11-28 01:43:56.442810400 +0800
+@@ -18,7 +18,7 @@
+ from .models import is_valid_identifier
+ from .repository import DataUnavailableError, JsonLabelRepository
+ 
+-logger = logging.getLogger("fia01")
++logger = logging.getLogger("fia01.v2")
+ 
+ SECURITY_HEADERS = {
+     # Phones must always fetch current data (same QR, updated data).
+diff -ru -x __pycache__ v1/tests/conftest.py v2/tests/conftest.py
+--- v1/tests/conftest.py	2026-11-28 01:33:47.980955500 +0800
++++ v2/tests/conftest.py	2026-11-28 01:43:56.464651800 +0800
+@@ -5,7 +5,7 @@
+ import pytest
+ from fastapi.testclient import TestClient
+ 
+-from v1.app.main import create_app
++from v2.app.main import create_app
+ 
+ PROJECT_ROOT = Path(__file__).resolve().parent.parent
+ DEMO_DATA_FILE = PROJECT_ROOT / "data" / "products.json"
+diff -ru -x __pycache__ v1/tests/test_data.py v2/tests/test_data.py
+--- v1/tests/test_data.py	2026-11-28 01:33:48.167330900 +0800
++++ v2/tests/test_data.py	2026-11-28 01:43:56.465678800 +0800
+@@ -5,8 +5,8 @@
+ 
+ import pytest
+ 
+-from v1.app.repository import DataUnavailableError, JsonLabelRepository
+-from v1.tests.conftest import DEMO_DATA_FILE, make_record, write_json
++from v2.app.repository import DataUnavailableError, JsonLabelRepository
++from v2.tests.conftest import DEMO_DATA_FILE, make_record, write_json
+ 
+ 
+ def load(tmp_path: Path, data):
+diff -ru -x __pycache__ v1/tests/test_qr.py v2/tests/test_qr.py
+--- v1/tests/test_qr.py	2026-11-28 01:33:48.607561300 +0800
++++ v2/tests/test_qr.py	2026-11-28 01:43:56.468666400 +0800
+@@ -10,8 +10,8 @@
+ import zxingcpp
+ from PIL import Image
+ 
+-from v1.app.models import is_valid_identifier as model_is_valid
+-from v1.tests.svg_qr import (
++from v2.app.models import is_valid_identifier as model_is_valid
++from v2.tests.svg_qr import (
+     UnsupportedSvgError,
+     matrix_to_image,
+     parse_segno_svg,
+diff -ru -x __pycache__ v1/tests/test_routes.py v2/tests/test_routes.py
+--- v1/tests/test_routes.py	2026-11-28 01:33:48.277983700 +0800
++++ v2/tests/test_routes.py	2026-11-28 01:43:56.467666700 +0800
+@@ -9,9 +9,9 @@
+ import pytest
+ from fastapi.testclient import TestClient
+ 
+-from v1.app.main import create_app
+-from v1.app.repository import JsonLabelRepository
+-from v1.tests.conftest import DEMO_DATA_FILE, fixture_records, make_record, write_json
++from v2.app.main import create_app
++from v2.app.repository import JsonLabelRepository
++from v2.tests.conftest import DEMO_DATA_FILE, fixture_records, make_record, write_json
+ 
+ DEMO_RECORDS = json.loads(DEMO_DATA_FILE.read_text(encoding="utf-8"))
+ LEAK_MARKERS = ("Traceback", "DataUnavailableError", "products.json", 'File "', "record #", ".py")
+Only in v2/tests: test_version_isolation.py

@@ -1,0 +1,9 @@
+branch=feature/v2-demo
+head=11bcc2f25fa99d38dcef913c46e7920640854228
+subject=OR V1 Demo
+tags=v1.0-demo
+  develop         11bcc2f OR V1 Demo
+* feature/v2-demo 11bcc2f OR V1 Demo
+  main            11bcc2f OR V1 Demo
+porcelain_lines=1
+index_sha256=d44874c5c1901a9ab1eeaf0a07a1a68f67fd922d28f00ba8d04bea8a977896cd

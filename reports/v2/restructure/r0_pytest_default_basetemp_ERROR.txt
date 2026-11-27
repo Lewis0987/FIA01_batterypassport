@@ -1,0 +1,92 @@
+........................................................................ [ 36%]
+........................................................................ [ 72%]
+.......................................................                  [100%]Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "D:\lewis_ProJ\FIA01\.venv\Lib\site-packages\pytest\__main__.py", line 9, in <module>
+    raise SystemExit(_console_main())
+                     ~~~~~~~~~~~~~^^
+  File "D:\lewis_ProJ\FIA01\.venv\Lib\site-packages\_pytest\config\__init__.py", line 286, in _console_main
+    code = _main(prog=_get_prog_name(sys.argv))
+  File "D:\lewis_ProJ\FIA01\.venv\Lib\site-packages\_pytest\config\__init__.py", line 262, in _main
+    ret: ExitCode | int = config.hook.pytest_cmdline_main(config=config)
+                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "D:\lewis_ProJ\FIA01\.venv\Lib\site-packages\pluggy\_caller.py", line 197, in __call__
+    return self._hookexec(
+           ~~~~~~~~~~~~~~^
+        self.name, self._hookimpls.copy(), call_kwargs, firstresult
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\lewis_ProJ\FIA01\.venv\Lib\site-packages\pluggy\_manager.py", line 183, in _hookexec
+    return self._inner_hookexec(hook_name, methods, kwargs, firstresult)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\lewis_ProJ\FIA01\.venv\Lib\site-packages\pluggy\_execution.py", line 195, in _multicall
+    raise exception
+  File "D:\lewis_ProJ\FIA01\.venv\Lib\site-packages\pluggy\_execution.py", line 147, in _multicall
+    res = hook_impl.function(*args)
+  File "D:\lewis_ProJ\FIA01\.venv\Lib\site-packages\_pytest\main.py", line 380, in pytest_cmdline_main
+    return wrap_session(config, _main)
+  File "D:\lewis_ProJ\FIA01\.venv\Lib\site-packages\_pytest\main.py", line 368, in wrap_session
+    config.hook.pytest_sessionfinish(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        session=session, exitstatus=session.exitstatus
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\lewis_ProJ\FIA01\.venv\Lib\site-packages\pluggy\_caller.py", line 197, in __call__
+    return self._hookexec(
+           ~~~~~~~~~~~~~~^
+        self.name, self._hookimpls.copy(), call_kwargs, firstresult
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\lewis_ProJ\FIA01\.venv\Lib\site-packages\pluggy\_manager.py", line 183, in _hookexec
+    return self._inner_hookexec(hook_name, methods, kwargs, firstresult)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\lewis_ProJ\FIA01\.venv\Lib\site-packages\pluggy\_execution.py", line 195, in _multicall
+    raise exception
+  File "D:\lewis_ProJ\FIA01\.venv\Lib\site-packages\pluggy\_execution.py", line 167, in _multicall
+    teardown.throw(exception)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "D:\lewis_ProJ\FIA01\.venv\Lib\site-packages\_pytest\logging.py", line 901, in pytest_sessionfinish
+    return (yield)
+            ^^^^^
+  File "D:\lewis_ProJ\FIA01\.venv\Lib\site-packages\pluggy\_execution.py", line 167, in _multicall
+    teardown.throw(exception)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "D:\lewis_ProJ\FIA01\.venv\Lib\site-packages\_pytest\terminal.py", line 992, in pytest_sessionfinish
+    result = yield
+             ^^^^^
+  File "D:\lewis_ProJ\FIA01\.venv\Lib\site-packages\pluggy\_execution.py", line 167, in _multicall
+    teardown.throw(exception)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "D:\lewis_ProJ\FIA01\.venv\Lib\site-packages\_pytest\warnings.py", line 104, in pytest_sessionfinish
+    return (yield)
+            ^^^^^
+  File "D:\lewis_ProJ\FIA01\.venv\Lib\site-packages\pluggy\_execution.py", line 147, in _multicall
+    res = hook_impl.function(*args)
+  File "D:\lewis_ProJ\FIA01\.venv\Lib\site-packages\_pytest\tmpdir.py", line 378, in pytest_sessionfinish
+    tmp_path_factory._exit_stack.close()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Water\AppData\Local\Programs\Python\Python314\Lib\contextlib.py", line 627, in close
+    self.__exit__(None, None, None)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Water\AppData\Local\Programs\Python\Python314\Lib\contextlib.py", line 619, in __exit__
+    raise exc
+  File "C:\Users\Water\AppData\Local\Programs\Python\Python314\Lib\contextlib.py", line 604, in __exit__
+    if cb(*exc_details):
+       ~~^^^^^^^^^^^^^^
+  File "C:\Users\Water\AppData\Local\Programs\Python\Python314\Lib\contextlib.py", line 482, in _exit_wrapper
+    callback(*args, **kwds)
+    ~~~~~~~~^^^^^^^^^^^^^^^
+  File "D:\lewis_ProJ\FIA01\.venv\Lib\site-packages\_pytest\pathlib.py", line 415, in cleanup_numbered_dir
+    cleanup_dead_symlinks(root)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "D:\lewis_ProJ\FIA01\.venv\Lib\site-packages\_pytest\pathlib.py", line 401, in cleanup_dead_symlinks
+    left_dir.unlink()
+    ~~~~~~~~~~~~~~~^^
+  File "C:\Users\Water\AppData\Local\Programs\Python\Python314\Lib\pathlib\__init__.py", line 1042, in unlink
+    os.unlink(self)
+    ~~~~~~~~~^^^^^^
+PermissionError: [WinError 5] ¦s¨ú³Q©Ú¡C: 'C:\\Users\\Water\\AppData\\Local\\Temp\\pytest-of-Water\\pytest-current'
