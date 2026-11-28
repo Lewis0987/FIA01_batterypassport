@@ -1,0 +1,27 @@
+SAME	index_sha256
+SAME	index_mtime
+SAME	index_size
+SAME	index_lock_exists
+SAME	ls_files_s_sha256
+SAME	ls_files_s_count
+SAME	branch
+SAME	refs
+SAME	v1.0-demo^{commit}
+SAME	HEAD
+CHANGED	status_counts	pre={' M': 199, '??': 111}	post={' M': 199, '??': 120}
+SAME	diff_cached_lines
+SAME	diff_lines
+SAME	gitattributes_sha256
+SAME	config_list_sha256
+SAME	config_files_sha256
+SAME	restored199_list_sha256
+SAME	kept52_list_sha256
+SAME	evidence_count
+SAME	evidence_list_sha256
+SAME	file:ls_files_s.txt
+SAME	file:restored199_sha256.txt
+SAME	file:kept52_sha256.txt
+SAME	file:evidence_sha256.txt
+CHANGED	file:git_status.txt
+SAME	file:git_config_masked.txt
+SAME	file:diff_files.txt

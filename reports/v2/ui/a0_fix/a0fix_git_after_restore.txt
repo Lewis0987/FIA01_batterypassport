@@ -1,0 +1,506 @@
+## rev-parse
+af6fcd786e46a406fef111303e0b9f333886b329
+11bcc2f25fa99d38dcef913c46e7920640854228
+11bcc2f25fa99d38dcef913c46e7920640854228
+11bcc2f25fa99d38dcef913c46e7920640854228
+feature/v2-demo
+## index sha256
+d74a50a0f09241e3d056b0fe6b09a3c7745c2bb6f8c7583d2f2a7ad49dba17a6 *.git/index
+## diff --cached (expect empty)
+## diff --stat (tracked, normalized)
+## status
+ M README.md
+ M pytest.ini
+ M reports/v2/restructure/r0_snapshot/bodies/css.bin
+ M reports/v2/restructure/r0_snapshot/bodies/e404_combo.bin
+ M reports/v2/restructure/r0_snapshot/bodies/e404_data.bin
+ M reports/v2/restructure/r0_snapshot/bodies/e404_docs.bin
+ M reports/v2/restructure/r0_snapshot/bodies/e404_invalid_chars.bin
+ M reports/v2/restructure/r0_snapshot/bodies/e404_openapi.bin
+ M reports/v2/restructure/r0_snapshot/bodies/e404_path.bin
+ M reports/v2/restructure/r0_snapshot/bodies/e404_redoc.bin
+ M reports/v2/restructure/r0_snapshot/bodies/e404_root.bin
+ M reports/v2/restructure/r0_snapshot/bodies/e404_traversal.bin
+ M reports/v2/restructure/r0_snapshot/bodies/e404_unknown_sn.bin
+ M reports/v2/restructure/r0_snapshot/bodies/e404_unknown_sn_zhTW.bin
+ M reports/v2/restructure/r0_snapshot/bodies/e404_unknown_type.bin
+ M reports/v2/restructure/r0_snapshot/bodies/e405_delete.bin
+ M reports/v2/restructure/r0_snapshot/bodies/e405_post.bin
+ M reports/v2/restructure/r0_snapshot/bodies/e405_put_zhTW.bin
+ M reports/v2/restructure/r0_snapshot/bodies/e500_en.bin
+ M reports/v2/restructure/r0_snapshot/bodies/e500_zhTW.bin
+ M reports/v2/restructure/r0_snapshot/bodies/e503_en.bin
+ M reports/v2/restructure/r0_snapshot/bodies/e503_zhTW.bin
+ M reports/v2/restructure/r0_snapshot/bodies/label_9875513-04158_default.bin
+ M reports/v2/restructure/r0_snapshot/bodies/label_9875513-04158_en.bin
+ M reports/v2/restructure/r0_snapshot/bodies/label_9875513-04158_invalid.bin
+ M reports/v2/restructure/r0_snapshot/bodies/label_9875513-04158_zhTW.bin
+ M reports/v2/restructure/r0_snapshot/bodies/label_9875513-04159_default.bin
+ M reports/v2/restructure/r0_snapshot/bodies/label_9875513-04159_en.bin
+ M reports/v2/restructure/r0_snapshot/bodies/label_9875513-04159_invalid.bin
+ M reports/v2/restructure/r0_snapshot/bodies/label_9875513-04159_zhTW.bin
+ M reports/v2/restructure/r0_snapshot/bodies/label_9875513-04160_default.bin
+ M reports/v2/restructure/r0_snapshot/bodies/label_9875513-04160_en.bin
+ M reports/v2/restructure/r0_snapshot/bodies/label_9875513-04160_invalid.bin
+ M reports/v2/restructure/r0_snapshot/bodies/label_9875513-04160_zhTW.bin
+ M reports/v2/restructure/r0_snapshot/bodies/label_9875513-04161_default.bin
+ M reports/v2/restructure/r0_snapshot/bodies/label_9875513-04161_en.bin
+ M reports/v2/restructure/r0_snapshot/bodies/label_9875513-04161_invalid.bin
+ M reports/v2/restructure/r0_snapshot/bodies/label_9875513-04161_zhTW.bin
+ M reports/v2/restructure/r0_snapshot/bodies/label_9875513-04162_default.bin
+ M reports/v2/restructure/r0_snapshot/bodies/label_9875513-04162_en.bin
+ M reports/v2/restructure/r0_snapshot/bodies/label_9875513-04162_invalid.bin
+ M reports/v2/restructure/r0_snapshot/bodies/label_9875513-04162_zhTW.bin
+ M reports/v2/restructure/r0_snapshot/bodies/static_slash.bin
+ M reports/v2/restructure/r1_snapshot/bodies/css.bin
+ M reports/v2/restructure/r1_snapshot/bodies/e404_combo.bin
+ M reports/v2/restructure/r1_snapshot/bodies/e404_data.bin
+ M reports/v2/restructure/r1_snapshot/bodies/e404_docs.bin
+ M reports/v2/restructure/r1_snapshot/bodies/e404_invalid_chars.bin
+ M reports/v2/restructure/r1_snapshot/bodies/e404_openapi.bin
+ M reports/v2/restructure/r1_snapshot/bodies/e404_path.bin
+ M reports/v2/restructure/r1_snapshot/bodies/e404_redoc.bin
+ M reports/v2/restructure/r1_snapshot/bodies/e404_root.bin
+ M reports/v2/restructure/r1_snapshot/bodies/e404_traversal.bin
+ M reports/v2/restructure/r1_snapshot/bodies/e404_unknown_sn.bin
+ M reports/v2/restructure/r1_snapshot/bodies/e404_unknown_sn_zhTW.bin
+ M reports/v2/restructure/r1_snapshot/bodies/e404_unknown_type.bin
+ M reports/v2/restructure/r1_snapshot/bodies/e405_delete.bin
+ M reports/v2/restructure/r1_snapshot/bodies/e405_post.bin
+ M reports/v2/restructure/r1_snapshot/bodies/e405_put_zhTW.bin
+ M reports/v2/restructure/r1_snapshot/bodies/e500_en.bin
+ M reports/v2/restructure/r1_snapshot/bodies/e500_zhTW.bin
+ M reports/v2/restructure/r1_snapshot/bodies/e503_en.bin
+ M reports/v2/restructure/r1_snapshot/bodies/e503_zhTW.bin
+ M reports/v2/restructure/r1_snapshot/bodies/label_9875513-04158_default.bin
+ M reports/v2/restructure/r1_snapshot/bodies/label_9875513-04158_en.bin
+ M reports/v2/restructure/r1_snapshot/bodies/label_9875513-04158_invalid.bin
+ M reports/v2/restructure/r1_snapshot/bodies/label_9875513-04158_zhTW.bin
+ M reports/v2/restructure/r1_snapshot/bodies/label_9875513-04159_default.bin
+ M reports/v2/restructure/r1_snapshot/bodies/label_9875513-04159_en.bin
+ M reports/v2/restructure/r1_snapshot/bodies/label_9875513-04159_invalid.bin
+ M reports/v2/restructure/r1_snapshot/bodies/label_9875513-04159_zhTW.bin
+ M reports/v2/restructure/r1_snapshot/bodies/label_9875513-04160_default.bin
+ M reports/v2/restructure/r1_snapshot/bodies/label_9875513-04160_en.bin
+ M reports/v2/restructure/r1_snapshot/bodies/label_9875513-04160_invalid.bin
+ M reports/v2/restructure/r1_snapshot/bodies/label_9875513-04160_zhTW.bin
+ M reports/v2/restructure/r1_snapshot/bodies/label_9875513-04161_default.bin
+ M reports/v2/restructure/r1_snapshot/bodies/label_9875513-04161_en.bin
+ M reports/v2/restructure/r1_snapshot/bodies/label_9875513-04161_invalid.bin
+ M reports/v2/restructure/r1_snapshot/bodies/label_9875513-04161_zhTW.bin
+ M reports/v2/restructure/r1_snapshot/bodies/label_9875513-04162_default.bin
+ M reports/v2/restructure/r1_snapshot/bodies/label_9875513-04162_en.bin
+ M reports/v2/restructure/r1_snapshot/bodies/label_9875513-04162_invalid.bin
+ M reports/v2/restructure/r1_snapshot/bodies/label_9875513-04162_zhTW.bin
+ M reports/v2/restructure/r1_snapshot/bodies/static_slash.bin
+ M reports/v2/restructure/r2_snapshot_v1/bodies/css.bin
+ M reports/v2/restructure/r2_snapshot_v1/bodies/e404_combo.bin
+ M reports/v2/restructure/r2_snapshot_v1/bodies/e404_data.bin
+ M reports/v2/restructure/r2_snapshot_v1/bodies/e404_docs.bin
+ M reports/v2/restructure/r2_snapshot_v1/bodies/e404_invalid_chars.bin
+ M reports/v2/restructure/r2_snapshot_v1/bodies/e404_openapi.bin
+ M reports/v2/restructure/r2_snapshot_v1/bodies/e404_path.bin
+ M reports/v2/restructure/r2_snapshot_v1/bodies/e404_redoc.bin
+ M reports/v2/restructure/r2_snapshot_v1/bodies/e404_root.bin
+ M reports/v2/restructure/r2_snapshot_v1/bodies/e404_traversal.bin
+ M reports/v2/restructure/r2_snapshot_v1/bodies/e404_unknown_sn.bin
+ M reports/v2/restructure/r2_snapshot_v1/bodies/e404_unknown_sn_zhTW.bin
+ M reports/v2/restructure/r2_snapshot_v1/bodies/e404_unknown_type.bin
+ M reports/v2/restructure/r2_snapshot_v1/bodies/e405_delete.bin
+ M reports/v2/restructure/r2_snapshot_v1/bodies/e405_post.bin
+ M reports/v2/restructure/r2_snapshot_v1/bodies/e405_put_zhTW.bin
+ M reports/v2/restructure/r2_snapshot_v1/bodies/e500_en.bin
+ M reports/v2/restructure/r2_snapshot_v1/bodies/e500_zhTW.bin
+ M reports/v2/restructure/r2_snapshot_v1/bodies/e503_en.bin
+ M reports/v2/restructure/r2_snapshot_v1/bodies/e503_zhTW.bin
+ M reports/v2/restructure/r2_snapshot_v1/bodies/label_9875513-04158_default.bin
+ M reports/v2/restructure/r2_snapshot_v1/bodies/label_9875513-04158_en.bin
+ M reports/v2/restructure/r2_snapshot_v1/bodies/label_9875513-04158_invalid.bin
+ M reports/v2/restructure/r2_snapshot_v1/bodies/label_9875513-04158_zhTW.bin
+ M reports/v2/restructure/r2_snapshot_v1/bodies/label_9875513-04159_default.bin
+ M reports/v2/restructure/r2_snapshot_v1/bodies/label_9875513-04159_en.bin
+ M reports/v2/restructure/r2_snapshot_v1/bodies/label_9875513-04159_invalid.bin
+ M reports/v2/restructure/r2_snapshot_v1/bodies/label_9875513-04159_zhTW.bin
+ M reports/v2/restructure/r2_snapshot_v1/bodies/label_9875513-04160_default.bin
+ M reports/v2/restructure/r2_snapshot_v1/bodies/label_9875513-04160_en.bin
+ M reports/v2/restructure/r2_snapshot_v1/bodies/label_9875513-04160_invalid.bin
+ M reports/v2/restructure/r2_snapshot_v1/bodies/label_9875513-04160_zhTW.bin
+ M reports/v2/restructure/r2_snapshot_v1/bodies/label_9875513-04161_default.bin
+ M reports/v2/restructure/r2_snapshot_v1/bodies/label_9875513-04161_en.bin
+ M reports/v2/restructure/r2_snapshot_v1/bodies/label_9875513-04161_invalid.bin
+ M reports/v2/restructure/r2_snapshot_v1/bodies/label_9875513-04161_zhTW.bin
+ M reports/v2/restructure/r2_snapshot_v1/bodies/label_9875513-04162_default.bin
+ M reports/v2/restructure/r2_snapshot_v1/bodies/label_9875513-04162_en.bin
+ M reports/v2/restructure/r2_snapshot_v1/bodies/label_9875513-04162_invalid.bin
+ M reports/v2/restructure/r2_snapshot_v1/bodies/label_9875513-04162_zhTW.bin
+ M reports/v2/restructure/r2_snapshot_v1/bodies/static_slash.bin
+ M reports/v2/restructure/r2_snapshot_v2/bodies/css.bin
+ M reports/v2/restructure/r2_snapshot_v2/bodies/e404_combo.bin
+ M reports/v2/restructure/r2_snapshot_v2/bodies/e404_data.bin
+ M reports/v2/restructure/r2_snapshot_v2/bodies/e404_docs.bin
+ M reports/v2/restructure/r2_snapshot_v2/bodies/e404_invalid_chars.bin
+ M reports/v2/restructure/r2_snapshot_v2/bodies/e404_openapi.bin
+ M reports/v2/restructure/r2_snapshot_v2/bodies/e404_path.bin
+ M reports/v2/restructure/r2_snapshot_v2/bodies/e404_redoc.bin
+ M reports/v2/restructure/r2_snapshot_v2/bodies/e404_root.bin
+ M reports/v2/restructure/r2_snapshot_v2/bodies/e404_traversal.bin
+ M reports/v2/restructure/r2_snapshot_v2/bodies/e404_unknown_sn.bin
+ M reports/v2/restructure/r2_snapshot_v2/bodies/e404_unknown_sn_zhTW.bin
+ M reports/v2/restructure/r2_snapshot_v2/bodies/e404_unknown_type.bin
+ M reports/v2/restructure/r2_snapshot_v2/bodies/e405_delete.bin
+ M reports/v2/restructure/r2_snapshot_v2/bodies/e405_post.bin
+ M reports/v2/restructure/r2_snapshot_v2/bodies/e405_put_zhTW.bin
+ M reports/v2/restructure/r2_snapshot_v2/bodies/e500_en.bin
+ M reports/v2/restructure/r2_snapshot_v2/bodies/e500_zhTW.bin
+ M reports/v2/restructure/r2_snapshot_v2/bodies/e503_en.bin
+ M reports/v2/restructure/r2_snapshot_v2/bodies/e503_zhTW.bin
+ M reports/v2/restructure/r2_snapshot_v2/bodies/label_9875513-04158_default.bin
+ M reports/v2/restructure/r2_snapshot_v2/bodies/label_9875513-04158_en.bin
+ M reports/v2/restructure/r2_snapshot_v2/bodies/label_9875513-04158_invalid.bin
+ M reports/v2/restructure/r2_snapshot_v2/bodies/label_9875513-04158_zhTW.bin
+ M reports/v2/restructure/r2_snapshot_v2/bodies/label_9875513-04159_default.bin
+ M reports/v2/restructure/r2_snapshot_v2/bodies/label_9875513-04159_en.bin
+ M reports/v2/restructure/r2_snapshot_v2/bodies/label_9875513-04159_invalid.bin
+ M reports/v2/restructure/r2_snapshot_v2/bodies/label_9875513-04159_zhTW.bin
+ M reports/v2/restructure/r2_snapshot_v2/bodies/label_9875513-04160_default.bin
+ M reports/v2/restructure/r2_snapshot_v2/bodies/label_9875513-04160_en.bin
+ M reports/v2/restructure/r2_snapshot_v2/bodies/label_9875513-04160_invalid.bin
+ M reports/v2/restructure/r2_snapshot_v2/bodies/label_9875513-04160_zhTW.bin
+ M reports/v2/restructure/r2_snapshot_v2/bodies/label_9875513-04161_default.bin
+ M reports/v2/restructure/r2_snapshot_v2/bodies/label_9875513-04161_en.bin
+ M reports/v2/restructure/r2_snapshot_v2/bodies/label_9875513-04161_invalid.bin
+ M reports/v2/restructure/r2_snapshot_v2/bodies/label_9875513-04161_zhTW.bin
+ M reports/v2/restructure/r2_snapshot_v2/bodies/label_9875513-04162_default.bin
+ M reports/v2/restructure/r2_snapshot_v2/bodies/label_9875513-04162_en.bin
+ M reports/v2/restructure/r2_snapshot_v2/bodies/label_9875513-04162_invalid.bin
+ M reports/v2/restructure/r2_snapshot_v2/bodies/label_9875513-04162_zhTW.bin
+ M reports/v2/restructure/r2_snapshot_v2/bodies/static_slash.bin
+ M v1/app/__init__.py
+ M v1/app/config.py
+ M v1/app/i18n.py
+ M v1/app/main.py
+ M v1/app/models.py
+ M v1/app/repository.py
+ M v1/app/static/css/label.css
+ M v1/app/templates/base.html
+ M v1/app/templates/error.html
+ M v1/app/templates/label.html
+ M v1/data/products.json
+ M v1/tests/conftest.py
+ M v1/tests/svg_qr.py
+ M v1/tests/test_data.py
+ M v1/tests/test_qr.py
+ M v1/tests/test_routes.py
+ M v2/app/__init__.py
+ M v2/app/config.py
+ M v2/app/i18n.py
+ M v2/app/main.py
+ M v2/app/models.py
+ M v2/app/repository.py
+ M v2/app/static/css/label.css
+ M v2/app/templates/base.html
+ M v2/app/templates/error.html
+ M v2/app/templates/label.html
+ M v2/data/products.json
+ M v2/tests/conftest.py
+ M v2/tests/svg_qr.py
+ M v2/tests/test_data.py
+ M v2/tests/test_qr.py
+ M v2/tests/test_routes.py
+ M v2/tests/test_version_isolation.py
+?? .gitattributes
+?? reports/v2/ui/A0_BASELINE_STOP.md
+?? reports/v2/ui/a0_commit_fidelity.txt
+?? reports/v2/ui/a0_fix/a0fix_eol_inventory.tsv
+?? reports/v2/ui/a0_fix/a0fix_git_after_restore.txt
+?? reports/v2/ui/a0_fix/a0fix_restore_log.tsv
+?? reports/v2/ui/a0_fix/backup/a0fix_backup_zip_sha256.txt
+?? reports/v2/ui/a0_fix/backup/a0fix_worktree_before.zip
+?? reports/v2/ui/a0_fix/backup/a0fix_worktree_before_sha256.txt
+?? reports/v2/ui/a0_fix/inventory.json
+?? reports/v2/ui/a0_git.txt
+?? reports/v2/ui/a0_pip_check.txt
+?? reports/v2/ui/a0_pytest_all.txt
+?? reports/v2/ui/a0_pytest_v1.txt
+?? reports/v2/ui/a0_pytest_v2.txt
+?? reports/v2/ui/a0_sha256.txt
+## ls-files --eol summary
+      1 i/-text w/-text attr/-text reports/phase1c/screenshots/INVALID_cropped504_error404_en_390.png
+      1 i/-text w/-text attr/-text reports/phase1c/screenshots/INVALID_cropped504_error404_zhTW_390.png
+      1 i/-text w/-text attr/-text reports/phase1c/screenshots/INVALID_cropped504_label_04159_390.png
+      1 i/-text w/-text attr/-text reports/phase1c/screenshots/INVALID_cropped504_label_04162_390.png
+      1 i/-text w/-text attr/-text reports/phase1c/screenshots/INVALID_cropped504_label_default_390.png
+      1 i/-text w/-text attr/-text reports/phase1c/screenshots/INVALID_cropped504_label_en_360.png
+      1 i/-text w/-text attr/-text reports/phase1c/screenshots/INVALID_cropped504_label_en_390.png
+      1 i/-text w/-text attr/-text reports/phase1c/screenshots/INVALID_cropped504_label_invalidlang_390.png
+      1 i/-text w/-text attr/-text reports/phase1c/screenshots/INVALID_cropped504_label_zhTW_360.png
+      1 i/-text w/-text attr/-text reports/phase1c/screenshots/INVALID_cropped504_label_zhTW_390.png
+      1 i/-text w/-text attr/-text reports/phase1c/screenshots/INVALID_cropped504_qr_png_chrome.png
+      1 i/-text w/-text attr/-text reports/phase1c/screenshots/label_en_1280.png
+      1 i/-text w/-text attr/-text reports/phase1c/screenshots/label_en_1920.png
+      1 i/-text w/-text attr/-text reports/phase1c/screenshots/label_en_768.png
+      1 i/-text w/-text attr/-text reports/phase1c/screenshots/label_zhTW_1280.png
+      1 i/-text w/-text attr/-text reports/phase1c/screenshots/label_zhTW_1920.png
+      1 i/-text w/-text attr/-text reports/phase1c/screenshots/label_zhTW_768.png
+      1 i/-text w/-text attr/-text reports/phase1c/screenshots/qr_png_svg_chrome_side.png
+      1 i/-text w/-text attr/-text reports/phase1c/screenshots/qr_svg_chrome.png
+      1 i/-text w/-text attr/-text reports/phase1c/screenshots/qr_svg_edge.png
+      1 i/-text w/-text attr/-text reports/phase1c/screenshots/rwd_en_1280.png
+      1 i/-text w/-text attr/-text reports/phase1c/screenshots/rwd_en_1920.png
+      1 i/-text w/-text attr/-text reports/phase1c/screenshots/rwd_en_360.png
+      1 i/-text w/-text attr/-text reports/phase1c/screenshots/rwd_en_390.png
+      1 i/-text w/-text attr/-text reports/phase1c/screenshots/rwd_en_768.png
+      1 i/-text w/-text attr/-text reports/phase1c/screenshots/rwd_error404_en_390.png
+      1 i/-text w/-text attr/-text reports/phase1c/screenshots/rwd_error404_zhTW_390.png
+      1 i/-text w/-text attr/-text reports/phase1c/screenshots/rwd_error503_en_390.png
+      1 i/-text w/-text attr/-text reports/phase1c/screenshots/rwd_zhTW_1280.png
+      1 i/-text w/-text attr/-text reports/phase1c/screenshots/rwd_zhTW_1920.png
+      1 i/-text w/-text attr/-text reports/phase1c/screenshots/rwd_zhTW_360.png
+      1 i/-text w/-text attr/-text reports/phase1c/screenshots/rwd_zhTW_390.png
+      1 i/-text w/-text attr/-text reports/phase1c/screenshots/rwd_zhTW_768.png
+      1 i/lf w/crlf attr/ reports/phase1c/c08_data_update.txt
+      1 i/lf w/crlf attr/ reports/phase1c/http_checks_run1.txt
+      1 i/lf w/crlf attr/ reports/phase1c/pytest_final.txt
+      1 i/lf w/crlf attr/ reports/phase1c/pytest_pretest.txt
+      1 i/lf w/crlf attr/ reports/phase1c/server_run1.log
+      1 i/lf w/crlf attr/ reports/phase1c/server_run2_fixture.log
+      1 i/lf w/crlf attr/ reports/phase1c/server_run3_invalid_startup.log
+      1 i/lf w/crlf attr/ reports/phase1d/pip_check.txt
+      1 i/lf w/crlf attr/ reports/phase1d/pytest_final.txt
+     42 i/lf w/crlf attr/text=auto eol=lf
+      1 i/lf w/lf attr/ .gitignore
+      1 i/lf w/lf attr/ reports/phase1c/PHASE1C_REPORT.md
+      1 i/lf w/lf attr/ reports/phase1c/sha256_post.txt
+      1 i/lf w/lf attr/ reports/phase1c/sha256_pre.txt
+      1 i/lf w/lf attr/ reports/phase1d/PHASE1D_REPORT.md
+      1 i/lf w/lf attr/ reports/phase1d/qr_sheet.html
+      1 i/lf w/lf attr/ reports/phase1d/sha256_post.txt
+      1 i/lf w/lf attr/ reports/phase1d/sha256_pre.txt
+      1 i/lf w/lf attr/ reports/phase1d/sha256_qr.txt
+      1 i/lf w/lf attr/ requirements-dev.txt
+      1 i/lf w/lf attr/ requirements.txt
+      1 i/lf w/lf attr/-text reports/v2/restructure/r0_snapshot/bodies/css.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r0_snapshot/bodies/e404_combo.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r0_snapshot/bodies/e404_data.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r0_snapshot/bodies/e404_docs.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r0_snapshot/bodies/e404_invalid_chars.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r0_snapshot/bodies/e404_openapi.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r0_snapshot/bodies/e404_path.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r0_snapshot/bodies/e404_redoc.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r0_snapshot/bodies/e404_root.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r0_snapshot/bodies/e404_traversal.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r0_snapshot/bodies/e404_unknown_sn.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r0_snapshot/bodies/e404_unknown_sn_zhTW.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r0_snapshot/bodies/e404_unknown_type.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r0_snapshot/bodies/e405_delete.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r0_snapshot/bodies/e405_post.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r0_snapshot/bodies/e405_put_zhTW.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r0_snapshot/bodies/e500_en.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r0_snapshot/bodies/e500_zhTW.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r0_snapshot/bodies/e503_en.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r0_snapshot/bodies/e503_zhTW.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r0_snapshot/bodies/label_9875513-04158_default.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r0_snapshot/bodies/label_9875513-04158_en.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r0_snapshot/bodies/label_9875513-04158_invalid.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r0_snapshot/bodies/label_9875513-04158_zhTW.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r0_snapshot/bodies/label_9875513-04159_default.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r0_snapshot/bodies/label_9875513-04159_en.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r0_snapshot/bodies/label_9875513-04159_invalid.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r0_snapshot/bodies/label_9875513-04159_zhTW.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r0_snapshot/bodies/label_9875513-04160_default.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r0_snapshot/bodies/label_9875513-04160_en.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r0_snapshot/bodies/label_9875513-04160_invalid.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r0_snapshot/bodies/label_9875513-04160_zhTW.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r0_snapshot/bodies/label_9875513-04161_default.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r0_snapshot/bodies/label_9875513-04161_en.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r0_snapshot/bodies/label_9875513-04161_invalid.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r0_snapshot/bodies/label_9875513-04161_zhTW.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r0_snapshot/bodies/label_9875513-04162_default.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r0_snapshot/bodies/label_9875513-04162_en.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r0_snapshot/bodies/label_9875513-04162_invalid.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r0_snapshot/bodies/label_9875513-04162_zhTW.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r0_snapshot/bodies/static_slash.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r1_snapshot/bodies/css.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r1_snapshot/bodies/e404_combo.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r1_snapshot/bodies/e404_data.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r1_snapshot/bodies/e404_docs.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r1_snapshot/bodies/e404_invalid_chars.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r1_snapshot/bodies/e404_openapi.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r1_snapshot/bodies/e404_path.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r1_snapshot/bodies/e404_redoc.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r1_snapshot/bodies/e404_root.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r1_snapshot/bodies/e404_traversal.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r1_snapshot/bodies/e404_unknown_sn.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r1_snapshot/bodies/e404_unknown_sn_zhTW.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r1_snapshot/bodies/e404_unknown_type.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r1_snapshot/bodies/e405_delete.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r1_snapshot/bodies/e405_post.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r1_snapshot/bodies/e405_put_zhTW.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r1_snapshot/bodies/e500_en.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r1_snapshot/bodies/e500_zhTW.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r1_snapshot/bodies/e503_en.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r1_snapshot/bodies/e503_zhTW.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r1_snapshot/bodies/label_9875513-04158_default.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r1_snapshot/bodies/label_9875513-04158_en.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r1_snapshot/bodies/label_9875513-04158_invalid.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r1_snapshot/bodies/label_9875513-04158_zhTW.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r1_snapshot/bodies/label_9875513-04159_default.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r1_snapshot/bodies/label_9875513-04159_en.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r1_snapshot/bodies/label_9875513-04159_invalid.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r1_snapshot/bodies/label_9875513-04159_zhTW.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r1_snapshot/bodies/label_9875513-04160_default.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r1_snapshot/bodies/label_9875513-04160_en.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r1_snapshot/bodies/label_9875513-04160_invalid.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r1_snapshot/bodies/label_9875513-04160_zhTW.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r1_snapshot/bodies/label_9875513-04161_default.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r1_snapshot/bodies/label_9875513-04161_en.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r1_snapshot/bodies/label_9875513-04161_invalid.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r1_snapshot/bodies/label_9875513-04161_zhTW.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r1_snapshot/bodies/label_9875513-04162_default.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r1_snapshot/bodies/label_9875513-04162_en.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r1_snapshot/bodies/label_9875513-04162_invalid.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r1_snapshot/bodies/label_9875513-04162_zhTW.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r1_snapshot/bodies/static_slash.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r2_snapshot_v1/bodies/css.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r2_snapshot_v1/bodies/e404_combo.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r2_snapshot_v1/bodies/e404_data.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r2_snapshot_v1/bodies/e404_docs.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r2_snapshot_v1/bodies/e404_invalid_chars.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r2_snapshot_v1/bodies/e404_openapi.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r2_snapshot_v1/bodies/e404_path.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r2_snapshot_v1/bodies/e404_redoc.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r2_snapshot_v1/bodies/e404_root.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r2_snapshot_v1/bodies/e404_traversal.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r2_snapshot_v1/bodies/e404_unknown_sn.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r2_snapshot_v1/bodies/e404_unknown_sn_zhTW.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r2_snapshot_v1/bodies/e404_unknown_type.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r2_snapshot_v1/bodies/e405_delete.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r2_snapshot_v1/bodies/e405_post.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r2_snapshot_v1/bodies/e405_put_zhTW.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r2_snapshot_v1/bodies/e500_en.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r2_snapshot_v1/bodies/e500_zhTW.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r2_snapshot_v1/bodies/e503_en.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r2_snapshot_v1/bodies/e503_zhTW.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r2_snapshot_v1/bodies/label_9875513-04158_default.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r2_snapshot_v1/bodies/label_9875513-04158_en.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r2_snapshot_v1/bodies/label_9875513-04158_invalid.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r2_snapshot_v1/bodies/label_9875513-04158_zhTW.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r2_snapshot_v1/bodies/label_9875513-04159_default.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r2_snapshot_v1/bodies/label_9875513-04159_en.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r2_snapshot_v1/bodies/label_9875513-04159_invalid.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r2_snapshot_v1/bodies/label_9875513-04159_zhTW.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r2_snapshot_v1/bodies/label_9875513-04160_default.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r2_snapshot_v1/bodies/label_9875513-04160_en.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r2_snapshot_v1/bodies/label_9875513-04160_invalid.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r2_snapshot_v1/bodies/label_9875513-04160_zhTW.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r2_snapshot_v1/bodies/label_9875513-04161_default.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r2_snapshot_v1/bodies/label_9875513-04161_en.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r2_snapshot_v1/bodies/label_9875513-04161_invalid.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r2_snapshot_v1/bodies/label_9875513-04161_zhTW.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r2_snapshot_v1/bodies/label_9875513-04162_default.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r2_snapshot_v1/bodies/label_9875513-04162_en.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r2_snapshot_v1/bodies/label_9875513-04162_invalid.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r2_snapshot_v1/bodies/label_9875513-04162_zhTW.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r2_snapshot_v1/bodies/static_slash.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r2_snapshot_v2/bodies/css.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r2_snapshot_v2/bodies/e404_combo.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r2_snapshot_v2/bodies/e404_data.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r2_snapshot_v2/bodies/e404_docs.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r2_snapshot_v2/bodies/e404_invalid_chars.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r2_snapshot_v2/bodies/e404_openapi.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r2_snapshot_v2/bodies/e404_path.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r2_snapshot_v2/bodies/e404_redoc.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r2_snapshot_v2/bodies/e404_root.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r2_snapshot_v2/bodies/e404_traversal.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r2_snapshot_v2/bodies/e404_unknown_sn.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r2_snapshot_v2/bodies/e404_unknown_sn_zhTW.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r2_snapshot_v2/bodies/e404_unknown_type.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r2_snapshot_v2/bodies/e405_delete.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r2_snapshot_v2/bodies/e405_post.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r2_snapshot_v2/bodies/e405_put_zhTW.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r2_snapshot_v2/bodies/e500_en.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r2_snapshot_v2/bodies/e500_zhTW.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r2_snapshot_v2/bodies/e503_en.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r2_snapshot_v2/bodies/e503_zhTW.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r2_snapshot_v2/bodies/label_9875513-04158_default.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r2_snapshot_v2/bodies/label_9875513-04158_en.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r2_snapshot_v2/bodies/label_9875513-04158_invalid.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r2_snapshot_v2/bodies/label_9875513-04158_zhTW.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r2_snapshot_v2/bodies/label_9875513-04159_default.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r2_snapshot_v2/bodies/label_9875513-04159_en.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r2_snapshot_v2/bodies/label_9875513-04159_invalid.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r2_snapshot_v2/bodies/label_9875513-04159_zhTW.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r2_snapshot_v2/bodies/label_9875513-04160_default.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r2_snapshot_v2/bodies/label_9875513-04160_en.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r2_snapshot_v2/bodies/label_9875513-04160_invalid.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r2_snapshot_v2/bodies/label_9875513-04160_zhTW.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r2_snapshot_v2/bodies/label_9875513-04161_default.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r2_snapshot_v2/bodies/label_9875513-04161_en.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r2_snapshot_v2/bodies/label_9875513-04161_invalid.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r2_snapshot_v2/bodies/label_9875513-04161_zhTW.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r2_snapshot_v2/bodies/label_9875513-04162_default.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r2_snapshot_v2/bodies/label_9875513-04162_en.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r2_snapshot_v2/bodies/label_9875513-04162_invalid.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r2_snapshot_v2/bodies/label_9875513-04162_zhTW.bin
+      1 i/lf w/lf attr/-text reports/v2/restructure/r2_snapshot_v2/bodies/static_slash.bin
+      2 i/lf w/lf attr/text eol=lf
+     34 i/lf w/lf attr/text=auto eol=lf
+      1 i/lf w/mixed attr/ requirements-lock.txt
+      1 i/none w/none attr/-text reports/v2/restructure/r0_snapshot/bodies/static_redirect.bin
+      1 i/none w/none attr/-text reports/v2/restructure/r1_snapshot/bodies/static_redirect.bin
+      1 i/none w/none attr/-text reports/v2/restructure/r2_snapshot_v1/bodies/static_redirect.bin
+      1 i/none w/none attr/-text reports/v2/restructure/r2_snapshot_v2/bodies/static_redirect.bin
+      5 i/none w/none attr/text=auto eol=lf
+## remaining w/crlf or mixed
+i/lf    w/crlf  attr/                 	reports/phase1c/c08_data_update.txt
+i/lf    w/crlf  attr/                 	reports/phase1c/http_checks_run1.txt
+i/lf    w/crlf  attr/                 	reports/phase1c/pytest_final.txt
+i/lf    w/crlf  attr/                 	reports/phase1c/pytest_pretest.txt
+i/lf    w/crlf  attr/                 	reports/phase1c/server_run1.log
+i/lf    w/crlf  attr/                 	reports/phase1c/server_run2_fixture.log
+i/lf    w/crlf  attr/                 	reports/phase1c/server_run3_invalid_startup.log
+i/lf    w/crlf  attr/                 	reports/phase1d/pip_check.txt
+i/lf    w/crlf  attr/                 	reports/phase1d/pytest_final.txt
+i/lf    w/crlf  attr/text=auto eol=lf 	reports/v2/restructure/R0_R1_REPORT.md
+i/lf    w/crlf  attr/text=auto eol=lf 	reports/v2/restructure/R2_REPORT.md
+i/lf    w/crlf  attr/text=auto eol=lf 	reports/v2/restructure/R3_REPORT.md
+i/lf    w/crlf  attr/text=auto eol=lf 	reports/v2/restructure/r0_collect.txt
+i/lf    w/crlf  attr/text=auto eol=lf 	reports/v2/restructure/r0_files.txt
+i/lf    w/crlf  attr/text=auto eol=lf 	reports/v2/restructure/r0_git.txt
+i/lf    w/crlf  attr/text=auto eol=lf 	reports/v2/restructure/r0_passed_ids.txt
+i/lf    w/crlf  attr/text=auto eol=lf 	reports/v2/restructure/r0_pip_check.txt
+i/lf    w/crlf  attr/text=auto eol=lf 	reports/v2/restructure/r0_pytest.txt
+i/lf    w/crlf  attr/text=auto eol=lf 	reports/v2/restructure/r0_pytest_default_basetemp_ERROR.txt
+i/lf    w/crlf  attr/text=auto eol=lf 	reports/v2/restructure/r0_sha256.txt
+i/lf    w/crlf  attr/text=auto eol=lf 	reports/v2/restructure/r0_snapshot/manifest.tsv
+i/lf    w/crlf  attr/text=auto eol=lf 	reports/v2/restructure/r0_test_ids.txt
+i/lf    w/crlf  attr/text=auto eol=lf 	reports/v2/restructure/r1_code_diff.txt
+i/lf    w/crlf  attr/text=auto eol=lf 	reports/v2/restructure/r1_passed_ids_normalized.txt
+i/lf    w/crlf  attr/text=auto eol=lf 	reports/v2/restructure/r1_passed_ids_raw.txt
+i/lf    w/crlf  attr/text=auto eol=lf 	reports/v2/restructure/r1_pip_check.txt
+i/lf    w/crlf  attr/text=auto eol=lf 	reports/v2/restructure/r1_pytest_all.txt
+i/lf    w/crlf  attr/text=auto eol=lf 	reports/v2/restructure/r1_pytest_v1.txt
+i/lf    w/crlf  attr/text=auto eol=lf 	reports/v2/restructure/r1_sha256.txt
+i/lf    w/crlf  attr/text=auto eol=lf 	reports/v2/restructure/r1_sha256_diff.txt
+i/lf    w/crlf  attr/text=auto eol=lf 	reports/v2/restructure/r1_snapshot/manifest.tsv
+i/lf    w/crlf  attr/text=auto eol=lf 	reports/v2/restructure/r1_snapshot_console.txt
+i/lf    w/crlf  attr/text=auto eol=lf 	reports/v2/restructure/r2_ids_all.txt
+i/lf    w/crlf  attr/text=auto eol=lf 	reports/v2/restructure/r2_ids_isolation.txt
+i/lf    w/crlf  attr/text=auto eol=lf 	reports/v2/restructure/r2_ids_v1.txt
+i/lf    w/crlf  attr/text=auto eol=lf 	reports/v2/restructure/r2_ids_v2.txt
+i/lf    w/crlf  attr/text=auto eol=lf 	reports/v2/restructure/r2_pip_check.txt
+i/lf    w/crlf  attr/text=auto eol=lf 	reports/v2/restructure/r2_pytest_all.txt
+i/lf    w/crlf  attr/text=auto eol=lf 	reports/v2/restructure/r2_pytest_ini_diff.txt
+i/lf    w/crlf  attr/text=auto eol=lf 	reports/v2/restructure/r2_pytest_v1.txt
+i/lf    w/crlf  attr/text=auto eol=lf 	reports/v2/restructure/r2_pytest_v2.txt
+i/lf    w/crlf  attr/text=auto eol=lf 	reports/v2/restructure/r2_sha256.txt
+i/lf    w/crlf  attr/text=auto eol=lf 	reports/v2/restructure/r2_sha256_diff_vs_r1.txt
+i/lf    w/crlf  attr/text=auto eol=lf 	reports/v2/restructure/r2_snapshot_v1/manifest.tsv
+i/lf    w/crlf  attr/text=auto eol=lf 	reports/v2/restructure/r2_snapshot_v2/manifest.tsv
+i/lf    w/crlf  attr/text=auto eol=lf 	reports/v2/restructure/r2_v1_vs_v2_diff.txt
+i/lf    w/crlf  attr/text=auto eol=lf 	reports/v2/restructure/r3_git_status_porcelain.txt
+i/lf    w/crlf  attr/text=auto eol=lf 	reports/v2/restructure/r3_pip_check.txt
+i/lf    w/crlf  attr/text=auto eol=lf 	reports/v2/restructure/r3_pytest_all.txt
+i/lf    w/crlf  attr/text=auto eol=lf 	reports/v2/restructure/r3_sha256.txt
+i/lf    w/crlf  attr/text=auto eol=lf 	reports/v2/restructure/r3_sha256_diff_vs_r2.txt
+i/lf    w/mixed attr/                 	requirements-lock.txt

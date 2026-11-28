@@ -1,0 +1,8 @@
+command: git -C "D:\lewis_ProJ\FIA01" --literal-pathspecs add --pathspec-from-file="D:\lewis_ProJ\FIA01\reports\v2\ui\a0_fix\index_rehash\rehash_199_paths.txt"
+executed_at: 2026-11-28T09:37:56.5491259+08:00
+pre-exec idle check: git processes=0 index.lock=False (SourceTree.exe running, no git child process)
+exit_code: 0
+--- stdout (0 chars) ---
+
+--- stderr (0 chars) ---
+

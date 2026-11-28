@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>查無產品資料 · ETICA</title>
+  <link rel="stylesheet" href="/static/css/label.css">
+</head>
+<body>
+  <main class="card">
+    <header class="card-header">
+      <div class="brand-row">
+        <div>
+          <div class="brand">ETICA</div>
+          <div class="subtitle">電子產品標籤</div>
+        </div>
+        <nav class="lang" aria-label="語言">
+          <a href="?lang=zh-TW" aria-current="true">中文</a>
+          <span aria-hidden="true">|</span>
+          <a href="?lang=en">EN</a>
+        </nav>
+      </div>
+    </header>
+
+    <p class="demo-notice">V1 Demo — 僅為示範資料，非正式產品資訊。</p>
+
+    
+<section class="field error" data-status="404">
+  <h2>錯誤代碼 404</h2>
+  <p class="value">查無產品資料</p>
+  <p>找不到此產品的標籤資料。</p>
+  
+  <dl class="ident">
+    <div class="ident-row">
+      <dt>產品類別</dt>
+      <dd>FIA01</dd>
+    </div>
+    <div class="ident-row">
+      <dt>產品序號</dt>
+      <dd>0000000-00000</dd>
+    </div>
+  </dl>
+  
+</section>
+
+
+    <footer class="card-footer">
+      <div class="brand small">ETICA</div>
+      <div>電子產品標籤系統</div>
+    </footer>
+  </main>
+</body>
+</html>

@@ -1,0 +1,33 @@
+CHANGED	index_sha256	pre=d74a50a0f09241e3d056b0fe6b09a3c7745c2bb6f8c7583d2f2a7ad49dba17a6	post=959b202a56211a003971d9f0b561e69d25ef37139c9718dab1e6c30c32f2343e
+CHANGED	index_mtime	pre=2026-11-28T07:41:55	post=2026-11-28T09:37:56
+CHANGED	index_size	pre=37192	post=36678
+SAME	index_lock_exists
+SAME	ls_files_s_sha256
+SAME	ls_files_s_count
+SAME	branch
+SAME	refs
+SAME	v1.0-demo^{commit}
+SAME	HEAD
+CHANGED	status_counts	pre={' M': 199, '??': 134}	post={'??': 143}
+SAME	diff_cached_lines
+SAME	diff_lines
+SAME	gitattributes_sha256
+SAME	config_list_sha256
+SAME	config_files_sha256
+SAME	restored199_list_sha256
+SAME	kept52_list_sha256
+SAME	evidence_count
+SAME	evidence_list_sha256
+SAME	file:ls_files_s.txt
+SAME	file:restored199_sha256.txt
+SAME	file:kept52_sha256.txt
+SAME	file:evidence_sha256.txt
+CHANGED	file:git_status.txt
+SAME	file:git_config_masked.txt
+CHANGED	file:diff_files.txt
+ls-files -s entries: pre=305 post=305 identical_entries=305
+ls-files -s == index_refresh pre record: True
+restored199 sha list == index_refresh pre record: True
+post status non-untracked entries: 0 []
+post diff-files entries: 0
+README.md index stat after: mtime: 1795823149:884025600 | size: 13009	flags: 0

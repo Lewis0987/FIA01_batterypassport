@@ -1,0 +1,9 @@
+## r3_sha256.txt (108 entries) re-check after A0-FIX (list read with CR stripped; files hashed as-is)
+    108 OK
+## key files
+a18b5f53fdd0ab40518230c0be32d609af47372f1eaab920b9b5db16cb64678f *v1/data/products.json
+a18b5f53fdd0ab40518230c0be32d609af47372f1eaab920b9b5db16cb64678f *v2/data/products.json
+590953e48ed8ed5cf12e5f44b96719d6baa5d350f41caf0c2e7223a207b54255 *tools/gen_qr.py
+0955eacc770fa52b8e4f336204d28babe6bff394e79198de2d156c5e1c9fb0f2 *.gitattributes
+## A0 evidence, historical evidence, 42 unrestored restructure text files: unchanged vs pre-fix backup list
+     60 OK

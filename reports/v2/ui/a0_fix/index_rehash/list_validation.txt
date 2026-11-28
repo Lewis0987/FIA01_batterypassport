@@ -1,0 +1,11 @@
+OK	1 exactly 199 unique	n=199 unique=199
+OK	2 repo-relative paths	
+OK	3 tracked and existing regular files	
+OK	4 equals current Modified set	modified=199
+OK	5 no directories or wildcards	
+OK	6 excludes .gitattributes	
+OK	7 excludes untracked evidence	
+OK	8 excludes 52 kept CRLF/mixed files	
+OK	9 raw bytes SHA256 == A0-FIX restore result	bad=[]
+OK	10 blob id with attributes == index == HEAD	bad=[]
+OK	11 mode 100644 / type blob / stage 0, same in index and HEAD	bad=[]

@@ -1,0 +1,34 @@
+{
+ "time": "2026-11-28T09:38:08",
+ "index_sha256": "959b202a56211a003971d9f0b561e69d25ef37139c9718dab1e6c30c32f2343e",
+ "index_mtime": "2026-11-28T09:37:56",
+ "index_size": 36678,
+ "index_lock_exists": false,
+ "ls_files_s_sha256": "133bcc8cfdb0609ba37eae327012fa95f1b89806f4e143dd8dce7d5a15473e41",
+ "ls_files_s_count": 305,
+ "branch": "feature/v2-demo",
+ "refs": [
+  "refs/heads/develop 11bcc2f25fa99d38dcef913c46e7920640854228",
+  "refs/heads/feature/v2-demo af6fcd786e46a406fef111303e0b9f333886b329",
+  "refs/heads/main 11bcc2f25fa99d38dcef913c46e7920640854228",
+  "refs/tags/v1.0-demo 54d68788585d7550c8d061f8a32e3e34241dc60b"
+ ],
+ "v1.0-demo^{commit}": "11bcc2f25fa99d38dcef913c46e7920640854228",
+ "HEAD": "af6fcd786e46a406fef111303e0b9f333886b329",
+ "status_counts": {
+  "??": 143
+ },
+ "diff_cached_lines": 0,
+ "diff_lines": 0,
+ "gitattributes_sha256": "0955eacc770fa52b8e4f336204d28babe6bff394e79198de2d156c5e1c9fb0f2",
+ "config_list_sha256": "f60f5fc4a25b6bb4dd419126036e1c057b18546811e6c456cbcdcbec259c25ff",
+ "config_files_sha256": {
+  "C:\\Program Files\\Git\\etc\\gitconfig": "a2b169c777319a0611651f9bb21ee358ca8d63aacc965d068c0ddf205901c37a",
+  "C:\\Users\\Water\\.gitconfig": "7b7c2d77ff3e9a3090f22389f9beb6fc8fc878589469b0188d55be0e105768c4",
+  "D:\\lewis_ProJ\\FIA01\\.git\\config": "05becdb83bb897f6103c8d91439e2e9092144edf5b3955a746fce4975c12bfdc"
+ },
+ "restored199_list_sha256": "6fe79114e9b1c9914eab14c149d1354c95769ba60f73c7ffc5a7c0435ea89c7f",
+ "kept52_list_sha256": "e138710b66b9d33a4916f32665edc17b9a1c92da10576ffbe5bd06bee6818da2",
+ "evidence_count": 404,
+ "evidence_list_sha256": "9606fce664f670703c93731e86fce03814237c0f6c89e8aaac63ee2e4c888413"
+}

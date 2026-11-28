@@ -1,0 +1,7 @@
+head=af6fcd786e46a406fef111303e0b9f333886b329
+branch=feature/v2-demo
+main=11bcc2f25fa99d38dcef913c46e7920640854228
+develop=11bcc2f25fa99d38dcef913c46e7920640854228
+v1.0-demo^{commit}=11bcc2f25fa99d38dcef913c46e7920640854228
+index_sha256=d74a50a0f09241e3d056b0fe6b09a3c7745c2bb6f8c7583d2f2a7ad49dba17a6
+porcelain_lines_before_ui_dir=0

@@ -1,0 +1,22 @@
+MISMATCH reports/phase1c/c08_data_update.txt
+MISMATCH reports/phase1c/http_checks_run1.txt
+MISMATCH reports/phase1c/pytest_final.txt
+MISMATCH reports/phase1c/pytest_pretest.txt
+MISMATCH reports/phase1c/server_run1.log
+MISMATCH reports/phase1c/server_run2_fixture.log
+MISMATCH reports/phase1c/server_run3_invalid_startup.log
+MISMATCH reports/phase1d/pip_check.txt
+MISMATCH reports/phase1d/pytest_final.txt
+MISMATCH requirements-lock.txt
+R3 files vs committed blobs: match=84 mismatch=10 untracked(output/)=14
+snapshot bodies in commit vs manifest sha: match=168 mismatch=0
+reports/phase1c/c08_data_update.txt: working CR=15 blob==working(CRLF->LF)=True blob unchanged since 11bcc2f=True
+reports/phase1c/http_checks_run1.txt: working CR=58 blob==working(CRLF->LF)=True blob unchanged since 11bcc2f=True
+reports/phase1c/pytest_final.txt: working CR=324 blob==working(CRLF->LF)=True blob unchanged since 11bcc2f=True
+reports/phase1c/pytest_pretest.txt: working CR=324 blob==working(CRLF->LF)=True blob unchanged since 11bcc2f=True
+reports/phase1c/server_run1.log: working CR=198 blob==working(CRLF->LF)=True blob unchanged since 11bcc2f=True
+reports/phase1c/server_run2_fixture.log: working CR=23 blob==working(CRLF->LF)=True blob unchanged since 11bcc2f=True
+reports/phase1c/server_run3_invalid_startup.log: working CR=15 blob==working(CRLF->LF)=True blob unchanged since 11bcc2f=True
+reports/phase1d/pip_check.txt: working CR=1 blob==working(CRLF->LF)=True blob unchanged since 11bcc2f=True
+reports/phase1d/pytest_final.txt: working CR=313 blob==working(CRLF->LF)=True blob unchanged since 11bcc2f=True
+requirements-lock.txt: working CR=28 blob==working(CRLF->LF)=True blob unchanged since 11bcc2f=True
