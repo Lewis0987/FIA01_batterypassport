@@ -1,0 +1,12 @@
+欄位數量確認（presentation.py、Template、渲染後的 DOM）
+
+- presentation.CARD_LAYOUT：identification 4、label 3、manufacturing 3、specifications 4、certification 2、safety 3、environmental 2、documents 1，合計 22。
+- presentation.FIELD_KEYS：22 個。
+- 實際瀏覽器的 DOM（Chrome，V2 每一個商品頁）：
+  - [data-field] 共 22 個
+  - data-state="value" 4 個（product_type、product_sn、label_date、voltage）
+  - data-state="na" 18 個
+  - 詳見 cdp_results_chrome.json 的 fields，以及 http_checks.txt 的 18 個 N/A 檢查
+- 各卡片的欄位名稱與原規劃完全一致，沒有額外欄位。
+- 結論：實作是 22 個欄位（4 個實際資料、18 個 N/A）。V2-A 開發回報中寫的「23 個欄位／19 個 N/A」是報告統計錯誤，實作本身與規劃一致。
+  - development/V2A_UI_REPORT.md 第 3 節「共 23 個欄位」的寫法有誤。該檔不覆蓋，以本檔更正。

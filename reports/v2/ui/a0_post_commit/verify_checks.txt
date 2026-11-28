@@ -1,0 +1,11 @@
+OK	2 .gitattributes committed == working (0955eacc)	
+OK	2 check-attr as expected	
+OK	3 199 restored files == baseline SHA256	bad=[]
+OK	3 199 restored files: working bytes == HEAD blob	bad=[]
+OK	4 R3 108 baseline files	bad=[]
+OK	5 52 kept CRLF/mixed files	n=52 bad=[]
+OK	5 evidence (reports/, output/qr) vs index_rehash post record	n=404 bad=[]
+OK	5 index_rehash evidence: working == HEAD blob	n=23 bad=[]
+FAIL	6 CRLF/mixed working files only = 52 kept + 8 A0 (pre-existing CRLF)	crlf=57 unexpected=[]
+OK	6 no tracked file rewritten at/after commit (09:58)	newer=[]
+OK	6 tracked working vs HEAD blob	{'identical': 401, 'crlf_only': 57} odd=[]

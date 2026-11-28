@@ -171,6 +171,21 @@ def test_v2_update_and_failure_do_not_affect_v1(clean_env, fixtures):
         assert c2.get(URL).status_code == 200
 
 
+def test_v2a_ui_does_not_change_v1_page(clean_env, fixtures):
+    # V2-A changed only the v2 presentation layer; the v1 page keeps its V1 UI.
+    clean_env.setenv("FIA01_DATA_FILE", str(fixtures[0]))
+    clean_env.setenv("FIA01_V2_DATA_FILE", str(fixtures[1]))
+    with TestClient(v1_main.create_app()) as c1, TestClient(v2_main.create_app()) as c2:
+        h1, h2 = c1.get(URL).text, c2.get(URL).text
+    assert "V1 Demo" in h1 and "V2 Demo" not in h1
+    assert "UL Information not yet available" in h1
+    assert "data-card=" not in h1 and "lang-menu" not in h1 and "<svg" not in h1
+    assert "V2 Demo" in h2 and "V1 Demo" not in h2 and len(re.findall(r'data-card="', h2)) == 8
+    assert v1_config.TEMPLATES_DIR != v2_config.TEMPLATES_DIR
+    assert not (v1_config.TEMPLATES_DIR / "_icons.html").exists()
+    assert not (ROOT / "v1" / "app" / "presentation.py").exists()
+
+
 def test_official_demo_files_untouched_by_isolation_tests():
     # R2 baseline: v2 demo data is an unmodified copy of the accepted v1 demo data.
     v1_baseline = "a18b5f53fdd0ab40518230c0be32d609af47372f1eaab920b9b5db16cb64678f"

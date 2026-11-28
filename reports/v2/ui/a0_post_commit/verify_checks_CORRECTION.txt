@@ -1,0 +1,12 @@
+verify_checks.txt 第 6 項第 1 條 FAIL 的更正（原紀錄保留，不覆蓋）
+
+- 該檢查假設工作目錄應有 60 個 CRLF/mixed 檔案：52 個保留檔，加上 8 個 A0 證據檔。
+- 實測只有 57 個。unexpected 清單是空的，也就是沒有出現預期之外的 CRLF 檔案。
+- 差 3 個的原因：reports/v2/ui/A0_BASELINE_STOP.md、a0_git.txt、a0_sha256.txt 實際上是 LF。
+  - 逐 byte 統計：crlf=0、lone_cr=0。
+  - SHA256 與 A0-FIX 前的備份 a0fix_worktree_before_sha256.txt 相同，例如 0ccbc2c3…、5755ca04…、f1ab87c5…。
+  - 也與 HEAD 的 blob 相同。
+- 我在 A0-FIX 時寫「8 個 A0 證據檔都是 CRLF」，是用 grep -c $'$' 判斷的。這個方法在本環境會誤判，該敘述有誤。
+  - 正確狀況：5 個是 CRLF（a0_commit_fidelity.txt、a0_pip_check.txt、a0_pytest_all/v1/v2.txt），3 個是 LF。
+- 因此正確的預期值是 52 + 5 = 57，與實測相符。第 6 項判定為 OK。
+- 這些檔案自 A0 以來 bytes 都沒有改變。

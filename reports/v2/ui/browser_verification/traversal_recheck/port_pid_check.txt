@@ -1,0 +1,13 @@
+## running
+  TCP    127.0.0.1:8000         0.0.0.0:0              LISTENING       54920
+  TCP    127.0.0.1:8001         0.0.0.0:0              LISTENING       62872
+## after stop (2026-11-28 10:49:37)
+8000/8001: no LISTENING
+PID 54920 ended
+PID 62872 ended
+PID 18832 ended
+PID 36436 ended
+[2026-11-28T10:49:36] STOPPED gracefully (CTRL_BREAK) rc=3
+[2026-11-28T10:49:36] STOPPED gracefully (CTRL_BREAK) rc=3
+INFO:     Application shutdown complete.
+INFO:     Application shutdown complete.

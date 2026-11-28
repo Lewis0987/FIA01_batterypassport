@@ -1,7 +1,7 @@
-"""FastAPI entry point (V1 Demo).
+"""FastAPI entry point (V2 Demo).
 
-Run (Phase 1C onward, only when authorized):
-    .venv\\Scripts\\python.exe -m uvicorn app.main:app --host 127.0.0.1 --port 8000
+Run (only when authorized), from the project root:
+    .venv\\Scripts\\python.exe -m uvicorn v2.app.main:app --host 127.0.0.1 --port 8001
 """
 
 import logging
@@ -14,7 +14,7 @@ from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
 from starlette.exceptions import HTTPException as StarletteHTTPException
 
-from . import config, i18n
+from . import config, i18n, presentation
 from .models import is_valid_identifier
 from .repository import DataUnavailableError, JsonLabelRepository
 
@@ -35,6 +35,11 @@ def create_app(
 ) -> FastAPI:
     repo = repository or JsonLabelRepository(data_file or config.data_file())
     templates = Jinja2Templates(directory=str(config.TEMPLATES_DIR))
+    templates.env.globals.update(
+        lang_names=i18n.LANG_NAMES,
+        supported_langs=i18n.SUPPORTED_LANGS,
+        primary_field=presentation.PRIMARY_FIELD,
+    )
 
     @asynccontextmanager
     async def lifespan(_app: FastAPI):
@@ -48,7 +53,7 @@ def create_app(
         yield
 
     app = FastAPI(
-        title="FIA01 Digital Product Label (V1 Demo)",
+        title="FIA01 Digital Product Label (V2 Demo)",
         debug=False,
         docs_url=None,
         redoc_url=None,
@@ -116,7 +121,12 @@ def create_app(
         return templates.TemplateResponse(
             request,
             "label.html",
-            {"lang": lang, "t": i18n.strings(lang), "label": label},
+            {
+                "lang": lang,
+                "t": i18n.strings(lang),
+                "label": label,
+                "cards": presentation.build_cards(label),
+            },
             headers=SECURITY_HEADERS,
         )
 

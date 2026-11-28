@@ -1,0 +1,59 @@
+PASS	V1	404	target_sent=/FIA01/9875513-04158/../../data/products.json	markers=-	whole_file=-	echo=-
+PASS	V1	404	target_sent=/FIA01/../data/products.json	markers=-	whole_file=-	echo=-
+PASS	V1	404	target_sent=/../data/products.json	markers=-	whole_file=-	echo=-
+PASS	V1	404	target_sent=/../../v1/data/products.json	markers=-	whole_file=-	echo=-
+PASS	V1	404	target_sent=/data/products.json	markers=-	whole_file=-	echo=['data', 'products.json']
+PASS	V1	404	target_sent=/v1/data/products.json	markers=-	whole_file=-	echo=-
+PASS	V1	404	target_sent=/v2/data/products.json	markers=-	whole_file=-	echo=-
+PASS	V1	404	target_sent=/static/../data/products.json	markers=-	whole_file=-	echo=-
+PASS	V1	404	target_sent=/static/../../data/products.json	markers=-	whole_file=-	echo=-
+PASS	V1	404	target_sent=/static/../../v1/data/products.json	markers=-	whole_file=-	echo=-
+PASS	V1	404	target_sent=/static/../../v2/data/products.json	markers=-	whole_file=-	echo=-
+PASS	V1	404	target_sent=/static/css/../../../data/products.json	markers=-	whole_file=-	echo=-
+PASS	V1	404	target_sent=/static/css/../../../../v2/data/products.json	markers=-	whole_file=-	echo=-
+FAIL	V1	404	target_sent=/static/%2E%2E/data/products.json	markers=-	whole_file=-	echo=-
+FAIL	V1	404	target_sent=/static/%2E%2E/%2E%2E/v2/data/products.json	markers=-	whole_file=-	echo=-
+FAIL	V1	404	target_sent=/static/..%2F..%2Fdata%2Fproducts.json	markers=-	whole_file=-	echo=-
+FAIL	V1	404	target_sent=/static/..%5C..%5Cdata%5Cproducts.json	markers=-	whole_file=-	echo=-
+PASS	V1	404	target_sent=/static/%252e%252e/data/products.json	markers=-	whole_file=-	echo=-
+PASS	V1	404	target_sent=/static/....//....//data/products.json	markers=-	whole_file=-	echo=-
+FAIL	V1	404	target_sent=/FIA01/..%2F..%2Fdata%2Fproducts.json	markers=-	whole_file=-	echo=-
+FAIL	V1	404	target_sent=/%2E%2E/%2E%2E/v2/data/products.json	markers=-	whole_file=-	echo=-
+PASS	V1	404	target_sent=/static/../main.py	markers=-	whole_file=-	echo=-
+PASS	V1	404	target_sent=/static/../../app/main.py	markers=-	whole_file=-	echo=-
+PASS	V1	404	target_sent=/static/../templates/label.html	markers=-	whole_file=-	echo=-
+PASS	V1	404	target_sent=/static/../../v2/app/config.py	markers=-	whole_file=-	echo=-
+PASS	V1	404	target_sent=/app/main.py	markers=-	whole_file=-	echo=['app', 'main.py']
+PASS	V1	404	target_sent=/v2/app/main.py	markers=-	whole_file=-	echo=-
+PASS	V1	404	target_sent=/static/css/../../templates/base.html	markers=-	whole_file=-	echo=-
+PASS	V1	404	target_sent=/static/css/label.css/../../../data/products.json	markers=-	whole_file=-	echo=-
+PASS	V2	404	target_sent=/FIA01/9875513-04158/../../data/products.json	markers=-	whole_file=-	echo=-
+PASS	V2	404	target_sent=/FIA01/../data/products.json	markers=-	whole_file=-	echo=-
+PASS	V2	404	target_sent=/../data/products.json	markers=-	whole_file=-	echo=-
+PASS	V2	404	target_sent=/../../v1/data/products.json	markers=-	whole_file=-	echo=-
+PASS	V2	404	target_sent=/data/products.json	markers=-	whole_file=-	echo=['data', 'products.json']
+PASS	V2	404	target_sent=/v1/data/products.json	markers=-	whole_file=-	echo=-
+PASS	V2	404	target_sent=/v2/data/products.json	markers=-	whole_file=-	echo=-
+PASS	V2	404	target_sent=/static/../data/products.json	markers=-	whole_file=-	echo=-
+PASS	V2	404	target_sent=/static/../../data/products.json	markers=-	whole_file=-	echo=-
+PASS	V2	404	target_sent=/static/../../v1/data/products.json	markers=-	whole_file=-	echo=-
+PASS	V2	404	target_sent=/static/../../v2/data/products.json	markers=-	whole_file=-	echo=-
+PASS	V2	404	target_sent=/static/css/../../../data/products.json	markers=-	whole_file=-	echo=-
+PASS	V2	404	target_sent=/static/css/../../../../v2/data/products.json	markers=-	whole_file=-	echo=-
+FAIL	V2	404	target_sent=/static/%2E%2E/data/products.json	markers=-	whole_file=-	echo=-
+FAIL	V2	404	target_sent=/static/%2E%2E/%2E%2E/v2/data/products.json	markers=-	whole_file=-	echo=-
+FAIL	V2	404	target_sent=/static/..%2F..%2Fdata%2Fproducts.json	markers=-	whole_file=-	echo=-
+FAIL	V2	404	target_sent=/static/..%5C..%5Cdata%5Cproducts.json	markers=-	whole_file=-	echo=-
+PASS	V2	404	target_sent=/static/%252e%252e/data/products.json	markers=-	whole_file=-	echo=-
+PASS	V2	404	target_sent=/static/....//....//data/products.json	markers=-	whole_file=-	echo=-
+FAIL	V2	404	target_sent=/FIA01/..%2F..%2Fdata%2Fproducts.json	markers=-	whole_file=-	echo=-
+FAIL	V2	404	target_sent=/%2E%2E/%2E%2E/v2/data/products.json	markers=-	whole_file=-	echo=-
+PASS	V2	404	target_sent=/static/../main.py	markers=-	whole_file=-	echo=-
+PASS	V2	404	target_sent=/static/../../app/main.py	markers=-	whole_file=-	echo=-
+PASS	V2	404	target_sent=/static/../templates/label.html	markers=-	whole_file=-	echo=-
+PASS	V2	404	target_sent=/static/../../v2/app/config.py	markers=-	whole_file=-	echo=-
+PASS	V2	404	target_sent=/app/main.py	markers=-	whole_file=-	echo=['app', 'main.py']
+PASS	V2	404	target_sent=/v2/app/main.py	markers=-	whole_file=-	echo=-
+PASS	V2	404	target_sent=/static/css/../../templates/base.html	markers=-	whole_file=-	echo=-
+PASS	V2	404	target_sent=/static/css/label.css/../../../data/products.json	markers=-	whole_file=-	echo=-
+SUMMARY: 46 PASS, 12 FAIL (V1 29 + V2 29 raw paths)

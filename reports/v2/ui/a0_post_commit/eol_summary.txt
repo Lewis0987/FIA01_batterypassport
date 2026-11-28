@@ -1,0 +1,5 @@
+   35 i/-text w/-text 
+   56 i/lf w/crlf 
+  354 i/lf w/lf 
+    1 i/lf w/mixed 
+   12 i/none w/none 

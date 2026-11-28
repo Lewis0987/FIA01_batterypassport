@@ -1,0 +1,124 @@
+INFO:     Started server process [60088]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8001 (Press CTRL+C to quit)
+INFO:     127.0.0.1:58344 - "GET /FIA01/9875513-04158 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58344 - "GET /FIA01/9875513-04158?lang=en HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58344 - "GET /FIA01/9875513-04158?lang=zh-TW HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58344 - "GET /FIA01/9875513-04159 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58344 - "GET /FIA01/9875513-04159?lang=en HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58344 - "GET /FIA01/9875513-04159?lang=zh-TW HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58344 - "GET /FIA01/9875513-04160 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58344 - "GET /FIA01/9875513-04160?lang=en HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58344 - "GET /FIA01/9875513-04160?lang=zh-TW HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58344 - "GET /FIA01/9875513-04161 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58344 - "GET /FIA01/9875513-04161?lang=en HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58344 - "GET /FIA01/9875513-04161?lang=zh-TW HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58344 - "GET /FIA01/9875513-04162 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58344 - "GET /FIA01/9875513-04162?lang=en HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58344 - "GET /FIA01/9875513-04162?lang=zh-TW HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58344 - "GET /FIA01/9875513-04158?lang=fr HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58344 - "GET /static/css/label.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58344 - "GET /FIA01/0000000-00000 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58344 - "GET /FIA99/9875513-04158 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58344 - "GET /data/products.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58344 - "GET /docs HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58344 - "GET /openapi.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58344 - "POST /FIA01/9875513-04158 HTTP/1.1" 405 Method Not Allowed
+INFO:     127.0.0.1:58344 - "PUT /FIA01/9875513-04158 HTTP/1.1" 405 Method Not Allowed
+INFO:     127.0.0.1:58344 - "DELETE /FIA01/9875513-04158 HTTP/1.1" 405 Method Not Allowed
+INFO:     127.0.0.1:58344 - "GET /FIA01/0000000-00000?lang=zh-TW HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60169 - "GET /FIA01/9875513-04158?lang=en HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60169 - "GET /static/css/label.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60169 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60169 - "GET /FIA01/9875513-04158?lang=zh-TW HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60169 - "GET /static/css/label.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60169 - "GET /FIA01/9875513-04158?lang=en HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60169 - "GET /static/css/label.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60169 - "GET /FIA01/9875513-04158?lang=zh-TW HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60169 - "GET /static/css/label.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60169 - "GET /FIA01/9875513-04158?lang=en HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60169 - "GET /static/css/label.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60169 - "GET /FIA01/9875513-04158?lang=zh-TW HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60169 - "GET /static/css/label.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60169 - "GET /FIA01/9875513-04158?lang=en HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60169 - "GET /static/css/label.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60169 - "GET /FIA01/9875513-04158?lang=zh-TW HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60169 - "GET /static/css/label.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60169 - "GET /FIA01/9875513-04158?lang=en HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60169 - "GET /static/css/label.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60169 - "GET /FIA01/9875513-04158?lang=zh-TW HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60169 - "GET /static/css/label.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60169 - "GET /FIA01/9875513-04158?lang=en HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60169 - "GET /static/css/label.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60169 - "GET /FIA01/9875513-04158?lang=zh-TW HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60169 - "GET /static/css/label.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60169 - "GET /FIA01/9875513-04158?lang=en HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60169 - "GET /static/css/label.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60169 - "GET /FIA01/9875513-04158?lang=zh-TW HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60169 - "GET /static/css/label.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60169 - "GET /FIA01/9875513-04158?lang=en HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60169 - "GET /static/css/label.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60169 - "GET /FIA01/9875513-04158?lang=zh-TW HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60169 - "GET /static/css/label.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60169 - "GET /FIA01/9875513-04158?lang=en HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60169 - "GET /static/css/label.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60169 - "GET /FIA01/9875513-04158?lang=zh-TW HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60169 - "GET /static/css/label.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60169 - "GET /FIA01/9875513-04158 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60169 - "GET /static/css/label.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60169 - "GET /FIA01/9875513-04158?lang=fr HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60169 - "GET /static/css/label.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60169 - "GET /FIA01/9875513-04158 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60169 - "GET /static/css/label.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60169 - "GET /FIA01/9875513-04159 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60169 - "GET /static/css/label.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60169 - "GET /FIA01/9875513-04160 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60169 - "GET /static/css/label.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60169 - "GET /FIA01/9875513-04161 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60169 - "GET /static/css/label.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60169 - "GET /FIA01/9875513-04162 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60169 - "GET /static/css/label.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60169 - "GET /FIA01/0000000-00000 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60169 - "GET /static/css/label.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60169 - "GET /FIA01/0000000-00000?lang=zh-TW HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60169 - "GET /static/css/label.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60169 - "GET /FIA99/9875513-04158 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60169 - "GET /static/css/label.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60169 - "GET /FIA01/9875513-04158 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60169 - "GET /static/css/label.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60169 - "GET /FIA01/9875513-04158?lang=zh-TW HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60169 - "GET /static/css/label.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60169 - "GET /FIA01/9875513-04158 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60169 - "GET /static/css/label.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60169 - "GET /FIA01/9875513-04158?lang=zh-TW HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60169 - "GET /static/css/label.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60169 - "GET /FIA01/9875513-04158?lang=zh-TW HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60169 - "GET /static/css/label.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60169 - "GET /FIA01/9875513-04158?lang=en HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60169 - "GET /static/css/label.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60169 - "GET /FIA01/9875513-04158 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60169 - "GET /static/css/label.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60797 - "GET /FIA01/9875513-04158?lang=en HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60797 - "GET /static/css/label.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60797 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60797 - "GET /FIA01/9875513-04158?lang=zh-TW HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60797 - "GET /static/css/label.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60797 - "GET /FIA01/9875513-04158?lang=en HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60797 - "GET /static/css/label.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60797 - "GET /FIA01/0000000-00000 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60797 - "GET /static/css/label.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60797 - "GET /FIA01/9875513-04158 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60797 - "GET /static/css/label.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60797 - "GET /FIA01/9875513-04158?lang=zh-TW HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60797 - "GET /static/css/label.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60797 - "GET /FIA01/9875513-04158?lang=zh-TW HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60797 - "GET /static/css/label.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60797 - "GET /FIA01/9875513-04158?lang=en HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60797 - "GET /static/css/label.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60797 - "GET /FIA01/9875513-04158 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60797 - "GET /static/css/label.css HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [60088]

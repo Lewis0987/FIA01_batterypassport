@@ -1,0 +1,38 @@
+## refs
+feature/v2-demo
+c93a3e21a73eb4ea405df23dd34b37ec03d16745
+11bcc2f25fa99d38dcef913c46e7920640854228
+11bcc2f25fa99d38dcef913c46e7920640854228
+11bcc2f25fa99d38dcef913c46e7920640854228
+## status
+ M v2/app/__init__.py
+ M v2/app/i18n.py
+ M v2/app/main.py
+ M v2/app/static/css/label.css
+ M v2/app/templates/base.html
+ M v2/app/templates/error.html
+ M v2/app/templates/label.html
+ M v2/tests/test_routes.py
+ M v2/tests/test_version_isolation.py
+?? reports/v2/ui/development/git_state.txt
+?? reports/v2/ui/development/pip_check.txt
+?? reports/v2/ui/development/pytest_all.txt
+?? reports/v2/ui/development/pytest_v1.txt
+?? reports/v2/ui/development/pytest_v2.txt
+?? reports/v2/ui/development/sha256_and_snapshot_check.txt
+?? v2/app/presentation.py
+?? v2/app/templates/_icons.html
+?? v2/tests/test_ui_v2.py
+## diff --cached
+## diff --stat
+ v2/app/__init__.py                 |   2 +-
+ v2/app/i18n.py                     |  70 +++++++++++--
+ v2/app/main.py                     |  18 ++--
+ v2/app/static/css/label.css        | 202 +++++++++++++++++++++++++++----------
+ v2/app/templates/base.html         |  43 ++++----
+ v2/app/templates/error.html        |  18 ++--
+ v2/app/templates/label.html        |  53 +++++-----
+ v2/tests/test_routes.py            |  21 ++--
+ v2/tests/test_version_isolation.py |  15 +++
+ 9 files changed, 308 insertions(+), 134 deletions(-)
+ls: cannot access '.git/index.lock': No such file or directory

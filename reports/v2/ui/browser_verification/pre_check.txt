@@ -1,0 +1,40 @@
+## refs
+feature/v2-demo
+c93a3e21a73eb4ea405df23dd34b37ec03d16745
+11bcc2f25fa99d38dcef913c46e7920640854228
+11bcc2f25fa99d38dcef913c46e7920640854228
+11bcc2f25fa99d38dcef913c46e7920640854228
+## status (excluding untracked evidence dirs)
+ M v2/app/__init__.py
+ M v2/app/i18n.py
+ M v2/app/main.py
+ M v2/app/static/css/label.css
+ M v2/app/templates/base.html
+ M v2/app/templates/error.html
+ M v2/app/templates/label.html
+ M v2/tests/test_routes.py
+ M v2/tests/test_version_isolation.py
+?? v2/app/presentation.py
+?? v2/app/templates/_icons.html
+?? v2/tests/test_ui_v2.py
+## diff --cached
+## V2-A code unchanged since development evidence
+git diff == development/git_diff.patch
+new files == development/new_files_content.txt
+## R3 (expect only 9 V2-A files differ)
+./v2/app/__init__.py: FAILED
+./v2/app/i18n.py: FAILED
+./v2/app/main.py: FAILED
+./v2/app/static/css/label.css: FAILED
+./v2/app/templates/base.html: FAILED
+./v2/app/templates/error.html: FAILED
+./v2/app/templates/label.html: FAILED
+./v2/tests/test_routes.py: FAILED
+./v2/tests/test_version_isolation.py: FAILED
+## V1 / key files
+V1 18 + gen_qr + v2 products.json OK
+## index
+7b21ad505b8b3faeae95f910230bbe0fe671912529809ddd2a8449da2c4c7a5e *.git/index
+ls: cannot access '.git/index.lock': No such file or directory
+## ports
+8000/8001/9222/9223 free

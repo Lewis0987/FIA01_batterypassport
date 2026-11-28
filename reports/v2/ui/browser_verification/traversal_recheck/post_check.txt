@@ -1,0 +1,32 @@
+## code SHA256 post vs pre
+- /tmp/code_post.txt differ: char 1, line 1
+git diff == refinement/git_diff_vs_HEAD.patch
+404 existing evidence files OK
+9127a4e051df06a8162508d3f937910b6ad0efdc6898abe2e8e717432aa98b9d *reports/v2/ui/browser_verification/http_checks.txt
+afd18224eab159d162ba1c1816b149651d1441004cfb56e8be87b3af822f602f *reports/v2/ui/browser_verification/http_checks_traversal_note.txt
+## git
+c93a3e21a73eb4ea405df23dd34b37ec03d16745
+11bcc2f25fa99d38dcef913c46e7920640854228
+11bcc2f25fa99d38dcef913c46e7920640854228
+11bcc2f25fa99d38dcef913c46e7920640854228
+7b21ad505b8b3faeae95f910230bbe0fe671912529809ddd2a8449da2c4c7a5e *.git/index
+ls: cannot access '.git/index.lock': No such file or directory
+ M v2/app/__init__.py
+ M v2/app/i18n.py
+ M v2/app/main.py
+ M v2/app/static/css/label.css
+ M v2/app/templates/base.html
+ M v2/app/templates/error.html
+ M v2/app/templates/label.html
+ M v2/tests/test_routes.py
+ M v2/tests/test_version_isolation.py
+?? v2/app/presentation.py
+?? v2/app/templates/_icons.html
+?? v2/tests/test_ui_v2.py
+
+## CORRECTION: the 'differ: char 1, line 1' above is a comparison artifact
+- The SHA list extracted from pre_check.txt also contained the .git/index line (26 lines vs 25 code lines).
+- Corrected comparison (pre_check code lines without .git/index vs post):
+  25 code/data files: IDENTICAL (v1/app, v2/app incl. templates/CSS/presentation.py, both products.json, tools/gen_qr.py)
+- .git/index pre=7b21ad505b8b3fae
+ls: cannot acces… post=7b21ad505b8b3fae…

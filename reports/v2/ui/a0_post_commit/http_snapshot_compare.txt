@@ -1,0 +1,18 @@
+v1 vs reports/v2/restructure/r0_snapshot: responses=42 status=42 headers=41 body_sha=42 body_bytes=42
+  DIFF css: status=True headers=False body_sha=True bytes=True
+    new=[["accept-ranges", "bytes"], ["cache-control", "no-store"], ["content-length", "2501"], ["content-type", "text/css; charset=utf-8"], ["etag", "\"623c12022ffd62e3e63f2d82fb0017f7\""], ["last-modified", "Fri, 27 Nov 2026 23:45:53 GMT"], ["referrer-policy", "no-referrer"], ["x-content-type-options", "nosniff"], ["x-robots-tag", "noindex, nofollow"]]
+    old=[["accept-ranges", "bytes"], ["cache-control", "no-store"], ["content-length", "2501"], ["content-type", "text/css; charset=utf-8"], ["etag", "\"e4c517967191ae61567a05c2870c751c\""], ["last-modified", "Fri, 27 Nov 2026 09:35:10 GMT"], ["referrer-policy", "no-referrer"], ["x-content-type-options", "nosniff"], ["x-robots-tag", "noindex, nofollow"]]
+v1 vs reports/v2/restructure/r1_snapshot: responses=42 status=42 headers=41 body_sha=42 body_bytes=42
+  DIFF css: status=True headers=False body_sha=True bytes=True
+    new=[["accept-ranges", "bytes"], ["cache-control", "no-store"], ["content-length", "2501"], ["content-type", "text/css; charset=utf-8"], ["etag", "\"623c12022ffd62e3e63f2d82fb0017f7\""], ["last-modified", "Fri, 27 Nov 2026 23:45:53 GMT"], ["referrer-policy", "no-referrer"], ["x-content-type-options", "nosniff"], ["x-robots-tag", "noindex, nofollow"]]
+    old=[["accept-ranges", "bytes"], ["cache-control", "no-store"], ["content-length", "2501"], ["content-type", "text/css; charset=utf-8"], ["etag", "\"e4c517967191ae61567a05c2870c751c\""], ["last-modified", "Fri, 27 Nov 2026 09:35:10 GMT"], ["referrer-policy", "no-referrer"], ["x-content-type-options", "nosniff"], ["x-robots-tag", "noindex, nofollow"]]
+v1 vs reports/v2/restructure/r2_snapshot_v1: responses=42 status=42 headers=41 body_sha=42 body_bytes=42
+  DIFF css: status=True headers=False body_sha=True bytes=True
+    new=[["accept-ranges", "bytes"], ["cache-control", "no-store"], ["content-length", "2501"], ["content-type", "text/css; charset=utf-8"], ["etag", "\"623c12022ffd62e3e63f2d82fb0017f7\""], ["last-modified", "Fri, 27 Nov 2026 23:45:53 GMT"], ["referrer-policy", "no-referrer"], ["x-content-type-options", "nosniff"], ["x-robots-tag", "noindex, nofollow"]]
+    old=[["accept-ranges", "bytes"], ["cache-control", "no-store"], ["content-length", "2501"], ["content-type", "text/css; charset=utf-8"], ["etag", "\"e4c517967191ae61567a05c2870c751c\""], ["last-modified", "Fri, 27 Nov 2026 09:35:10 GMT"], ["referrer-policy", "no-referrer"], ["x-content-type-options", "nosniff"], ["x-robots-tag", "noindex, nofollow"]]
+v1 vs reports/v2/ui/a0_fix/snapshot_v1: responses=42 status=42 headers=42 body_sha=42 body_bytes=42
+v2 vs reports/v2/restructure/r2_snapshot_v2: responses=42 status=42 headers=41 body_sha=42 body_bytes=42
+  DIFF css: status=True headers=False body_sha=True bytes=True
+    new=[["accept-ranges", "bytes"], ["cache-control", "no-store"], ["content-length", "2501"], ["content-type", "text/css; charset=utf-8"], ["etag", "\"26de9c0856f200b67b1cbb6424ee4624\""], ["last-modified", "Fri, 27 Nov 2026 23:45:53 GMT"], ["referrer-policy", "no-referrer"], ["x-content-type-options", "nosniff"], ["x-robots-tag", "noindex, nofollow"]]
+    old=[["accept-ranges", "bytes"], ["cache-control", "no-store"], ["content-length", "2501"], ["content-type", "text/css; charset=utf-8"], ["etag", "\"e4c517967191ae61567a05c2870c751c\""], ["last-modified", "Fri, 27 Nov 2026 09:35:10 GMT"], ["referrer-policy", "no-referrer"], ["x-content-type-options", "nosniff"], ["x-robots-tag", "noindex, nofollow"]]
+v2 vs reports/v2/ui/a0_fix/snapshot_v2: responses=42 status=42 headers=42 body_sha=42 body_bytes=42

@@ -1,0 +1,128 @@
+## refs
+feature/v2-demo
+c93a3e21a73eb4ea405df23dd34b37ec03d16745
+af6fcd786e46a406fef111303e0b9f333886b329
+11bcc2f25fa99d38dcef913c46e7920640854228
+11bcc2f25fa99d38dcef913c46e7920640854228
+11bcc2f25fa99d38dcef913c46e7920640854228
+refs/heads/develop 11bcc2f25fa99d38dcef913c46e7920640854228
+refs/heads/feature/v2-demo c93a3e21a73eb4ea405df23dd34b37ec03d16745
+refs/heads/main 11bcc2f25fa99d38dcef913c46e7920640854228
+refs/tags/v1.0-demo 54d68788585d7550c8d061f8a32e3e34241dc60b
+## commit
+c93a3e21a73eb4ea405df23dd34b37ec03d16745
+af6fcd786e46a406fef111303e0b9f333886b329
+Git換行規則修正_統一LF及維護原始驗收基準
+    153 A
+## index
+7b21ad505b8b3faeae95f910230bbe0fe671912529809ddd2a8449da2c4c7a5e *.git/index
+ls: cannot access '.git/index.lock': No such file or directory
+## ls-files -s count
+458
+## status (porcelain, -uall)
+?? reports/v2/ui/a0_post_commit/attr_check.txt
+?? reports/v2/ui/a0_post_commit/eol_crlf_files.txt
+?? reports/v2/ui/a0_post_commit/eol_summary.txt
+?? reports/v2/ui/a0_post_commit/git_state.txt
+?? reports/v2/ui/a0_post_commit/http_snapshot_compare.txt
+?? reports/v2/ui/a0_post_commit/pip_check.txt
+?? reports/v2/ui/a0_post_commit/pytest_all.txt
+?? reports/v2/ui/a0_post_commit/pytest_v1.txt
+?? reports/v2/ui/a0_post_commit/pytest_v2.txt
+?? reports/v2/ui/a0_post_commit/snapshot_v1/bodies/css.bin
+?? reports/v2/ui/a0_post_commit/snapshot_v1/bodies/e404_combo.bin
+?? reports/v2/ui/a0_post_commit/snapshot_v1/bodies/e404_data.bin
+?? reports/v2/ui/a0_post_commit/snapshot_v1/bodies/e404_docs.bin
+?? reports/v2/ui/a0_post_commit/snapshot_v1/bodies/e404_invalid_chars.bin
+?? reports/v2/ui/a0_post_commit/snapshot_v1/bodies/e404_openapi.bin
+?? reports/v2/ui/a0_post_commit/snapshot_v1/bodies/e404_path.bin
+?? reports/v2/ui/a0_post_commit/snapshot_v1/bodies/e404_redoc.bin
+?? reports/v2/ui/a0_post_commit/snapshot_v1/bodies/e404_root.bin
+?? reports/v2/ui/a0_post_commit/snapshot_v1/bodies/e404_traversal.bin
+?? reports/v2/ui/a0_post_commit/snapshot_v1/bodies/e404_unknown_sn.bin
+?? reports/v2/ui/a0_post_commit/snapshot_v1/bodies/e404_unknown_sn_zhTW.bin
+?? reports/v2/ui/a0_post_commit/snapshot_v1/bodies/e404_unknown_type.bin
+?? reports/v2/ui/a0_post_commit/snapshot_v1/bodies/e405_delete.bin
+?? reports/v2/ui/a0_post_commit/snapshot_v1/bodies/e405_post.bin
+?? reports/v2/ui/a0_post_commit/snapshot_v1/bodies/e405_put_zhTW.bin
+?? reports/v2/ui/a0_post_commit/snapshot_v1/bodies/e500_en.bin
+?? reports/v2/ui/a0_post_commit/snapshot_v1/bodies/e500_zhTW.bin
+?? reports/v2/ui/a0_post_commit/snapshot_v1/bodies/e503_en.bin
+?? reports/v2/ui/a0_post_commit/snapshot_v1/bodies/e503_zhTW.bin
+?? reports/v2/ui/a0_post_commit/snapshot_v1/bodies/label_9875513-04158_default.bin
+?? reports/v2/ui/a0_post_commit/snapshot_v1/bodies/label_9875513-04158_en.bin
+?? reports/v2/ui/a0_post_commit/snapshot_v1/bodies/label_9875513-04158_invalid.bin
+?? reports/v2/ui/a0_post_commit/snapshot_v1/bodies/label_9875513-04158_zhTW.bin
+?? reports/v2/ui/a0_post_commit/snapshot_v1/bodies/label_9875513-04159_default.bin
+?? reports/v2/ui/a0_post_commit/snapshot_v1/bodies/label_9875513-04159_en.bin
+?? reports/v2/ui/a0_post_commit/snapshot_v1/bodies/label_9875513-04159_invalid.bin
+?? reports/v2/ui/a0_post_commit/snapshot_v1/bodies/label_9875513-04159_zhTW.bin
+?? reports/v2/ui/a0_post_commit/snapshot_v1/bodies/label_9875513-04160_default.bin
+?? reports/v2/ui/a0_post_commit/snapshot_v1/bodies/label_9875513-04160_en.bin
+?? reports/v2/ui/a0_post_commit/snapshot_v1/bodies/label_9875513-04160_invalid.bin
+?? reports/v2/ui/a0_post_commit/snapshot_v1/bodies/label_9875513-04160_zhTW.bin
+?? reports/v2/ui/a0_post_commit/snapshot_v1/bodies/label_9875513-04161_default.bin
+?? reports/v2/ui/a0_post_commit/snapshot_v1/bodies/label_9875513-04161_en.bin
+?? reports/v2/ui/a0_post_commit/snapshot_v1/bodies/label_9875513-04161_invalid.bin
+?? reports/v2/ui/a0_post_commit/snapshot_v1/bodies/label_9875513-04161_zhTW.bin
+?? reports/v2/ui/a0_post_commit/snapshot_v1/bodies/label_9875513-04162_default.bin
+?? reports/v2/ui/a0_post_commit/snapshot_v1/bodies/label_9875513-04162_en.bin
+?? reports/v2/ui/a0_post_commit/snapshot_v1/bodies/label_9875513-04162_invalid.bin
+?? reports/v2/ui/a0_post_commit/snapshot_v1/bodies/label_9875513-04162_zhTW.bin
+?? reports/v2/ui/a0_post_commit/snapshot_v1/bodies/static_redirect.bin
+?? reports/v2/ui/a0_post_commit/snapshot_v1/bodies/static_slash.bin
+?? reports/v2/ui/a0_post_commit/snapshot_v1/manifest.tsv
+?? reports/v2/ui/a0_post_commit/snapshot_v2/bodies/css.bin
+?? reports/v2/ui/a0_post_commit/snapshot_v2/bodies/e404_combo.bin
+?? reports/v2/ui/a0_post_commit/snapshot_v2/bodies/e404_data.bin
+?? reports/v2/ui/a0_post_commit/snapshot_v2/bodies/e404_docs.bin
+?? reports/v2/ui/a0_post_commit/snapshot_v2/bodies/e404_invalid_chars.bin
+?? reports/v2/ui/a0_post_commit/snapshot_v2/bodies/e404_openapi.bin
+?? reports/v2/ui/a0_post_commit/snapshot_v2/bodies/e404_path.bin
+?? reports/v2/ui/a0_post_commit/snapshot_v2/bodies/e404_redoc.bin
+?? reports/v2/ui/a0_post_commit/snapshot_v2/bodies/e404_root.bin
+?? reports/v2/ui/a0_post_commit/snapshot_v2/bodies/e404_traversal.bin
+?? reports/v2/ui/a0_post_commit/snapshot_v2/bodies/e404_unknown_sn.bin
+?? reports/v2/ui/a0_post_commit/snapshot_v2/bodies/e404_unknown_sn_zhTW.bin
+?? reports/v2/ui/a0_post_commit/snapshot_v2/bodies/e404_unknown_type.bin
+?? reports/v2/ui/a0_post_commit/snapshot_v2/bodies/e405_delete.bin
+?? reports/v2/ui/a0_post_commit/snapshot_v2/bodies/e405_post.bin
+?? reports/v2/ui/a0_post_commit/snapshot_v2/bodies/e405_put_zhTW.bin
+?? reports/v2/ui/a0_post_commit/snapshot_v2/bodies/e500_en.bin
+?? reports/v2/ui/a0_post_commit/snapshot_v2/bodies/e500_zhTW.bin
+?? reports/v2/ui/a0_post_commit/snapshot_v2/bodies/e503_en.bin
+?? reports/v2/ui/a0_post_commit/snapshot_v2/bodies/e503_zhTW.bin
+?? reports/v2/ui/a0_post_commit/snapshot_v2/bodies/label_9875513-04158_default.bin
+?? reports/v2/ui/a0_post_commit/snapshot_v2/bodies/label_9875513-04158_en.bin
+?? reports/v2/ui/a0_post_commit/snapshot_v2/bodies/label_9875513-04158_invalid.bin
+?? reports/v2/ui/a0_post_commit/snapshot_v2/bodies/label_9875513-04158_zhTW.bin
+?? reports/v2/ui/a0_post_commit/snapshot_v2/bodies/label_9875513-04159_default.bin
+?? reports/v2/ui/a0_post_commit/snapshot_v2/bodies/label_9875513-04159_en.bin
+?? reports/v2/ui/a0_post_commit/snapshot_v2/bodies/label_9875513-04159_invalid.bin
+?? reports/v2/ui/a0_post_commit/snapshot_v2/bodies/label_9875513-04159_zhTW.bin
+?? reports/v2/ui/a0_post_commit/snapshot_v2/bodies/label_9875513-04160_default.bin
+?? reports/v2/ui/a0_post_commit/snapshot_v2/bodies/label_9875513-04160_en.bin
+?? reports/v2/ui/a0_post_commit/snapshot_v2/bodies/label_9875513-04160_invalid.bin
+?? reports/v2/ui/a0_post_commit/snapshot_v2/bodies/label_9875513-04160_zhTW.bin
+?? reports/v2/ui/a0_post_commit/snapshot_v2/bodies/label_9875513-04161_default.bin
+?? reports/v2/ui/a0_post_commit/snapshot_v2/bodies/label_9875513-04161_en.bin
+?? reports/v2/ui/a0_post_commit/snapshot_v2/bodies/label_9875513-04161_invalid.bin
+?? reports/v2/ui/a0_post_commit/snapshot_v2/bodies/label_9875513-04161_zhTW.bin
+?? reports/v2/ui/a0_post_commit/snapshot_v2/bodies/label_9875513-04162_default.bin
+?? reports/v2/ui/a0_post_commit/snapshot_v2/bodies/label_9875513-04162_en.bin
+?? reports/v2/ui/a0_post_commit/snapshot_v2/bodies/label_9875513-04162_invalid.bin
+?? reports/v2/ui/a0_post_commit/snapshot_v2/bodies/label_9875513-04162_zhTW.bin
+?? reports/v2/ui/a0_post_commit/snapshot_v2/bodies/static_redirect.bin
+?? reports/v2/ui/a0_post_commit/snapshot_v2/bodies/static_slash.bin
+?? reports/v2/ui/a0_post_commit/snapshot_v2/manifest.tsv
+?? reports/v2/ui/a0_post_commit/verify_checks.txt
+?? reports/v2/ui/a0_post_commit/verify_checks_CORRECTION.txt
+status_exit=0
+## diff
+diff_exit=0
+## diff --cached
+cached_exit=0
+## config files sha
+a2b169c777319a0611651f9bb21ee358ca8d63aacc965d068c0ddf205901c37a */c/Program Files/Git/etc/gitconfig
+7b7c2d77ff3e9a3090f22389f9beb6fc8fc878589469b0188d55be0e105768c4 */c/Users/Water/.gitconfig
+05becdb83bb897f6103c8d91439e2e9092144edf5b3955a746fce4975c12bfdc *.git/config

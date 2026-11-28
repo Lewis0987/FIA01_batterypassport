@@ -1,0 +1,1023 @@
+{
+ "browser": "edge",
+ "version": "Edg/158.0.4370.45",
+ "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0",
+ "pages": [
+  {
+   "name": "v2_en_390",
+   "url": "http://127.0.0.1:8001/FIA01/9875513-04158?lang=en",
+   "requestedWidth": 390,
+   "innerWidth": 390,
+   "clientWidth": 390,
+   "scrollWidth": 390,
+   "docHeight": 2197,
+   "hScroll": false,
+   "mq600": false,
+   "mq960": false,
+   "lang": "en",
+   "title": "FIA01 9875513-04158 · ETICA",
+   "cards": 8,
+   "cardOrder": [
+    "identification",
+    "label",
+    "manufacturing",
+    "specifications",
+    "certification",
+    "safety",
+    "environmental",
+    "documents"
+   ],
+   "columns": 1,
+   "cardWidth": 358,
+   "overlap": [],
+   "trunc": [],
+   "icons": [
+    [
+     20,
+     20
+    ],
+    [
+     16,
+     16
+    ]
+   ],
+   "iconsSquare": true,
+   "headerOverlap": false,
+   "fields": [
+    [
+     "product_type",
+     "value",
+     "FIA01"
+    ],
+    [
+     "product_sn",
+     "value",
+     "9875513-04158"
+    ],
+    [
+     "model",
+     "na",
+     "N/A"
+    ],
+    [
+     "part_number",
+     "na",
+     "N/A"
+    ],
+    [
+     "label_date",
+     "value",
+     "2026-11-30"
+    ],
+    [
+     "label_version",
+     "na",
+     "N/A"
+    ],
+    [
+     "last_updated",
+     "na",
+     "N/A"
+    ],
+    [
+     "manufacturing_place",
+     "na",
+     "N/A"
+    ],
+    [
+     "manufacturing_date",
+     "na",
+     "N/A"
+    ],
+    [
+     "manufacturer",
+     "na",
+     "N/A"
+    ],
+    [
+     "voltage",
+     "value",
+     "3.6 V"
+    ],
+    [
+     "rated_capacity",
+     "na",
+     "N/A"
+    ],
+    [
+     "mass",
+     "na",
+     "N/A"
+    ],
+    [
+     "chemistry",
+     "na",
+     "N/A"
+    ],
+    [
+     "ul_information",
+     "na",
+     "N/A"
+    ],
+    [
+     "other_certifications",
+     "na",
+     "N/A"
+    ],
+    [
+     "safety_precautions",
+     "na",
+     "N/A"
+    ],
+    [
+     "extinguishing_agent",
+     "na",
+     "N/A"
+    ],
+    [
+     "hazardous_substances",
+     "na",
+     "N/A"
+    ],
+    [
+     "disposal_recycling",
+     "na",
+     "N/A"
+    ],
+    [
+     "collection_symbols",
+     "na",
+     "N/A"
+    ],
+    [
+     "documents",
+     "na",
+     "N/A"
+    ]
+   ],
+   "links": [
+    "?lang=en",
+    "?lang=zh-TW"
+   ],
+   "imgs": 0,
+   "scripts": 0,
+   "demo": "V2 Demo — sample data only, not actual product information.",
+   "cookie": "",
+   "requests": [
+    "http://127.0.0.1:8001/FIA01/9875513-04158?lang=en",
+    "http://127.0.0.1:8001/static/css/label.css",
+    "http://127.0.0.1:8001/favicon.ico"
+   ],
+   "external": [],
+   "console": [
+    "log.error: Failed to load resource: the server responded with a status of 404 (Not Found) http://127.0.0.1:8001/favicon.ico"
+   ],
+   "cookies": 0,
+   "screenshot": "v2_en_390.png"
+  },
+  {
+   "name": "v2_zhTW_390",
+   "url": "http://127.0.0.1:8001/FIA01/9875513-04158?lang=zh-TW",
+   "requestedWidth": 390,
+   "innerWidth": 390,
+   "clientWidth": 390,
+   "scrollWidth": 390,
+   "docHeight": 2176,
+   "hScroll": false,
+   "mq600": false,
+   "mq960": false,
+   "lang": "zh-TW",
+   "title": "FIA01 9875513-04158 · ETICA",
+   "cards": 8,
+   "cardOrder": [
+    "identification",
+    "label",
+    "manufacturing",
+    "specifications",
+    "certification",
+    "safety",
+    "environmental",
+    "documents"
+   ],
+   "columns": 1,
+   "cardWidth": 358,
+   "overlap": [],
+   "trunc": [],
+   "icons": [
+    [
+     20,
+     20
+    ],
+    [
+     16,
+     16
+    ]
+   ],
+   "iconsSquare": true,
+   "headerOverlap": false,
+   "fields": [
+    [
+     "product_type",
+     "value",
+     "FIA01"
+    ],
+    [
+     "product_sn",
+     "value",
+     "9875513-04158"
+    ],
+    [
+     "model",
+     "na",
+     "N/A"
+    ],
+    [
+     "part_number",
+     "na",
+     "N/A"
+    ],
+    [
+     "label_date",
+     "value",
+     "2026-11-30"
+    ],
+    [
+     "label_version",
+     "na",
+     "N/A"
+    ],
+    [
+     "last_updated",
+     "na",
+     "N/A"
+    ],
+    [
+     "manufacturing_place",
+     "na",
+     "N/A"
+    ],
+    [
+     "manufacturing_date",
+     "na",
+     "N/A"
+    ],
+    [
+     "manufacturer",
+     "na",
+     "N/A"
+    ],
+    [
+     "voltage",
+     "value",
+     "3.6 V"
+    ],
+    [
+     "rated_capacity",
+     "na",
+     "N/A"
+    ],
+    [
+     "mass",
+     "na",
+     "N/A"
+    ],
+    [
+     "chemistry",
+     "na",
+     "N/A"
+    ],
+    [
+     "ul_information",
+     "na",
+     "N/A"
+    ],
+    [
+     "other_certifications",
+     "na",
+     "N/A"
+    ],
+    [
+     "safety_precautions",
+     "na",
+     "N/A"
+    ],
+    [
+     "extinguishing_agent",
+     "na",
+     "N/A"
+    ],
+    [
+     "hazardous_substances",
+     "na",
+     "N/A"
+    ],
+    [
+     "disposal_recycling",
+     "na",
+     "N/A"
+    ],
+    [
+     "collection_symbols",
+     "na",
+     "N/A"
+    ],
+    [
+     "documents",
+     "na",
+     "N/A"
+    ]
+   ],
+   "links": [
+    "?lang=en",
+    "?lang=zh-TW"
+   ],
+   "imgs": 0,
+   "scripts": 0,
+   "demo": "V2 Demo — 僅為示範資料，非正式產品資訊。",
+   "cookie": "",
+   "requests": [
+    "http://127.0.0.1:8001/FIA01/9875513-04158?lang=zh-TW",
+    "http://127.0.0.1:8001/static/css/label.css"
+   ],
+   "external": [],
+   "console": [],
+   "cookies": 0,
+   "screenshot": "v2_zhTW_390.png"
+  },
+  {
+   "name": "v2_en_1280",
+   "url": "http://127.0.0.1:8001/FIA01/9875513-04158?lang=en",
+   "requestedWidth": 1280,
+   "innerWidth": 1280,
+   "clientWidth": 1265,
+   "scrollWidth": 1265,
+   "docHeight": 1339,
+   "hScroll": false,
+   "mq600": true,
+   "mq960": true,
+   "lang": "en",
+   "title": "FIA01 9875513-04158 · ETICA",
+   "cards": 8,
+   "cardOrder": [
+    "identification",
+    "label",
+    "manufacturing",
+    "specifications",
+    "certification",
+    "safety",
+    "environmental",
+    "documents"
+   ],
+   "columns": 2,
+   "cardWidth": 496,
+   "overlap": [],
+   "trunc": [],
+   "icons": [
+    [
+     20,
+     20
+    ],
+    [
+     16,
+     16
+    ]
+   ],
+   "iconsSquare": true,
+   "headerOverlap": false,
+   "fields": [
+    [
+     "product_type",
+     "value",
+     "FIA01"
+    ],
+    [
+     "product_sn",
+     "value",
+     "9875513-04158"
+    ],
+    [
+     "model",
+     "na",
+     "N/A"
+    ],
+    [
+     "part_number",
+     "na",
+     "N/A"
+    ],
+    [
+     "label_date",
+     "value",
+     "2026-11-30"
+    ],
+    [
+     "label_version",
+     "na",
+     "N/A"
+    ],
+    [
+     "last_updated",
+     "na",
+     "N/A"
+    ],
+    [
+     "manufacturing_place",
+     "na",
+     "N/A"
+    ],
+    [
+     "manufacturing_date",
+     "na",
+     "N/A"
+    ],
+    [
+     "manufacturer",
+     "na",
+     "N/A"
+    ],
+    [
+     "voltage",
+     "value",
+     "3.6 V"
+    ],
+    [
+     "rated_capacity",
+     "na",
+     "N/A"
+    ],
+    [
+     "mass",
+     "na",
+     "N/A"
+    ],
+    [
+     "chemistry",
+     "na",
+     "N/A"
+    ],
+    [
+     "ul_information",
+     "na",
+     "N/A"
+    ],
+    [
+     "other_certifications",
+     "na",
+     "N/A"
+    ],
+    [
+     "safety_precautions",
+     "na",
+     "N/A"
+    ],
+    [
+     "extinguishing_agent",
+     "na",
+     "N/A"
+    ],
+    [
+     "hazardous_substances",
+     "na",
+     "N/A"
+    ],
+    [
+     "disposal_recycling",
+     "na",
+     "N/A"
+    ],
+    [
+     "collection_symbols",
+     "na",
+     "N/A"
+    ],
+    [
+     "documents",
+     "na",
+     "N/A"
+    ]
+   ],
+   "links": [
+    "?lang=en",
+    "?lang=zh-TW"
+   ],
+   "imgs": 0,
+   "scripts": 0,
+   "demo": "V2 Demo — sample data only, not actual product information.",
+   "cookie": "",
+   "requests": [
+    "http://127.0.0.1:8001/FIA01/9875513-04158?lang=en",
+    "http://127.0.0.1:8001/static/css/label.css"
+   ],
+   "external": [],
+   "console": [],
+   "cookies": 0,
+   "screenshot": "v2_en_1280.png"
+  },
+  {
+   "name": "v1_en_390",
+   "url": "http://127.0.0.1:8000/FIA01/9875513-04158",
+   "requestedWidth": 390,
+   "innerWidth": 390,
+   "clientWidth": 390,
+   "scrollWidth": 390,
+   "docHeight": 800,
+   "hScroll": false,
+   "mq600": false,
+   "mq960": false,
+   "lang": "en",
+   "title": "FIA01 9875513-04158 · ETICA",
+   "cards": 0,
+   "cardOrder": [],
+   "columns": 0,
+   "cardWidth": null,
+   "overlap": [],
+   "trunc": [],
+   "icons": [],
+   "iconsSquare": true,
+   "headerOverlap": false,
+   "fields": [
+    [
+     "product_type",
+     "",
+     "FIA01"
+    ],
+    [
+     "product_sn",
+     "",
+     "9875513-04158"
+    ],
+    [
+     "label_date",
+     "",
+     "2026-11-30"
+    ],
+    [
+     "voltage",
+     "",
+     "3.6 V"
+    ],
+    [
+     "ul_information",
+     "",
+     "UL Information not yet available"
+    ]
+   ],
+   "links": [
+    "?lang=zh-TW",
+    "?lang=en"
+   ],
+   "imgs": 0,
+   "scripts": 0,
+   "demo": "V1 Demo — sample data only, not actual product information.",
+   "cookie": "",
+   "requests": [
+    "http://127.0.0.1:8000/FIA01/9875513-04158",
+    "http://127.0.0.1:8000/static/css/label.css",
+    "http://127.0.0.1:8000/favicon.ico"
+   ],
+   "external": [],
+   "console": [
+    "log.error: Failed to load resource: the server responded with a status of 404 (Not Found) http://127.0.0.1:8000/favicon.ico"
+   ],
+   "cookies": 0,
+   "screenshot": "v1_en_390.png"
+  },
+  {
+   "name": "v2_error404_en_390",
+   "url": "http://127.0.0.1:8001/FIA01/0000000-00000",
+   "requestedWidth": 390,
+   "innerWidth": 390,
+   "clientWidth": 390,
+   "scrollWidth": 390,
+   "docHeight": 800,
+   "hScroll": false,
+   "mq600": false,
+   "mq960": false,
+   "lang": "en",
+   "title": "Product not found · ETICA",
+   "cards": 0,
+   "cardOrder": [],
+   "columns": 0,
+   "cardWidth": null,
+   "overlap": [],
+   "trunc": [],
+   "icons": [
+    [
+     20,
+     20
+    ],
+    [
+     16,
+     16
+    ]
+   ],
+   "iconsSquare": true,
+   "headerOverlap": false,
+   "fields": [],
+   "links": [
+    "?lang=en",
+    "?lang=zh-TW"
+   ],
+   "imgs": 0,
+   "scripts": 0,
+   "demo": "V2 Demo — sample data only, not actual product information.",
+   "cookie": "",
+   "requests": [
+    "http://127.0.0.1:8001/FIA01/0000000-00000",
+    "http://127.0.0.1:8001/static/css/label.css"
+   ],
+   "external": [],
+   "console": [
+    "log.error: Failed to load resource: the server responded with a status of 404 (Not Found) http://127.0.0.1:8001/FIA01/0000000-00000"
+   ],
+   "cookies": 0,
+   "screenshot": "v2_error404_en_390.png"
+  },
+  {
+   "name": "lang_closed_390",
+   "url": "http://127.0.0.1:8001/FIA01/9875513-04158",
+   "requestedWidth": 390,
+   "innerWidth": 390,
+   "clientWidth": 390,
+   "scrollWidth": 390,
+   "docHeight": 2197,
+   "hScroll": false,
+   "mq600": false,
+   "mq960": false,
+   "lang": "en",
+   "title": "FIA01 9875513-04158 · ETICA",
+   "cards": 8,
+   "cardOrder": [
+    "identification",
+    "label",
+    "manufacturing",
+    "specifications",
+    "certification",
+    "safety",
+    "environmental",
+    "documents"
+   ],
+   "columns": 1,
+   "cardWidth": 358,
+   "overlap": [],
+   "trunc": [],
+   "icons": [
+    [
+     20,
+     20
+    ],
+    [
+     16,
+     16
+    ]
+   ],
+   "iconsSquare": true,
+   "headerOverlap": false,
+   "fields": [
+    [
+     "product_type",
+     "value",
+     "FIA01"
+    ],
+    [
+     "product_sn",
+     "value",
+     "9875513-04158"
+    ],
+    [
+     "model",
+     "na",
+     "N/A"
+    ],
+    [
+     "part_number",
+     "na",
+     "N/A"
+    ],
+    [
+     "label_date",
+     "value",
+     "2026-11-30"
+    ],
+    [
+     "label_version",
+     "na",
+     "N/A"
+    ],
+    [
+     "last_updated",
+     "na",
+     "N/A"
+    ],
+    [
+     "manufacturing_place",
+     "na",
+     "N/A"
+    ],
+    [
+     "manufacturing_date",
+     "na",
+     "N/A"
+    ],
+    [
+     "manufacturer",
+     "na",
+     "N/A"
+    ],
+    [
+     "voltage",
+     "value",
+     "3.6 V"
+    ],
+    [
+     "rated_capacity",
+     "na",
+     "N/A"
+    ],
+    [
+     "mass",
+     "na",
+     "N/A"
+    ],
+    [
+     "chemistry",
+     "na",
+     "N/A"
+    ],
+    [
+     "ul_information",
+     "na",
+     "N/A"
+    ],
+    [
+     "other_certifications",
+     "na",
+     "N/A"
+    ],
+    [
+     "safety_precautions",
+     "na",
+     "N/A"
+    ],
+    [
+     "extinguishing_agent",
+     "na",
+     "N/A"
+    ],
+    [
+     "hazardous_substances",
+     "na",
+     "N/A"
+    ],
+    [
+     "disposal_recycling",
+     "na",
+     "N/A"
+    ],
+    [
+     "collection_symbols",
+     "na",
+     "N/A"
+    ],
+    [
+     "documents",
+     "na",
+     "N/A"
+    ]
+   ],
+   "links": [
+    "?lang=en",
+    "?lang=zh-TW"
+   ],
+   "imgs": 0,
+   "scripts": 0,
+   "demo": "V2 Demo — sample data only, not actual product information.",
+   "cookie": "",
+   "requests": [
+    "http://127.0.0.1:8001/FIA01/9875513-04158",
+    "http://127.0.0.1:8001/static/css/label.css"
+   ],
+   "external": [],
+   "console": [],
+   "cookies": 0,
+   "screenshot": null
+  },
+  {
+   "name": "kbd_start",
+   "url": "http://127.0.0.1:8001/FIA01/9875513-04158?lang=zh-TW",
+   "requestedWidth": 390,
+   "innerWidth": 390,
+   "clientWidth": 390,
+   "scrollWidth": 390,
+   "docHeight": 2176,
+   "hScroll": false,
+   "mq600": false,
+   "mq960": false,
+   "lang": "zh-TW",
+   "title": "FIA01 9875513-04158 · ETICA",
+   "cards": 8,
+   "cardOrder": [
+    "identification",
+    "label",
+    "manufacturing",
+    "specifications",
+    "certification",
+    "safety",
+    "environmental",
+    "documents"
+   ],
+   "columns": 1,
+   "cardWidth": 358,
+   "overlap": [],
+   "trunc": [],
+   "icons": [
+    [
+     20,
+     20
+    ],
+    [
+     16,
+     16
+    ]
+   ],
+   "iconsSquare": true,
+   "headerOverlap": false,
+   "fields": [
+    [
+     "product_type",
+     "value",
+     "FIA01"
+    ],
+    [
+     "product_sn",
+     "value",
+     "9875513-04158"
+    ],
+    [
+     "model",
+     "na",
+     "N/A"
+    ],
+    [
+     "part_number",
+     "na",
+     "N/A"
+    ],
+    [
+     "label_date",
+     "value",
+     "2026-11-30"
+    ],
+    [
+     "label_version",
+     "na",
+     "N/A"
+    ],
+    [
+     "last_updated",
+     "na",
+     "N/A"
+    ],
+    [
+     "manufacturing_place",
+     "na",
+     "N/A"
+    ],
+    [
+     "manufacturing_date",
+     "na",
+     "N/A"
+    ],
+    [
+     "manufacturer",
+     "na",
+     "N/A"
+    ],
+    [
+     "voltage",
+     "value",
+     "3.6 V"
+    ],
+    [
+     "rated_capacity",
+     "na",
+     "N/A"
+    ],
+    [
+     "mass",
+     "na",
+     "N/A"
+    ],
+    [
+     "chemistry",
+     "na",
+     "N/A"
+    ],
+    [
+     "ul_information",
+     "na",
+     "N/A"
+    ],
+    [
+     "other_certifications",
+     "na",
+     "N/A"
+    ],
+    [
+     "safety_precautions",
+     "na",
+     "N/A"
+    ],
+    [
+     "extinguishing_agent",
+     "na",
+     "N/A"
+    ],
+    [
+     "hazardous_substances",
+     "na",
+     "N/A"
+    ],
+    [
+     "disposal_recycling",
+     "na",
+     "N/A"
+    ],
+    [
+     "collection_symbols",
+     "na",
+     "N/A"
+    ],
+    [
+     "documents",
+     "na",
+     "N/A"
+    ]
+   ],
+   "links": [
+    "?lang=en",
+    "?lang=zh-TW"
+   ],
+   "imgs": 0,
+   "scripts": 0,
+   "demo": "V2 Demo — 僅為示範資料，非正式產品資訊。",
+   "cookie": "",
+   "requests": [
+    "http://127.0.0.1:8001/FIA01/9875513-04158?lang=zh-TW",
+    "http://127.0.0.1:8001/static/css/label.css"
+   ],
+   "external": [],
+   "console": [],
+   "cookies": 0,
+   "screenshot": null
+  }
+ ],
+ "interactions": [
+  {
+   "test": "mouse open/close @390",
+   "before": false,
+   "afterOpen": true,
+   "afterClose": false,
+   "items": [
+    [
+     "English",
+     "?lang=en",
+     "true"
+    ],
+    [
+     "繁體中文",
+     "?lang=zh-TW",
+     null
+    ]
+   ],
+   "menuVisible": true,
+   "pass": true
+  },
+  {
+   "test": "mouse select zh-TW @390",
+   "location": "http://127.0.0.1:8001/FIA01/9875513-04158?lang=zh-TW",
+   "lang": "zh-TW",
+   "sn": "9875513-04158",
+   "pass": true
+  },
+  {
+   "test": "keyboard",
+   "tabPath": [
+    "SUMMARY|繁體中文"
+   ],
+   "summaryReached": true,
+   "enterOpens": true,
+   "firstItemAfterTab": "A|?lang=en",
+   "enterOnEnglish": "http://127.0.0.1:8001/FIA01/9875513-04158?lang=en",
+   "langAfter": "en",
+   "spaceOpens": true,
+   "spaceCloses": true,
+   "pass": true
+  },
+  {
+   "test": "JavaScript disabled: summary click opens menu",
+   "open": true,
+   "pass": true
+  }
+ ]
+}

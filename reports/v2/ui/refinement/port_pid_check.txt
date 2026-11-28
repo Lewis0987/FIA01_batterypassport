@@ -1,0 +1,10 @@
+## running (from port_pid_running.txt)
+  TCP    127.0.0.1:8000         0.0.0.0:0              LISTENING       12172
+  TCP    127.0.0.1:8001         0.0.0.0:0              LISTENING       60088
+## after stop (2026-11-28 10:36:19)
+8000/8001: no LISTENING
+PID 12172 ended
+PID 60088 ended
+PID 57156 ended
+PID 55748 ended
+9222/9223: no LISTENING

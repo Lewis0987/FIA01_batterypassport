@@ -1,0 +1,650 @@
+============================= test session starts =============================
+platform win32 -- Python 3.14.7, pytest-9.2.0, pluggy-1.7.0
+rootdir: D:\lewis_ProJ\FIA01
+configfile: pytest.ini
+testpaths: v1/tests, v2/tests
+plugins: anyio-4.16.0
+collected 410 items
+
+v1\tests\test_data.py ..............................................     [ 11%]
+v1\tests\test_qr.py .................................................... [ 23%]
+...............................                                          [ 31%]
+v1\tests\test_routes.py ................................................ [ 43%]
+......................                                                   [ 48%]
+v2\tests\test_data.py ..............................................     [ 59%]
+v2\tests\test_qr.py .................................................... [ 72%]
+...............................                                          [ 80%]
+v2\tests\test_routes.py ................................................ [ 91%]
+......................                                                   [ 97%]
+v2\tests\test_version_isolation.py ............                          [100%]
+
+============================== warnings summary ===============================
+.venv\Lib\site-packages\fastapi\testclient.py:1
+  D:\lewis_ProJ\FIA01\.venv\Lib\site-packages\fastapi\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=================================== PASSES ====================================
+_____________ test_T01_startup_refused_on_invalid_data[not json] ______________
+------------------------------ Captured log call ------------------------------
+ERROR    fia01:main.py:45 FIA01 startup aborted: invalid JSON in C:\Users\Water\AppData\Local\Temp\claude\86ed9f054fff3252\ae1231ea-b226-4ae6-81cd-467bb90071df\scratchpad\pytest_bt_postcommit_all\test_T01_startup_refused_on_in0\bad.json: Expecting value: line 1 column 1 (char 0)
+________________ test_T01_startup_refused_on_invalid_data[[]x] ________________
+------------------------------ Captured log call ------------------------------
+ERROR    fia01:main.py:45 FIA01 startup aborted: invalid JSON in C:\Users\Water\AppData\Local\Temp\claude\86ed9f054fff3252\ae1231ea-b226-4ae6-81cd-467bb90071df\scratchpad\pytest_bt_postcommit_all\test_T01_startup_refused_on_in1\bad.json: Extra data: line 1 column 3 (char 2)
+_____________ test_T01_startup_refused_on_invalid_data[content2] ______________
+------------------------------ Captured log call ------------------------------
+ERROR    fia01:main.py:45 FIA01 startup aborted: record #1: duplicate key (product_type, product_sn) = ('FIA01', '9875513-04158')
+________________ test_T01_T04_startup_refused_on_missing_file _________________
+------------------------------ Captured log call ------------------------------
+ERROR    fia01:main.py:45 FIA01 startup aborted: cannot read data file C:\Users\Water\AppData\Local\Temp\claude\86ed9f054fff3252\ae1231ea-b226-4ae6-81cd-467bb90071df\scratchpad\pytest_bt_postcommit_all\test_T01_T04_startup_refused_o0\missing.json: [Errno 2] No such file or directory: 'C:\\Users\\Water\\AppData\\Local\\Temp\\claude\\86ed9f054fff3252\\ae1231ea-b226-4ae6-81cd-467bb90071df\\scratchpad\\pytest_bt_postcommit_all\\test_T01_T04_startup_refused_o0\\missing.json'
+__________________ test_T02_T03_runtime_invalid_then_recover __________________
+------------------------------ Captured log call ------------------------------
+ERROR    fia01:main.py:98 FIA01 label data unavailable: invalid JSON in C:\Users\Water\AppData\Local\Temp\claude\86ed9f054fff3252\ae1231ea-b226-4ae6-81cd-467bb90071df\scratchpad\pytest_bt_postcommit_all\test_T02_T03_runtime_invalid_t0\products.json: Expecting ',' delimiter: line 1 column 25 (char 24)
+ERROR    fia01:main.py:98 FIA01 label data unavailable: invalid JSON in C:\Users\Water\AppData\Local\Temp\claude\86ed9f054fff3252\ae1231ea-b226-4ae6-81cd-467bb90071df\scratchpad\pytest_bt_postcommit_all\test_T02_T03_runtime_invalid_t0\products.json: Expecting ',' delimiter: line 1 column 25 (char 24)
+__________________ test_T02_runtime_invalid_record_gives_503 __________________
+------------------------------ Captured log call ------------------------------
+ERROR    fia01:main.py:98 FIA01 label data unavailable: record #3 ('FIA01', 'X-1') is invalid: voltage: Value error, must be a positive decimal string such as "3.6"
+___________________ test_T04_runtime_missing_file_gives_503 ___________________
+------------------------------ Captured log call ------------------------------
+ERROR    fia01:main.py:98 FIA01 label data unavailable: cannot read data file C:\Users\Water\AppData\Local\Temp\claude\86ed9f054fff3252\ae1231ea-b226-4ae6-81cd-467bb90071df\scratchpad\pytest_bt_postcommit_all\test_T04_runtime_missing_file_0\products.json: [Errno 2] No such file or directory: 'C:\\Users\\Water\\AppData\\Local\\Temp\\claude\\86ed9f054fff3252\\ae1231ea-b226-4ae6-81cd-467bb90071df\\scratchpad\\pytest_bt_postcommit_all\\test_T04_runtime_missing_file_0\\products.json'
+__________________________ test_T12_500_page_no_leak __________________________
+------------------------------ Captured log call ------------------------------
+ERROR    fia01:main.py:103 FIA01 unexpected error
+Traceback (most recent call last):
+  File "D:\lewis_ProJ\FIA01\.venv\Lib\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "D:\lewis_ProJ\FIA01\.venv\Lib\site-packages\fastapi\telemetry\_asgi.py", line 151, in __call__
+    await self.app(scope, receive, send)
+  File "D:\lewis_ProJ\FIA01\.venv\Lib\site-packages\fastapi\_body_limit.py", line 80, in __call__
+    await self.app(scope, receive, send)
+  File "D:\lewis_ProJ\FIA01\.venv\Lib\site-packages\starlette\middleware\base.py", line 203, in __call__
+    response = await self.dispatch_func(request, call_next)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\lewis_ProJ\FIA01\v1\app\main.py", line 86, in add_security_headers
+    response = await call_next(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\lewis_ProJ\FIA01\.venv\Lib\site-packages\starlette\middleware\base.py", line 179, in call_next
+    raise app_exc from app_exc.__cause__ or app_exc.__context__
+  File "D:\lewis_ProJ\FIA01\.venv\Lib\site-packages\starlette\middleware\base.py", line 149, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "D:\lewis_ProJ\FIA01\.venv\Lib\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "D:\lewis_ProJ\FIA01\.venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "D:\lewis_ProJ\FIA01\.venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "D:\lewis_ProJ\FIA01\.venv\Lib\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "D:\lewis_ProJ\FIA01\.venv\Lib\site-packages\starlette\routing.py", line 683, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "D:\lewis_ProJ\FIA01\.venv\Lib\site-packages\fastapi\routing.py", line 2929, in app
+    await route.handle(scope, receive, send)
+  File "D:\lewis_ProJ\FIA01\.venv\Lib\site-packages\fastapi\routing.py", line 1375, in handle
+    await super().handle(scope, receive, send)
+  File "D:\lewis_ProJ\FIA01\.venv\Lib\site-packages\starlette\routing.py", line 289, in handle
+    await self.app(scope, receive, send)
+  File "D:\lewis_ProJ\FIA01\.venv\Lib\site-packages\fastapi\routing.py", line 175, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "D:\lewis_ProJ\FIA01\.venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "D:\lewis_ProJ\FIA01\.venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "D:\lewis_ProJ\FIA01\.venv\Lib\site-packages\fastapi\routing.py", line 161, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "D:\lewis_ProJ\FIA01\.venv\Lib\site-packages\fastapi\routing.py", line 762, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "D:\lewis_ProJ\FIA01\.venv\Lib\site-packages\fastapi\routing.py", line 383, in run_endpoint_function
+    return await run_in_threadpool(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+        _run_sync_endpoint, function=dependant.call, arguments=values
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\lewis_ProJ\FIA01\.venv\Lib\site-packages\starlette\concurrency.py", line 34, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\lewis_ProJ\FIA01\.venv\Lib\site-packages\anyio\to_thread.py", line 65, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        func, args, abandon_on_cancel=abandon_on_cancel, limiter=limiter
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\lewis_ProJ\FIA01\.venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 2779, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "D:\lewis_ProJ\FIA01\.venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 1124, in run
+    result = context.run(func, *args)
+  File "D:\lewis_ProJ\FIA01\.venv\Lib\site-packages\fastapi\telemetry\_api.py", line 244, in _run_sync_endpoint
+    return function(**arguments)
+  File "D:\lewis_ProJ\FIA01\v1\app\main.py", line 111, in label_page
+    label = repo.get(product_type, product_sn)  # DataUnavailableError -> 503
+  File "D:\lewis_ProJ\FIA01\v1\tests\test_routes.py", line 223, in get
+    raise ValueError(r"secret detail C:\internal\path\products.json")
+ValueError: secret detail C:\internal\path\products.json
+_____________ test_T01_startup_refused_on_invalid_data[not json] ______________
+------------------------------ Captured log call ------------------------------
+ERROR    fia01.v2:main.py:45 FIA01 startup aborted: invalid JSON in C:\Users\Water\AppData\Local\Temp\claude\86ed9f054fff3252\ae1231ea-b226-4ae6-81cd-467bb90071df\scratchpad\pytest_bt_postcommit_all\test_T01_startup_refused_on_in3\bad.json: Expecting value: line 1 column 1 (char 0)
+________________ test_T01_startup_refused_on_invalid_data[[]x] ________________
+------------------------------ Captured log call ------------------------------
+ERROR    fia01.v2:main.py:45 FIA01 startup aborted: invalid JSON in C:\Users\Water\AppData\Local\Temp\claude\86ed9f054fff3252\ae1231ea-b226-4ae6-81cd-467bb90071df\scratchpad\pytest_bt_postcommit_all\test_T01_startup_refused_on_in4\bad.json: Extra data: line 1 column 3 (char 2)
+_____________ test_T01_startup_refused_on_invalid_data[content2] ______________
+------------------------------ Captured log call ------------------------------
+ERROR    fia01.v2:main.py:45 FIA01 startup aborted: record #1: duplicate key (product_type, product_sn) = ('FIA01', '9875513-04158')
+________________ test_T01_T04_startup_refused_on_missing_file _________________
+------------------------------ Captured log call ------------------------------
+ERROR    fia01.v2:main.py:45 FIA01 startup aborted: cannot read data file C:\Users\Water\AppData\Local\Temp\claude\86ed9f054fff3252\ae1231ea-b226-4ae6-81cd-467bb90071df\scratchpad\pytest_bt_postcommit_all\test_T01_T04_startup_refused_o1\missing.json: [Errno 2] No such file or directory: 'C:\\Users\\Water\\AppData\\Local\\Temp\\claude\\86ed9f054fff3252\\ae1231ea-b226-4ae6-81cd-467bb90071df\\scratchpad\\pytest_bt_postcommit_all\\test_T01_T04_startup_refused_o1\\missing.json'
+__________________ test_T02_T03_runtime_invalid_then_recover __________________
+------------------------------ Captured log call ------------------------------
+ERROR    fia01.v2:main.py:98 FIA01 label data unavailable: invalid JSON in C:\Users\Water\AppData\Local\Temp\claude\86ed9f054fff3252\ae1231ea-b226-4ae6-81cd-467bb90071df\scratchpad\pytest_bt_postcommit_all\test_T02_T03_runtime_invalid_t1\products.json: Expecting ',' delimiter: line 1 column 25 (char 24)
+ERROR    fia01.v2:main.py:98 FIA01 label data unavailable: invalid JSON in C:\Users\Water\AppData\Local\Temp\claude\86ed9f054fff3252\ae1231ea-b226-4ae6-81cd-467bb90071df\scratchpad\pytest_bt_postcommit_all\test_T02_T03_runtime_invalid_t1\products.json: Expecting ',' delimiter: line 1 column 25 (char 24)
+__________________ test_T02_runtime_invalid_record_gives_503 __________________
+------------------------------ Captured log call ------------------------------
+ERROR    fia01.v2:main.py:98 FIA01 label data unavailable: record #3 ('FIA01', 'X-1') is invalid: voltage: Value error, must be a positive decimal string such as "3.6"
+___________________ test_T04_runtime_missing_file_gives_503 ___________________
+------------------------------ Captured log call ------------------------------
+ERROR    fia01.v2:main.py:98 FIA01 label data unavailable: cannot read data file C:\Users\Water\AppData\Local\Temp\claude\86ed9f054fff3252\ae1231ea-b226-4ae6-81cd-467bb90071df\scratchpad\pytest_bt_postcommit_all\test_T04_runtime_missing_file_1\products.json: [Errno 2] No such file or directory: 'C:\\Users\\Water\\AppData\\Local\\Temp\\claude\\86ed9f054fff3252\\ae1231ea-b226-4ae6-81cd-467bb90071df\\scratchpad\\pytest_bt_postcommit_all\\test_T04_runtime_missing_file_1\\products.json'
+__________________________ test_T12_500_page_no_leak __________________________
+------------------------------ Captured log call ------------------------------
+ERROR    fia01.v2:main.py:103 FIA01 unexpected error
+Traceback (most recent call last):
+  File "D:\lewis_ProJ\FIA01\.venv\Lib\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "D:\lewis_ProJ\FIA01\.venv\Lib\site-packages\fastapi\telemetry\_asgi.py", line 151, in __call__
+    await self.app(scope, receive, send)
+  File "D:\lewis_ProJ\FIA01\.venv\Lib\site-packages\fastapi\_body_limit.py", line 80, in __call__
+    await self.app(scope, receive, send)
+  File "D:\lewis_ProJ\FIA01\.venv\Lib\site-packages\starlette\middleware\base.py", line 203, in __call__
+    response = await self.dispatch_func(request, call_next)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\lewis_ProJ\FIA01\v2\app\main.py", line 86, in add_security_headers
+    response = await call_next(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\lewis_ProJ\FIA01\.venv\Lib\site-packages\starlette\middleware\base.py", line 179, in call_next
+    raise app_exc from app_exc.__cause__ or app_exc.__context__
+  File "D:\lewis_ProJ\FIA01\.venv\Lib\site-packages\starlette\middleware\base.py", line 149, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "D:\lewis_ProJ\FIA01\.venv\Lib\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "D:\lewis_ProJ\FIA01\.venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "D:\lewis_ProJ\FIA01\.venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "D:\lewis_ProJ\FIA01\.venv\Lib\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "D:\lewis_ProJ\FIA01\.venv\Lib\site-packages\starlette\routing.py", line 683, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "D:\lewis_ProJ\FIA01\.venv\Lib\site-packages\fastapi\routing.py", line 2929, in app
+    await route.handle(scope, receive, send)
+  File "D:\lewis_ProJ\FIA01\.venv\Lib\site-packages\fastapi\routing.py", line 1375, in handle
+    await super().handle(scope, receive, send)
+  File "D:\lewis_ProJ\FIA01\.venv\Lib\site-packages\starlette\routing.py", line 289, in handle
+    await self.app(scope, receive, send)
+  File "D:\lewis_ProJ\FIA01\.venv\Lib\site-packages\fastapi\routing.py", line 175, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "D:\lewis_ProJ\FIA01\.venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "D:\lewis_ProJ\FIA01\.venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "D:\lewis_ProJ\FIA01\.venv\Lib\site-packages\fastapi\routing.py", line 161, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "D:\lewis_ProJ\FIA01\.venv\Lib\site-packages\fastapi\routing.py", line 762, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "D:\lewis_ProJ\FIA01\.venv\Lib\site-packages\fastapi\routing.py", line 383, in run_endpoint_function
+    return await run_in_threadpool(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+        _run_sync_endpoint, function=dependant.call, arguments=values
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\lewis_ProJ\FIA01\.venv\Lib\site-packages\starlette\concurrency.py", line 34, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\lewis_ProJ\FIA01\.venv\Lib\site-packages\anyio\to_thread.py", line 65, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        func, args, abandon_on_cancel=abandon_on_cancel, limiter=limiter
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\lewis_ProJ\FIA01\.venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 2779, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "D:\lewis_ProJ\FIA01\.venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 1124, in run
+    result = context.run(func, *args)
+  File "D:\lewis_ProJ\FIA01\.venv\Lib\site-packages\fastapi\telemetry\_api.py", line 244, in _run_sync_endpoint
+    return function(**arguments)
+  File "D:\lewis_ProJ\FIA01\v2\app\main.py", line 111, in label_page
+    label = repo.get(product_type, product_sn)  # DataUnavailableError -> 503
+  File "D:\lewis_ProJ\FIA01\v2\tests\test_routes.py", line 223, in get
+    raise ValueError(r"secret detail C:\internal\path\products.json")
+ValueError: secret detail C:\internal\path\products.json
+_________________ test_v1_update_and_failure_do_not_affect_v2 _________________
+------------------------------ Captured log call ------------------------------
+ERROR    fia01:main.py:98 FIA01 label data unavailable: invalid JSON in C:\Users\Water\AppData\Local\Temp\claude\86ed9f054fff3252\ae1231ea-b226-4ae6-81cd-467bb90071df\scratchpad\pytest_bt_postcommit_all\test_v1_update_and_failure_do_0\v1_fixture.json: Expecting value: line 1 column 13 (char 12)
+_________________ test_v2_update_and_failure_do_not_affect_v1 _________________
+------------------------------ Captured log call ------------------------------
+ERROR    fia01.v2:main.py:98 FIA01 label data unavailable: invalid JSON in C:\Users\Water\AppData\Local\Temp\claude\86ed9f054fff3252\ae1231ea-b226-4ae6-81cd-467bb90071df\scratchpad\pytest_bt_postcommit_all\test_v2_update_and_failure_do_0\v2_fixture.json: Expecting value: line 1 column 13 (char 12)
+=========================== short test summary info ===========================
+PASSED v1/tests/test_data.py::test_demo_data_file_is_valid
+PASSED v1/tests/test_data.py::test_valid_record_parsed
+PASSED v1/tests/test_data.py::test_D12_duplicate_composite_key_rejected
+PASSED v1/tests/test_data.py::test_D12_same_sn_different_type_is_not_duplicate
+PASSED v1/tests/test_data.py::test_T05_duplicate_json_key_in_object_rejected
+PASSED v1/tests/test_data.py::test_T04_missing_file
+PASSED v1/tests/test_data.py::test_D14_invalid_record_rejected[date_wrong_format]
+PASSED v1/tests/test_data.py::test_D14_invalid_record_rejected[date_not_calendar]
+PASSED v1/tests/test_data.py::test_D14_invalid_record_rejected[date_compact]
+PASSED v1/tests/test_data.py::test_D14_invalid_record_rejected[date_with_time]
+PASSED v1/tests/test_data.py::test_D14_invalid_record_rejected[date_as_number]
+PASSED v1/tests/test_data.py::test_D14_invalid_record_rejected[voltage_float]
+PASSED v1/tests/test_data.py::test_D14_invalid_record_rejected[voltage_int]
+PASSED v1/tests/test_data.py::test_D14_invalid_record_rejected[voltage_negative]
+PASSED v1/tests/test_data.py::test_D14_invalid_record_rejected[voltage_zero]
+PASSED v1/tests/test_data.py::test_D14_invalid_record_rejected[voltage_zero_decimal]
+PASSED v1/tests/test_data.py::test_D14_invalid_record_rejected[voltage_text]
+PASSED v1/tests/test_data.py::test_D14_invalid_record_rejected[voltage_comma]
+PASSED v1/tests/test_data.py::test_D14_invalid_record_rejected[voltage_exponent]
+PASSED v1/tests/test_data.py::test_D14_invalid_record_rejected[voltage_unicode_digit]
+PASSED v1/tests/test_data.py::test_D14_invalid_record_rejected[voltage_empty]
+PASSED v1/tests/test_data.py::test_D14_invalid_record_rejected[unit_not_V]
+PASSED v1/tests/test_data.py::test_D14_invalid_record_rejected[ul_status_certified]
+PASSED v1/tests/test_data.py::test_D14_invalid_record_rejected[ul_status_unknown]
+PASSED v1/tests/test_data.py::test_D14_invalid_record_rejected[ul_number_with_not_provided]
+PASSED v1/tests/test_data.py::test_D14_invalid_record_rejected[ul_info_with_not_provided]
+PASSED v1/tests/test_data.py::test_D14_invalid_record_rejected[unknown_field]
+PASSED v1/tests/test_data.py::test_D14_invalid_record_rejected[sn_bad_chars]
+PASSED v1/tests/test_data.py::test_D14_invalid_record_rejected[sn_empty]
+PASSED v1/tests/test_data.py::test_D14_invalid_record_rejected[sn_too_long]
+PASSED v1/tests/test_data.py::test_D14_invalid_record_rejected[type_space]
+PASSED v1/tests/test_data.py::test_D14_invalid_record_rejected[sn_as_number]
+PASSED v1/tests/test_data.py::test_D14_missing_required_field_rejected[product_sn]
+PASSED v1/tests/test_data.py::test_D14_missing_required_field_rejected[product_type]
+PASSED v1/tests/test_data.py::test_D14_missing_required_field_rejected[label_date]
+PASSED v1/tests/test_data.py::test_D14_missing_required_field_rejected[voltage]
+PASSED v1/tests/test_data.py::test_D14_missing_required_field_rejected[voltage_unit]
+PASSED v1/tests/test_data.py::test_D14_missing_required_field_rejected[ul_status]
+PASSED v1/tests/test_data.py::test_D14_invalid_file_structure_rejected[empty]
+PASSED v1/tests/test_data.py::test_D14_invalid_file_structure_rejected[garbage]
+PASSED v1/tests/test_data.py::test_D14_invalid_file_structure_rejected[object]
+PASSED v1/tests/test_data.py::test_D14_invalid_file_structure_rejected[object2]
+PASSED v1/tests/test_data.py::test_D14_invalid_file_structure_rejected[non_objects]
+PASSED v1/tests/test_data.py::test_D14_invalid_file_structure_rejected[nan]
+PASSED v1/tests/test_data.py::test_D14_invalid_file_structure_rejected[trailing_comma]
+PASSED v1/tests/test_data.py::test_utf8_bom_accepted
+PASSED v1/tests/test_qr.py::test_D01_png_decode
+PASSED v1/tests/test_qr.py::test_D01_qr_parameters
+PASSED v1/tests/test_qr.py::test_D01_svg_well_formed
+PASSED v1/tests/test_qr.py::test_D01_svg_matrix_matches_segno
+PASSED v1/tests/test_qr.py::test_T07_svg_decode
+PASSED v1/tests/test_qr.py::test_T07_svg_parser_fails_loudly_on_unsupported_input[cmd_v]
+PASSED v1/tests/test_qr.py::test_T07_svg_parser_fails_loudly_on_unsupported_input[cmd_L]
+PASSED v1/tests/test_qr.py::test_T07_svg_parser_fails_loudly_on_unsupported_input[rotate]
+PASSED v1/tests/test_qr.py::test_T07_svg_parser_fails_loudly_on_unsupported_input[extra_element]
+PASSED v1/tests/test_qr.py::test_T07_svg_parser_fails_loudly_on_unsupported_input[misaligned]
+PASSED v1/tests/test_qr.py::test_svg_parser_rejects_malformed_xml
+PASSED v1/tests/test_qr.py::test_D13_url_building[http://localhost:8000-http://localhost:8000/FIA01/9875513-04158]
+PASSED v1/tests/test_qr.py::test_D13_url_building[http://localhost:8000/-http://localhost:8000/FIA01/9875513-04158]
+PASSED v1/tests/test_qr.py::test_D13_url_building[https://pp.etica.tw-https://pp.etica.tw/FIA01/9875513-04158]
+PASSED v1/tests/test_qr.py::test_D13_url_building[https://pp.etica.tw/label-https://pp.etica.tw/label/FIA01/9875513-04158]
+PASSED v1/tests/test_qr.py::test_D13_url_building[https://pp.etica.tw/label/-https://pp.etica.tw/label/FIA01/9875513-04158]
+PASSED v1/tests/test_qr.py::test_D13_url_building[http://192.168.0.10:8000-http://192.168.0.10:8000/FIA01/9875513-04158]
+PASSED v1/tests/test_qr.py::test_D13_url_building[http://[::1]:8000-http://[::1]:8000/FIA01/9875513-04158]
+PASSED v1/tests/test_qr.py::test_D13_url_building[HTTPS://pp.etica.tw-https://pp.etica.tw/FIA01/9875513-04158]
+PASSED v1/tests/test_qr.py::test_D13_generated_qr_decodes_to_configured_url[https://pp.etica.tw/label]
+PASSED v1/tests/test_qr.py::test_D13_generated_qr_decodes_to_configured_url[http://192.168.0.10:8000]
+PASSED v1/tests/test_qr.py::test_T09_priority
+PASSED v1/tests/test_qr.py::test_T09_priority_via_cli
+PASSED v1/tests/test_qr.py::test_T10_invalid_base_url_rejected[]
+PASSED v1/tests/test_qr.py::test_T10_invalid_base_url_rejected[localhost:8000]
+PASSED v1/tests/test_qr.py::test_T10_invalid_base_url_rejected[ftp://pp.etica.tw]
+PASSED v1/tests/test_qr.py::test_T10_invalid_base_url_rejected[javascript:alert(1)]
+PASSED v1/tests/test_qr.py::test_T10_invalid_base_url_rejected[http://]
+PASSED v1/tests/test_qr.py::test_T10_invalid_base_url_rejected[http:///path]
+PASSED v1/tests/test_qr.py::test_T10_invalid_base_url_rejected[http://user:pass@pp.etica.tw]
+PASSED v1/tests/test_qr.py::test_T10_invalid_base_url_rejected[http://user@pp.etica.tw]
+PASSED v1/tests/test_qr.py::test_T10_invalid_base_url_rejected[https://pp.etica.tw/?a=1]
+PASSED v1/tests/test_qr.py::test_T10_invalid_base_url_rejected[https://pp.etica.tw?x]
+PASSED v1/tests/test_qr.py::test_T10_invalid_base_url_rejected[https://pp.etica.tw#frag]
+PASSED v1/tests/test_qr.py::test_T10_invalid_base_url_rejected[https://pp.etica.tw/label#]
+PASSED v1/tests/test_qr.py::test_T10_invalid_base_url_rejected[http://pp.etica.tw:0]
+PASSED v1/tests/test_qr.py::test_T10_invalid_base_url_rejected[http://pp.etica.tw:70000]
+PASSED v1/tests/test_qr.py::test_T10_invalid_base_url_rejected[http://pp.etica.tw:abc]
+PASSED v1/tests/test_qr.py::test_T10_invalid_base_url_rejected[http://pp.etica.tw:]
+PASSED v1/tests/test_qr.py::test_T10_invalid_base_url_rejected[http://pp etica.tw]
+PASSED v1/tests/test_qr.py::test_T10_invalid_base_url_rejected[http://pp.etica.tw/la bel]
+PASSED v1/tests/test_qr.py::test_T10_invalid_base_url_rejected[http://pp.etica.tw/\x00]
+PASSED v1/tests/test_qr.py::test_T10_invalid_base_url_rejected[http://pp.etica.tw\n]
+PASSED v1/tests/test_qr.py::test_T10_invalid_base_url_rejected[http://pp.etica.tw/../x]
+PASSED v1/tests/test_qr.py::test_T10_invalid_base_url_rejected[http://pp.etica.tw/a//b]
+PASSED v1/tests/test_qr.py::test_T10_invalid_base_url_rejected[http://pp.etica.tw/%2e%2e]
+PASSED v1/tests/test_qr.py::test_T10_invalid_base_url_rejected[http://-bad-.tw]
+PASSED v1/tests/test_qr.py::test_T10_invalid_base_url_rejected[http://pp..etica.tw]
+PASSED v1/tests/test_qr.py::test_T10_invalid_base_url_rejected[http://pp.etica.tw\\label]
+PASSED v1/tests/test_qr.py::test_T10_invalid_base_url_rejected[http://\uff50\uff50.etica.tw]
+PASSED v1/tests/test_qr.py::test_T10_invalid_base_url_rejected[http://pp.etica.tw/\u6a19\u7c64]
+PASSED v1/tests/test_qr.py::test_T10_cli_rejects_invalid_base_url_and_writes_nothing
+PASSED v1/tests/test_qr.py::test_T10_invalid_identifier_rejected[FIA 01-A-1]
+PASSED v1/tests/test_qr.py::test_T10_invalid_identifier_rejected[FIA01-A/1]
+PASSED v1/tests/test_qr.py::test_T10_invalid_identifier_rejected[-A-1]
+PASSED v1/tests/test_qr.py::test_T10_invalid_identifier_rejected[FIA01-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA]
+PASSED v1/tests/test_qr.py::test_T11_runs_without_app_json_or_server
+PASSED v1/tests/test_qr.py::test_T11_module_imports_no_app_or_fastapi
+PASSED v1/tests/test_qr.py::test_identifier_rules_consistent[FIA01]
+PASSED v1/tests/test_qr.py::test_identifier_rules_consistent[9875513-04158]
+PASSED v1/tests/test_qr.py::test_identifier_rules_consistent[a]
+PASSED v1/tests/test_qr.py::test_identifier_rules_consistent[-]
+PASSED v1/tests/test_qr.py::test_identifier_rules_consistent[AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA]
+PASSED v1/tests/test_qr.py::test_identifier_rules_consistent[AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA]
+PASSED v1/tests/test_qr.py::test_identifier_rules_consistent[]
+PASSED v1/tests/test_qr.py::test_identifier_rules_consistent[ ]
+PASSED v1/tests/test_qr.py::test_identifier_rules_consistent[FIA 01]
+PASSED v1/tests/test_qr.py::test_identifier_rules_consistent[FIA_01]
+PASSED v1/tests/test_qr.py::test_identifier_rules_consistent[FIA.01]
+PASSED v1/tests/test_qr.py::test_identifier_rules_consistent[FIA/01]
+PASSED v1/tests/test_qr.py::test_identifier_rules_consistent[..]
+PASSED v1/tests/test_qr.py::test_identifier_rules_consistent[%2e]
+PASSED v1/tests/test_qr.py::test_identifier_rules_consistent[<x>]
+PASSED v1/tests/test_qr.py::test_identifier_rules_consistent[\uff19\uff18\uff17]
+PASSED v1/tests/test_qr.py::test_identifier_rules_consistent[\uff21]
+PASSED v1/tests/test_qr.py::test_identifier_rules_consistent[\xe9]
+PASSED v1/tests/test_qr.py::test_identifier_rules_consistent[A\n]
+PASSED v1/tests/test_qr.py::test_identifier_rules_consistent[\nA]
+PASSED v1/tests/test_qr.py::test_identifier_rules_consistent[A\t]
+PASSED v1/tests/test_qr.py::test_identifier_rules_consistent[A-]
+PASSED v1/tests/test_qr.py::test_identifier_rules_consistent[-A]
+PASSED v1/tests/test_qr.py::test_identifier_rules_consistent[TEST02]
+PASSED v1/tests/test_qr.py::test_identifier_rules_cover_both_outcomes
+PASSED v1/tests/test_routes.py::test_D03_D04_D05_D06_each_demo_record[9875513-04158]
+PASSED v1/tests/test_routes.py::test_D03_D04_D05_D06_each_demo_record[9875513-04159]
+PASSED v1/tests/test_routes.py::test_D03_D04_D05_D06_each_demo_record[9875513-04160]
+PASSED v1/tests/test_routes.py::test_D03_D04_D05_D06_each_demo_record[9875513-04161]
+PASSED v1/tests/test_routes.py::test_D03_D04_D05_D06_each_demo_record[9875513-04162]
+PASSED v1/tests/test_routes.py::test_D03_records_differ
+PASSED v1/tests/test_routes.py::test_D06_placeholder_zh_tw_and_no_misleading_words
+PASSED v1/tests/test_routes.py::test_demo_notice_shown
+PASSED v1/tests/test_routes.py::test_D07_viewport_and_css
+PASSED v1/tests/test_routes.py::test_D08_invalid_sn_returns_404[/FIA01/0000000-00000]
+PASSED v1/tests/test_routes.py::test_D08_invalid_sn_returns_404[/FIA01/9875513-0415]
+PASSED v1/tests/test_routes.py::test_D08_invalid_sn_returns_404[/FIA01/9875513-041580]
+PASSED v1/tests/test_routes.py::test_D08_invalid_sn_returns_404[/fia01/9875513-04158]
+PASSED v1/tests/test_routes.py::test_D08_invalid_sn_returns_404[/FIA01/9875513_04158]
+PASSED v1/tests/test_routes.py::test_D08_invalid_sn_returns_404[/FIA01/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA]
+PASSED v1/tests/test_routes.py::test_D08_invalid_sn_returns_404[/FIA01/%3Cscript%3E]
+PASSED v1/tests/test_routes.py::test_D08_invalid_sn_returns_404[/FIA01/9875513%2004158]
+PASSED v1/tests/test_routes.py::test_D08_404_echo_is_escaped
+PASSED v1/tests/test_routes.py::test_D08_404_zh_tw
+PASSED v1/tests/test_routes.py::test_D11_invalid_type_returns_404[FIA99]
+PASSED v1/tests/test_routes.py::test_D11_invalid_type_returns_404[TEST03]
+PASSED v1/tests/test_routes.py::test_D11_invalid_type_returns_404[fia01]
+PASSED v1/tests/test_routes.py::test_D11_invalid_type_returns_404[FIA01X]
+PASSED v1/tests/test_routes.py::test_D11_invalid_type_returns_404[FIA_01]
+PASSED v1/tests/test_routes.py::test_T06_same_sn_different_type
+PASSED v1/tests/test_routes.py::test_D09_update_visible_without_restart
+PASSED v1/tests/test_routes.py::test_D10_page_follows_replaced_data
+PASSED v1/tests/test_routes.py::test_T01_startup_refused_on_invalid_data[not json]
+PASSED v1/tests/test_routes.py::test_T01_startup_refused_on_invalid_data[[]x]
+PASSED v1/tests/test_routes.py::test_T01_startup_refused_on_invalid_data[content2]
+PASSED v1/tests/test_routes.py::test_T01_T04_startup_refused_on_missing_file
+PASSED v1/tests/test_routes.py::test_T02_T03_runtime_invalid_then_recover
+PASSED v1/tests/test_routes.py::test_T02_runtime_invalid_record_gives_503
+PASSED v1/tests/test_routes.py::test_T04_runtime_missing_file_gives_503
+PASSED v1/tests/test_routes.py::test_T08_unsupported_language_falls_back_to_en[]
+PASSED v1/tests/test_routes.py::test_T08_unsupported_language_falls_back_to_en[?lang=fr]
+PASSED v1/tests/test_routes.py::test_T08_unsupported_language_falls_back_to_en[?lang=zh-tw]
+PASSED v1/tests/test_routes.py::test_T08_unsupported_language_falls_back_to_en[?lang=ZH-TW]
+PASSED v1/tests/test_routes.py::test_T08_unsupported_language_falls_back_to_en[?lang=]
+PASSED v1/tests/test_routes.py::test_T08_unsupported_language_falls_back_to_en[?lang=%3Cx%3E]
+PASSED v1/tests/test_routes.py::test_T08_zh_tw
+PASSED v1/tests/test_routes.py::test_no_cookies_and_headers
+PASSED v1/tests/test_routes.py::test_T12_500_page_no_leak
+PASSED v1/tests/test_routes.py::test_D15_no_data_exposure[/]
+PASSED v1/tests/test_routes.py::test_D15_no_data_exposure[/docs]
+PASSED v1/tests/test_routes.py::test_D15_no_data_exposure[/redoc]
+PASSED v1/tests/test_routes.py::test_D15_no_data_exposure[/openapi.json]
+PASSED v1/tests/test_routes.py::test_D15_no_data_exposure[/docs/oauth2-redirect]
+PASSED v1/tests/test_routes.py::test_D15_no_data_exposure[/data]
+PASSED v1/tests/test_routes.py::test_D15_no_data_exposure[/data/products.json]
+PASSED v1/tests/test_routes.py::test_D15_no_data_exposure[/products.json]
+PASSED v1/tests/test_routes.py::test_D15_no_data_exposure[/FIA01]
+PASSED v1/tests/test_routes.py::test_D15_no_data_exposure[/FIA01/]
+PASSED v1/tests/test_routes.py::test_D15_no_data_exposure[/static]
+PASSED v1/tests/test_routes.py::test_D15_no_data_exposure[/static/]
+PASSED v1/tests/test_routes.py::test_D15_no_data_exposure[/static/../data/products.json]
+PASSED v1/tests/test_routes.py::test_D15_no_data_exposure[/static/%2e%2e/data/products.json]
+PASSED v1/tests/test_routes.py::test_D15_no_data_exposure[/static/..%2fdata/products.json]
+PASSED v1/tests/test_routes.py::test_D15_no_data_exposure[/static/%2e%2e%2fdata%2fproducts.json]
+PASSED v1/tests/test_routes.py::test_D15_no_data_exposure[/static/%252e%252e/data/products.json]
+PASSED v1/tests/test_routes.py::test_D15_no_data_exposure[/static/..%5cdata%5cproducts.json]
+PASSED v1/tests/test_routes.py::test_D15_no_data_exposure[/static/..%5c..%5cdata%5cproducts.json]
+PASSED v1/tests/test_routes.py::test_D15_no_data_exposure[/static/css/../../../data/products.json]
+PASSED v1/tests/test_routes.py::test_D15_no_data_exposure[/static/css/%2e%2e/%2e%2e/%2e%2e/data/products.json]
+PASSED v1/tests/test_routes.py::test_D15_no_data_exposure[/FIA01/9875513-04158/../../data/products.json]
+PASSED v1/tests/test_routes.py::test_D15_no_data_exposure[/FIA01/..%2fdata%2fproducts.json]
+PASSED v1/tests/test_routes.py::test_D15_no_data_exposure[/%2e%2e/data/products.json]
+PASSED v1/tests/test_routes.py::test_D15_no_data_exposure[/app/main.py]
+PASSED v1/tests/test_routes.py::test_D15_no_data_exposure[/static/../app/main.py]
+PASSED v1/tests/test_routes.py::test_D15_method_not_allowed_is_html_without_leak
+PASSED v2/tests/test_data.py::test_demo_data_file_is_valid
+PASSED v2/tests/test_data.py::test_valid_record_parsed
+PASSED v2/tests/test_data.py::test_D12_duplicate_composite_key_rejected
+PASSED v2/tests/test_data.py::test_D12_same_sn_different_type_is_not_duplicate
+PASSED v2/tests/test_data.py::test_T05_duplicate_json_key_in_object_rejected
+PASSED v2/tests/test_data.py::test_T04_missing_file
+PASSED v2/tests/test_data.py::test_D14_invalid_record_rejected[date_wrong_format]
+PASSED v2/tests/test_data.py::test_D14_invalid_record_rejected[date_not_calendar]
+PASSED v2/tests/test_data.py::test_D14_invalid_record_rejected[date_compact]
+PASSED v2/tests/test_data.py::test_D14_invalid_record_rejected[date_with_time]
+PASSED v2/tests/test_data.py::test_D14_invalid_record_rejected[date_as_number]
+PASSED v2/tests/test_data.py::test_D14_invalid_record_rejected[voltage_float]
+PASSED v2/tests/test_data.py::test_D14_invalid_record_rejected[voltage_int]
+PASSED v2/tests/test_data.py::test_D14_invalid_record_rejected[voltage_negative]
+PASSED v2/tests/test_data.py::test_D14_invalid_record_rejected[voltage_zero]
+PASSED v2/tests/test_data.py::test_D14_invalid_record_rejected[voltage_zero_decimal]
+PASSED v2/tests/test_data.py::test_D14_invalid_record_rejected[voltage_text]
+PASSED v2/tests/test_data.py::test_D14_invalid_record_rejected[voltage_comma]
+PASSED v2/tests/test_data.py::test_D14_invalid_record_rejected[voltage_exponent]
+PASSED v2/tests/test_data.py::test_D14_invalid_record_rejected[voltage_unicode_digit]
+PASSED v2/tests/test_data.py::test_D14_invalid_record_rejected[voltage_empty]
+PASSED v2/tests/test_data.py::test_D14_invalid_record_rejected[unit_not_V]
+PASSED v2/tests/test_data.py::test_D14_invalid_record_rejected[ul_status_certified]
+PASSED v2/tests/test_data.py::test_D14_invalid_record_rejected[ul_status_unknown]
+PASSED v2/tests/test_data.py::test_D14_invalid_record_rejected[ul_number_with_not_provided]
+PASSED v2/tests/test_data.py::test_D14_invalid_record_rejected[ul_info_with_not_provided]
+PASSED v2/tests/test_data.py::test_D14_invalid_record_rejected[unknown_field]
+PASSED v2/tests/test_data.py::test_D14_invalid_record_rejected[sn_bad_chars]
+PASSED v2/tests/test_data.py::test_D14_invalid_record_rejected[sn_empty]
+PASSED v2/tests/test_data.py::test_D14_invalid_record_rejected[sn_too_long]
+PASSED v2/tests/test_data.py::test_D14_invalid_record_rejected[type_space]
+PASSED v2/tests/test_data.py::test_D14_invalid_record_rejected[sn_as_number]
+PASSED v2/tests/test_data.py::test_D14_missing_required_field_rejected[product_sn]
+PASSED v2/tests/test_data.py::test_D14_missing_required_field_rejected[product_type]
+PASSED v2/tests/test_data.py::test_D14_missing_required_field_rejected[label_date]
+PASSED v2/tests/test_data.py::test_D14_missing_required_field_rejected[voltage]
+PASSED v2/tests/test_data.py::test_D14_missing_required_field_rejected[voltage_unit]
+PASSED v2/tests/test_data.py::test_D14_missing_required_field_rejected[ul_status]
+PASSED v2/tests/test_data.py::test_D14_invalid_file_structure_rejected[empty]
+PASSED v2/tests/test_data.py::test_D14_invalid_file_structure_rejected[garbage]
+PASSED v2/tests/test_data.py::test_D14_invalid_file_structure_rejected[object]
+PASSED v2/tests/test_data.py::test_D14_invalid_file_structure_rejected[object2]
+PASSED v2/tests/test_data.py::test_D14_invalid_file_structure_rejected[non_objects]
+PASSED v2/tests/test_data.py::test_D14_invalid_file_structure_rejected[nan]
+PASSED v2/tests/test_data.py::test_D14_invalid_file_structure_rejected[trailing_comma]
+PASSED v2/tests/test_data.py::test_utf8_bom_accepted
+PASSED v2/tests/test_qr.py::test_D01_png_decode
+PASSED v2/tests/test_qr.py::test_D01_qr_parameters
+PASSED v2/tests/test_qr.py::test_D01_svg_well_formed
+PASSED v2/tests/test_qr.py::test_D01_svg_matrix_matches_segno
+PASSED v2/tests/test_qr.py::test_T07_svg_decode
+PASSED v2/tests/test_qr.py::test_T07_svg_parser_fails_loudly_on_unsupported_input[cmd_v]
+PASSED v2/tests/test_qr.py::test_T07_svg_parser_fails_loudly_on_unsupported_input[cmd_L]
+PASSED v2/tests/test_qr.py::test_T07_svg_parser_fails_loudly_on_unsupported_input[rotate]
+PASSED v2/tests/test_qr.py::test_T07_svg_parser_fails_loudly_on_unsupported_input[extra_element]
+PASSED v2/tests/test_qr.py::test_T07_svg_parser_fails_loudly_on_unsupported_input[misaligned]
+PASSED v2/tests/test_qr.py::test_svg_parser_rejects_malformed_xml
+PASSED v2/tests/test_qr.py::test_D13_url_building[http://localhost:8000-http://localhost:8000/FIA01/9875513-04158]
+PASSED v2/tests/test_qr.py::test_D13_url_building[http://localhost:8000/-http://localhost:8000/FIA01/9875513-04158]
+PASSED v2/tests/test_qr.py::test_D13_url_building[https://pp.etica.tw-https://pp.etica.tw/FIA01/9875513-04158]
+PASSED v2/tests/test_qr.py::test_D13_url_building[https://pp.etica.tw/label-https://pp.etica.tw/label/FIA01/9875513-04158]
+PASSED v2/tests/test_qr.py::test_D13_url_building[https://pp.etica.tw/label/-https://pp.etica.tw/label/FIA01/9875513-04158]
+PASSED v2/tests/test_qr.py::test_D13_url_building[http://192.168.0.10:8000-http://192.168.0.10:8000/FIA01/9875513-04158]
+PASSED v2/tests/test_qr.py::test_D13_url_building[http://[::1]:8000-http://[::1]:8000/FIA01/9875513-04158]
+PASSED v2/tests/test_qr.py::test_D13_url_building[HTTPS://pp.etica.tw-https://pp.etica.tw/FIA01/9875513-04158]
+PASSED v2/tests/test_qr.py::test_D13_generated_qr_decodes_to_configured_url[https://pp.etica.tw/label]
+PASSED v2/tests/test_qr.py::test_D13_generated_qr_decodes_to_configured_url[http://192.168.0.10:8000]
+PASSED v2/tests/test_qr.py::test_T09_priority
+PASSED v2/tests/test_qr.py::test_T09_priority_via_cli
+PASSED v2/tests/test_qr.py::test_T10_invalid_base_url_rejected[]
+PASSED v2/tests/test_qr.py::test_T10_invalid_base_url_rejected[localhost:8000]
+PASSED v2/tests/test_qr.py::test_T10_invalid_base_url_rejected[ftp://pp.etica.tw]
+PASSED v2/tests/test_qr.py::test_T10_invalid_base_url_rejected[javascript:alert(1)]
+PASSED v2/tests/test_qr.py::test_T10_invalid_base_url_rejected[http://]
+PASSED v2/tests/test_qr.py::test_T10_invalid_base_url_rejected[http:///path]
+PASSED v2/tests/test_qr.py::test_T10_invalid_base_url_rejected[http://user:pass@pp.etica.tw]
+PASSED v2/tests/test_qr.py::test_T10_invalid_base_url_rejected[http://user@pp.etica.tw]
+PASSED v2/tests/test_qr.py::test_T10_invalid_base_url_rejected[https://pp.etica.tw/?a=1]
+PASSED v2/tests/test_qr.py::test_T10_invalid_base_url_rejected[https://pp.etica.tw?x]
+PASSED v2/tests/test_qr.py::test_T10_invalid_base_url_rejected[https://pp.etica.tw#frag]
+PASSED v2/tests/test_qr.py::test_T10_invalid_base_url_rejected[https://pp.etica.tw/label#]
+PASSED v2/tests/test_qr.py::test_T10_invalid_base_url_rejected[http://pp.etica.tw:0]
+PASSED v2/tests/test_qr.py::test_T10_invalid_base_url_rejected[http://pp.etica.tw:70000]
+PASSED v2/tests/test_qr.py::test_T10_invalid_base_url_rejected[http://pp.etica.tw:abc]
+PASSED v2/tests/test_qr.py::test_T10_invalid_base_url_rejected[http://pp.etica.tw:]
+PASSED v2/tests/test_qr.py::test_T10_invalid_base_url_rejected[http://pp etica.tw]
+PASSED v2/tests/test_qr.py::test_T10_invalid_base_url_rejected[http://pp.etica.tw/la bel]
+PASSED v2/tests/test_qr.py::test_T10_invalid_base_url_rejected[http://pp.etica.tw/\x00]
+PASSED v2/tests/test_qr.py::test_T10_invalid_base_url_rejected[http://pp.etica.tw\n]
+PASSED v2/tests/test_qr.py::test_T10_invalid_base_url_rejected[http://pp.etica.tw/../x]
+PASSED v2/tests/test_qr.py::test_T10_invalid_base_url_rejected[http://pp.etica.tw/a//b]
+PASSED v2/tests/test_qr.py::test_T10_invalid_base_url_rejected[http://pp.etica.tw/%2e%2e]
+PASSED v2/tests/test_qr.py::test_T10_invalid_base_url_rejected[http://-bad-.tw]
+PASSED v2/tests/test_qr.py::test_T10_invalid_base_url_rejected[http://pp..etica.tw]
+PASSED v2/tests/test_qr.py::test_T10_invalid_base_url_rejected[http://pp.etica.tw\\label]
+PASSED v2/tests/test_qr.py::test_T10_invalid_base_url_rejected[http://\uff50\uff50.etica.tw]
+PASSED v2/tests/test_qr.py::test_T10_invalid_base_url_rejected[http://pp.etica.tw/\u6a19\u7c64]
+PASSED v2/tests/test_qr.py::test_T10_cli_rejects_invalid_base_url_and_writes_nothing
+PASSED v2/tests/test_qr.py::test_T10_invalid_identifier_rejected[FIA 01-A-1]
+PASSED v2/tests/test_qr.py::test_T10_invalid_identifier_rejected[FIA01-A/1]
+PASSED v2/tests/test_qr.py::test_T10_invalid_identifier_rejected[-A-1]
+PASSED v2/tests/test_qr.py::test_T10_invalid_identifier_rejected[FIA01-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA]
+PASSED v2/tests/test_qr.py::test_T11_runs_without_app_json_or_server
+PASSED v2/tests/test_qr.py::test_T11_module_imports_no_app_or_fastapi
+PASSED v2/tests/test_qr.py::test_identifier_rules_consistent[FIA01]
+PASSED v2/tests/test_qr.py::test_identifier_rules_consistent[9875513-04158]
+PASSED v2/tests/test_qr.py::test_identifier_rules_consistent[a]
+PASSED v2/tests/test_qr.py::test_identifier_rules_consistent[-]
+PASSED v2/tests/test_qr.py::test_identifier_rules_consistent[AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA]
+PASSED v2/tests/test_qr.py::test_identifier_rules_consistent[AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA]
+PASSED v2/tests/test_qr.py::test_identifier_rules_consistent[]
+PASSED v2/tests/test_qr.py::test_identifier_rules_consistent[ ]
+PASSED v2/tests/test_qr.py::test_identifier_rules_consistent[FIA 01]
+PASSED v2/tests/test_qr.py::test_identifier_rules_consistent[FIA_01]
+PASSED v2/tests/test_qr.py::test_identifier_rules_consistent[FIA.01]
+PASSED v2/tests/test_qr.py::test_identifier_rules_consistent[FIA/01]
+PASSED v2/tests/test_qr.py::test_identifier_rules_consistent[..]
+PASSED v2/tests/test_qr.py::test_identifier_rules_consistent[%2e]
+PASSED v2/tests/test_qr.py::test_identifier_rules_consistent[<x>]
+PASSED v2/tests/test_qr.py::test_identifier_rules_consistent[\uff19\uff18\uff17]
+PASSED v2/tests/test_qr.py::test_identifier_rules_consistent[\uff21]
+PASSED v2/tests/test_qr.py::test_identifier_rules_consistent[\xe9]
+PASSED v2/tests/test_qr.py::test_identifier_rules_consistent[A\n]
+PASSED v2/tests/test_qr.py::test_identifier_rules_consistent[\nA]
+PASSED v2/tests/test_qr.py::test_identifier_rules_consistent[A\t]
+PASSED v2/tests/test_qr.py::test_identifier_rules_consistent[A-]
+PASSED v2/tests/test_qr.py::test_identifier_rules_consistent[-A]
+PASSED v2/tests/test_qr.py::test_identifier_rules_consistent[TEST02]
+PASSED v2/tests/test_qr.py::test_identifier_rules_cover_both_outcomes
+PASSED v2/tests/test_routes.py::test_D03_D04_D05_D06_each_demo_record[9875513-04158]
+PASSED v2/tests/test_routes.py::test_D03_D04_D05_D06_each_demo_record[9875513-04159]
+PASSED v2/tests/test_routes.py::test_D03_D04_D05_D06_each_demo_record[9875513-04160]
+PASSED v2/tests/test_routes.py::test_D03_D04_D05_D06_each_demo_record[9875513-04161]
+PASSED v2/tests/test_routes.py::test_D03_D04_D05_D06_each_demo_record[9875513-04162]
+PASSED v2/tests/test_routes.py::test_D03_records_differ
+PASSED v2/tests/test_routes.py::test_D06_placeholder_zh_tw_and_no_misleading_words
+PASSED v2/tests/test_routes.py::test_demo_notice_shown
+PASSED v2/tests/test_routes.py::test_D07_viewport_and_css
+PASSED v2/tests/test_routes.py::test_D08_invalid_sn_returns_404[/FIA01/0000000-00000]
+PASSED v2/tests/test_routes.py::test_D08_invalid_sn_returns_404[/FIA01/9875513-0415]
+PASSED v2/tests/test_routes.py::test_D08_invalid_sn_returns_404[/FIA01/9875513-041580]
+PASSED v2/tests/test_routes.py::test_D08_invalid_sn_returns_404[/fia01/9875513-04158]
+PASSED v2/tests/test_routes.py::test_D08_invalid_sn_returns_404[/FIA01/9875513_04158]
+PASSED v2/tests/test_routes.py::test_D08_invalid_sn_returns_404[/FIA01/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA]
+PASSED v2/tests/test_routes.py::test_D08_invalid_sn_returns_404[/FIA01/%3Cscript%3E]
+PASSED v2/tests/test_routes.py::test_D08_invalid_sn_returns_404[/FIA01/9875513%2004158]
+PASSED v2/tests/test_routes.py::test_D08_404_echo_is_escaped
+PASSED v2/tests/test_routes.py::test_D08_404_zh_tw
+PASSED v2/tests/test_routes.py::test_D11_invalid_type_returns_404[FIA99]
+PASSED v2/tests/test_routes.py::test_D11_invalid_type_returns_404[TEST03]
+PASSED v2/tests/test_routes.py::test_D11_invalid_type_returns_404[fia01]
+PASSED v2/tests/test_routes.py::test_D11_invalid_type_returns_404[FIA01X]
+PASSED v2/tests/test_routes.py::test_D11_invalid_type_returns_404[FIA_01]
+PASSED v2/tests/test_routes.py::test_T06_same_sn_different_type
+PASSED v2/tests/test_routes.py::test_D09_update_visible_without_restart
+PASSED v2/tests/test_routes.py::test_D10_page_follows_replaced_data
+PASSED v2/tests/test_routes.py::test_T01_startup_refused_on_invalid_data[not json]
+PASSED v2/tests/test_routes.py::test_T01_startup_refused_on_invalid_data[[]x]
+PASSED v2/tests/test_routes.py::test_T01_startup_refused_on_invalid_data[content2]
+PASSED v2/tests/test_routes.py::test_T01_T04_startup_refused_on_missing_file
+PASSED v2/tests/test_routes.py::test_T02_T03_runtime_invalid_then_recover
+PASSED v2/tests/test_routes.py::test_T02_runtime_invalid_record_gives_503
+PASSED v2/tests/test_routes.py::test_T04_runtime_missing_file_gives_503
+PASSED v2/tests/test_routes.py::test_T08_unsupported_language_falls_back_to_en[]
+PASSED v2/tests/test_routes.py::test_T08_unsupported_language_falls_back_to_en[?lang=fr]
+PASSED v2/tests/test_routes.py::test_T08_unsupported_language_falls_back_to_en[?lang=zh-tw]
+PASSED v2/tests/test_routes.py::test_T08_unsupported_language_falls_back_to_en[?lang=ZH-TW]
+PASSED v2/tests/test_routes.py::test_T08_unsupported_language_falls_back_to_en[?lang=]
+PASSED v2/tests/test_routes.py::test_T08_unsupported_language_falls_back_to_en[?lang=%3Cx%3E]
+PASSED v2/tests/test_routes.py::test_T08_zh_tw
+PASSED v2/tests/test_routes.py::test_no_cookies_and_headers
+PASSED v2/tests/test_routes.py::test_T12_500_page_no_leak
+PASSED v2/tests/test_routes.py::test_D15_no_data_exposure[/]
+PASSED v2/tests/test_routes.py::test_D15_no_data_exposure[/docs]
+PASSED v2/tests/test_routes.py::test_D15_no_data_exposure[/redoc]
+PASSED v2/tests/test_routes.py::test_D15_no_data_exposure[/openapi.json]
+PASSED v2/tests/test_routes.py::test_D15_no_data_exposure[/docs/oauth2-redirect]
+PASSED v2/tests/test_routes.py::test_D15_no_data_exposure[/data]
+PASSED v2/tests/test_routes.py::test_D15_no_data_exposure[/data/products.json]
+PASSED v2/tests/test_routes.py::test_D15_no_data_exposure[/products.json]
+PASSED v2/tests/test_routes.py::test_D15_no_data_exposure[/FIA01]
+PASSED v2/tests/test_routes.py::test_D15_no_data_exposure[/FIA01/]
+PASSED v2/tests/test_routes.py::test_D15_no_data_exposure[/static]
+PASSED v2/tests/test_routes.py::test_D15_no_data_exposure[/static/]
+PASSED v2/tests/test_routes.py::test_D15_no_data_exposure[/static/../data/products.json]
+PASSED v2/tests/test_routes.py::test_D15_no_data_exposure[/static/%2e%2e/data/products.json]
+PASSED v2/tests/test_routes.py::test_D15_no_data_exposure[/static/..%2fdata/products.json]
+PASSED v2/tests/test_routes.py::test_D15_no_data_exposure[/static/%2e%2e%2fdata%2fproducts.json]
+PASSED v2/tests/test_routes.py::test_D15_no_data_exposure[/static/%252e%252e/data/products.json]
+PASSED v2/tests/test_routes.py::test_D15_no_data_exposure[/static/..%5cdata%5cproducts.json]
+PASSED v2/tests/test_routes.py::test_D15_no_data_exposure[/static/..%5c..%5cdata%5cproducts.json]
+PASSED v2/tests/test_routes.py::test_D15_no_data_exposure[/static/css/../../../data/products.json]
+PASSED v2/tests/test_routes.py::test_D15_no_data_exposure[/static/css/%2e%2e/%2e%2e/%2e%2e/data/products.json]
+PASSED v2/tests/test_routes.py::test_D15_no_data_exposure[/FIA01/9875513-04158/../../data/products.json]
+PASSED v2/tests/test_routes.py::test_D15_no_data_exposure[/FIA01/..%2fdata%2fproducts.json]
+PASSED v2/tests/test_routes.py::test_D15_no_data_exposure[/%2e%2e/data/products.json]
+PASSED v2/tests/test_routes.py::test_D15_no_data_exposure[/app/main.py]
+PASSED v2/tests/test_routes.py::test_D15_no_data_exposure[/static/../app/main.py]
+PASSED v2/tests/test_routes.py::test_D15_method_not_allowed_is_html_without_leak
+PASSED v2/tests/test_version_isolation.py::test_modules_and_apps_are_distinct
+PASSED v2/tests/test_version_isolation.py::test_v2_app_package_files_live_under_v2
+PASSED v2/tests/test_version_isolation.py::test_config_paths_are_separate
+PASSED v2/tests/test_version_isolation.py::test_static_mounts_point_to_own_directory
+PASSED v2/tests/test_version_isolation.py::test_v2_templates_come_from_v2_config
+PASSED v2/tests/test_version_isolation.py::test_default_data_files
+PASSED v2/tests/test_version_isolation.py::test_v1_env_does_not_affect_v2
+PASSED v2/tests/test_version_isolation.py::test_v2_env_does_not_affect_v1
+PASSED v2/tests/test_version_isolation.py::test_each_version_reads_own_fixture_in_same_process
+PASSED v2/tests/test_version_isolation.py::test_v1_update_and_failure_do_not_affect_v2
+PASSED v2/tests/test_version_isolation.py::test_v2_update_and_failure_do_not_affect_v1
+PASSED v2/tests/test_version_isolation.py::test_official_demo_files_untouched_by_isolation_tests
+======================= 410 passed, 1 warning in 3.77s ========================
+exit_code=0

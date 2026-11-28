@@ -1,19 +1,19 @@
 {% extends "base.html" %}
 {% block title %}{{ t["error_" ~ kind ~ "_title"] }}{% endblock %}
 {% block content %}
-<section class="field error" data-status="{{ status_code }}">
-  <h2>{{ t.error_code }} {{ status_code }}</h2>
-  <p class="value">{{ t["error_" ~ kind ~ "_title"] }}</p>
-  <p>{{ t["error_" ~ kind ~ "_body"] }}</p>
+<section class="info-card error-card" data-status="{{ status_code }}">
+  <h2 class="info-card-title">{{ t.error_code }} {{ status_code }}</h2>
+  <p class="error-title">{{ t["error_" ~ kind ~ "_title"] }}</p>
+  <p class="error-body">{{ t["error_" ~ kind ~ "_body"] }}</p>
   {% if query_type or query_sn %}
-  <dl class="ident">
-    <div class="ident-row">
+  <dl class="fields">
+    <div class="field">
       <dt>{{ t.product_type }}</dt>
-      <dd>{{ query_type }}</dd>
+      <dd class="value">{{ query_type }}</dd>
     </div>
-    <div class="ident-row">
+    <div class="field">
       <dt>{{ t.product_sn }}</dt>
-      <dd>{{ query_sn }}</dd>
+      <dd class="value">{{ query_sn }}</dd>
     </div>
   </dl>
   {% endif %}

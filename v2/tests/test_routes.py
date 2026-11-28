@@ -41,8 +41,8 @@ def test_D03_D04_D05_D06_each_demo_record(demo_client, rec):
     assert field(html, "label_date") == rec["label_date"]
     # D-05: "N V" with original precision
     assert field(html, "voltage") == f"{rec['voltage']} V"
-    # D-06: neutral placeholder only
-    assert field(html, "ul_information") == "UL Information not yet available"
+    # D-06: neutral placeholder only (V2-A: ul_status "not_provided" is shown as N/A)
+    assert field(html, "ul_information") == "N/A"
 
 
 def test_D03_records_differ(demo_client):
@@ -59,7 +59,7 @@ def test_D03_records_differ(demo_client):
 
 def test_D06_placeholder_zh_tw_and_no_misleading_words(demo_client):
     html = demo_client.get("/FIA01/9875513-04158?lang=zh-TW").text
-    assert field(html, "ul_information") == "UL 資訊尚未提供"
+    assert field(html, "ul_information") == "N/A"  # V2-A: same neutral N/A in zh-TW
     for lang in ("en", "zh-TW"):
         page = demo_client.get(f"/FIA01/9875513-04158?lang={lang}").text
         for word in ("Pending", "pending", "Certified", "certified", "Verification", "已認證", "審查中"):
@@ -67,8 +67,10 @@ def test_D06_placeholder_zh_tw_and_no_misleading_words(demo_client):
 
 
 def test_demo_notice_shown(demo_client):
-    assert "V1 Demo" in demo_client.get("/FIA01/9875513-04158").text
-    assert "示範資料" in demo_client.get("/FIA01/9875513-04158?lang=zh-TW").text
+    en = demo_client.get("/FIA01/9875513-04158").text
+    zh = demo_client.get("/FIA01/9875513-04158?lang=zh-TW").text
+    assert "V2 Demo" in en and "V1 Demo" not in en
+    assert "V2 Demo" in zh and "示範資料" in zh and "V1 Demo" not in zh
 
 
 # D-07 (automated part only): viewport + stylesheet
@@ -77,7 +79,10 @@ def test_D07_viewport_and_css(demo_client):
     assert '<meta name="viewport" content="width=device-width, initial-scale=1">' in html
     assert '<link rel="stylesheet" href="/static/css/label.css">' in html
     css = demo_client.get("/static/css/label.css")
-    assert css.status_code == 200 and "max-width: 480px" in css.text
+    # V2-A layout: <600 single column, 600-959 single column centered, >=960 two columns.
+    assert css.status_code == 200
+    assert "@media (min-width: 600px)" in css.text and "@media (min-width: 960px)" in css.text
+    assert "grid-template-columns: 1fr 1fr" in css.text
     assert "<script" not in html  # core content needs no JavaScript
     assert "http://" not in html and "https://" not in html  # no CDN / external links
 
@@ -201,7 +206,9 @@ def test_T04_runtime_missing_file_gives_503(client, data_file, tmp_path):
 def test_T08_unsupported_language_falls_back_to_en(demo_client, q):
     html = demo_client.get(f"/FIA01/9875513-04158{q}").text
     assert '<html lang="en">' in html
-    assert field(html, "ul_information") == "UL Information not yet available"
+    assert field(html, "ul_information") == "N/A"
+    # N/A is language neutral, so prove the English fallback with English labels instead.
+    assert "Label Date" in html and "Product Identification" in html and "標籤日期" not in html
 
 
 def test_T08_zh_tw(demo_client):

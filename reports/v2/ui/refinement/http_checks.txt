@@ -1,0 +1,56 @@
+PASS	V1	200 product 9875513-04158	status=200 voltage='3.6 V'
+PASS	V1	200 product 9875513-04158?lang=en	status=200 voltage='3.6 V'
+PASS	V1	200 product 9875513-04158?lang=zh-TW	status=200 voltage='3.6 V'
+PASS	V1	200 product 9875513-04159	status=200 voltage='3.60 V'
+PASS	V1	200 product 9875513-04159?lang=en	status=200 voltage='3.60 V'
+PASS	V1	200 product 9875513-04159?lang=zh-TW	status=200 voltage='3.60 V'
+PASS	V1	200 product 9875513-04160	status=200 voltage='3.8 V'
+PASS	V1	200 product 9875513-04160?lang=en	status=200 voltage='3.8 V'
+PASS	V1	200 product 9875513-04160?lang=zh-TW	status=200 voltage='3.8 V'
+PASS	V1	200 product 9875513-04161	status=200 voltage='12.8 V'
+PASS	V1	200 product 9875513-04161?lang=en	status=200 voltage='12.8 V'
+PASS	V1	200 product 9875513-04161?lang=zh-TW	status=200 voltage='12.8 V'
+PASS	V1	200 product 9875513-04162	status=200 voltage='48 V'
+PASS	V1	200 product 9875513-04162?lang=en	status=200 voltage='48 V'
+PASS	V1	200 product 9875513-04162?lang=zh-TW	status=200 voltage='48 V'
+PASS	V1	invalid lang -> en	
+PASS	V1	CSS 200 + headers	len=2501
+PASS	V1	404 invalid S/N	status=404 leak=[]
+PASS	V1	404 wrong type	status=404 leak=[]
+FAIL	V1	404 traversal	status=404 leak=['products.json']
+PASS	V1	404 docs	status=404 leak=[]
+PASS	V1	404 openapi	status=404 leak=[]
+PASS	V1	405 POST	status=405
+PASS	V1	405 PUT	status=405
+PASS	V1	405 DELETE	status=405
+PASS	V1	404 zh-TW text	
+NOT TESTED	V1	503 / 500 on real server	needs data corruption or code change; covered by TestClient tests
+PASS	V2	200 product 9875513-04158	status=200 voltage='3.6 V'
+PASS	V2	200 product 9875513-04158?lang=en	status=200 voltage='3.6 V'
+PASS	V2	200 product 9875513-04158?lang=zh-TW	status=200 voltage='3.6 V'
+PASS	V2	200 product 9875513-04159	status=200 voltage='3.60 V'
+PASS	V2	200 product 9875513-04159?lang=en	status=200 voltage='3.60 V'
+PASS	V2	200 product 9875513-04159?lang=zh-TW	status=200 voltage='3.60 V'
+PASS	V2	200 product 9875513-04160	status=200 voltage='3.8 V'
+PASS	V2	200 product 9875513-04160?lang=en	status=200 voltage='3.8 V'
+PASS	V2	200 product 9875513-04160?lang=zh-TW	status=200 voltage='3.8 V'
+PASS	V2	200 product 9875513-04161	status=200 voltage='12.8 V'
+PASS	V2	200 product 9875513-04161?lang=en	status=200 voltage='12.8 V'
+PASS	V2	200 product 9875513-04161?lang=zh-TW	status=200 voltage='12.8 V'
+PASS	V2	200 product 9875513-04162	status=200 voltage='48 V'
+PASS	V2	200 product 9875513-04162?lang=en	status=200 voltage='48 V'
+PASS	V2	200 product 9875513-04162?lang=zh-TW	status=200 voltage='48 V'
+PASS	V2	invalid lang -> en	
+PASS	V2	CSS 200 + headers	len=4693
+PASS	V2	404 invalid S/N	status=404 leak=[]
+PASS	V2	404 wrong type	status=404 leak=[]
+FAIL	V2	404 traversal	status=404 leak=['products.json']
+PASS	V2	404 docs	status=404 leak=[]
+PASS	V2	404 openapi	status=404 leak=[]
+PASS	V2	405 POST	status=405
+PASS	V2	405 PUT	status=405
+PASS	V2	405 DELETE	status=405
+PASS	V2	404 zh-TW text	
+NOT TESTED	V2	503 / 500 on real server	needs data corruption or code change; covered by TestClient tests
+
+SUMMARY: 50 PASS, 2 FAIL, 2 NOT TESTED

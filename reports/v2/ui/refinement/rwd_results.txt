@@ -1,0 +1,62 @@
+# chrome Chrome/156.0.8078.81
+PASS  rwd_v2_en_360                        innerWidth=360   cols=1 cardW=328 docH=2197 console=1 []
+PASS  rwd_v2_zhTW_360                      innerWidth=360   cols=1 cardW=328 docH=2176 console=0 []
+PASS  rwd_v2_en_390                        innerWidth=390   cols=1 cardW=358 docH=2197 console=0 []
+PASS  rwd_v2_zhTW_390                      innerWidth=390   cols=1 cardW=358 docH=2176 console=0 []
+PASS  rwd_v2_en_599                        innerWidth=599   cols=1 cardW=567 docH=2176 console=0 []
+PASS  rwd_v2_zhTW_599                      innerWidth=599   cols=1 cardW=567 docH=2176 console=0 []
+PASS  rwd_v2_en_600                        innerWidth=600   cols=1 cardW=553 docH=2184 console=0 []
+PASS  rwd_v2_zhTW_600                      innerWidth=600   cols=1 cardW=553 docH=2184 console=0 []
+PASS  rwd_v2_en_768                        innerWidth=768   cols=1 cardW=608 docH=2184 console=0 []
+PASS  rwd_v2_zhTW_768                      innerWidth=768   cols=1 cardW=608 docH=2184 console=0 []
+PASS  rwd_v2_en_959                        innerWidth=959   cols=1 cardW=608 docH=2184 console=0 []
+PASS  rwd_v2_zhTW_959                      innerWidth=959   cols=1 cardW=608 docH=2184 console=0 []
+PASS  rwd_v2_en_960                        innerWidth=960   cols=2 cardW=449 docH=1339 console=0 []
+PASS  rwd_v2_zhTW_960                      innerWidth=960   cols=2 cardW=449 docH=1339 console=0 []
+PASS  rwd_v2_en_1280                       innerWidth=1280  cols=2 cardW=496 docH=1339 console=0 []
+PASS  rwd_v2_zhTW_1280                     innerWidth=1280  cols=2 cardW=496 docH=1339 console=0 []
+PASS  rwd_v2_en_1920                       innerWidth=1920  cols=2 cardW=496 docH=1339 console=0 []
+PASS  rwd_v2_zhTW_1920                     innerWidth=1920  cols=2 cardW=496 docH=1339 console=0 []
+PASS  rwd_v1_en_360                        innerWidth=360   cols=0 cardW=None docH=800 console=1 []
+PASS  rwd_v1_en_390                        innerWidth=390   cols=0 cardW=None docH=800 console=0 []
+PASS  rwd_v1_en_768                        innerWidth=768   cols=0 cardW=None docH=800 console=0 []
+PASS  rwd_v1_en_1280                       innerWidth=1280  cols=0 cardW=None docH=800 console=0 []
+PASS  rwd_v1_en_1920                       innerWidth=1920  cols=0 cardW=None docH=800 console=0 []
+PASS  v1_mobile_390_zhTW                   innerWidth=390   cols=0 cardW=None docH=800 console=0 []
+PASS  v2_default_noquery_390               innerWidth=390   cols=1 cardW=358 docH=2197 console=0 []
+PASS  v2_invalid_lang_fr_390               innerWidth=390   cols=1 cardW=358 docH=2197 console=0 []
+PASS  v2_product_9875513-04158_390         innerWidth=390   cols=1 cardW=358 docH=2197 console=0 []
+PASS  v1_product_9875513-04158_390         innerWidth=390   cols=0 cardW=None docH=800 console=0 []
+PASS  v2_product_9875513-04159_390         innerWidth=390   cols=1 cardW=358 docH=2197 console=0 []
+PASS  v1_product_9875513-04159_390         innerWidth=390   cols=0 cardW=None docH=800 console=0 []
+PASS  v2_product_9875513-04160_390         innerWidth=390   cols=1 cardW=358 docH=2197 console=0 []
+PASS  v1_product_9875513-04160_390         innerWidth=390   cols=0 cardW=None docH=800 console=0 []
+PASS  v2_product_9875513-04161_390         innerWidth=390   cols=1 cardW=358 docH=2197 console=0 []
+PASS  v1_product_9875513-04161_390         innerWidth=390   cols=0 cardW=None docH=800 console=0 []
+PASS  v2_product_9875513-04162_390         innerWidth=390   cols=1 cardW=358 docH=2197 console=0 []
+PASS  v1_product_9875513-04162_390         innerWidth=390   cols=0 cardW=None docH=800 console=0 []
+PASS  v2_error404_en_390                   innerWidth=390   cols=0 cardW=None docH=800 console=1 []
+PASS  v2_error404_zhTW_390                 innerWidth=390   cols=0 cardW=None docH=800 console=1 []
+PASS  v2_error404_wrongtype_en_1280        innerWidth=1280  cols=0 cardW=None docH=800 console=1 []
+PASS  v1_error404_en_390                   innerWidth=390   cols=0 cardW=None docH=800 console=1 []
+PASS  lang_closed_390                      innerWidth=390   cols=1 cardW=358 docH=2197 console=0 []
+PASS  lang_closed_1280                     innerWidth=1280  cols=2 cardW=496 docH=1339 console=0 []
+PASS  kbd_start                            innerWidth=390   cols=1 cardW=358 docH=2176 console=0 []
+PASS  interaction: mouse open/close @390
+PASS  interaction: mouse select zh-TW @390
+PASS  interaction: mouse open/close @1280
+PASS  interaction: mouse select zh-TW @1280
+PASS  interaction: keyboard
+PASS  interaction: JavaScript disabled: summary click opens menu
+# edge Edg/158.0.4370.45
+PASS  v2_en_390                            innerWidth=390   cols=1 cardW=358 docH=2197 console=1 []
+PASS  v2_zhTW_390                          innerWidth=390   cols=1 cardW=358 docH=2176 console=0 []
+PASS  v2_en_1280                           innerWidth=1280  cols=2 cardW=496 docH=1339 console=0 []
+PASS  v1_en_390                            innerWidth=390   cols=0 cardW=None docH=800 console=1 []
+PASS  v2_error404_en_390                   innerWidth=390   cols=0 cardW=None docH=800 console=1 []
+PASS  lang_closed_390                      innerWidth=390   cols=1 cardW=358 docH=2197 console=0 []
+PASS  kbd_start                            innerWidth=390   cols=1 cardW=358 docH=2176 console=0 []
+PASS  interaction: mouse open/close @390
+PASS  interaction: mouse select zh-TW @390
+PASS  interaction: keyboard
+PASS  interaction: JavaScript disabled: summary click opens menu

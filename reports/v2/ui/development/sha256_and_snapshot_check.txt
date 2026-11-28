@@ -1,0 +1,19 @@
+R3 108 list: unchanged=99 changed=['v2/app/__init__.py', 'v2/app/i18n.py', 'v2/app/main.py', 'v2/app/static/css/label.css', 'v2/app/templates/base.html', 'v2/app/templates/error.html', 'v2/app/templates/label.html', 'v2/tests/test_routes.py', 'v2/tests/test_version_isolation.py']
+changed files all within allowed scope: True
+V1 files vs R3: 18/18 identical
+v1/data/products.json: a18b5f53fdd0ab40518230c0be32d609af47372f1eaab920b9b5db16cb64678f == R3
+v2/data/products.json: a18b5f53fdd0ab40518230c0be32d609af47372f1eaab920b9b5db16cb64678f == R3
+tools/gen_qr.py: 590953e48ed8ed5cf12e5f44b96719d6baa5d350f41caf0c2e7223a207b54255 == R3
+v2/app/models.py: db1ab0a8f8060a494181d851f60f3246d5879798c9b3b801a54522fff2fd4fe2 == R3
+v2/app/repository.py: 03069539b803b209857cfb52ab41a3b9c3b1072a7b385f48f77fd49ae3061480 == R3
+v2/app/config.py: 81f64469995690d970bcec135efeff0340c78b153a4659836dece8ab52a7cc98 == R3
+pytest.ini: 16285856fbfeba18b47565ea9a29f052ed042b5723e1fd4b746ee3cec02eb3b0 == R3
+README.md: 8f4a2a3baf2b53dd1f147cc4e2dcda574f9ce981d272e52d8573e35daf71de5f == R3
+requirements.txt: 4828d0a2efcb8a5b23395331b4751106987af483dae62f4c8ef17d8f07dab2b4 == R3
+requirements-dev.txt: c2eed43ff52fa2f55083f359b1bfcd58fe33f785a570714aeff2456415636853 == R3
+requirements-lock.txt: 8de1407210b75c863a072d7e66e74e9947f7801e68e9ffc39e2e71f6179a4413 == R3
+.gitattributes: 0955eacc770fa52b8e4f336204d28babe6bff394e79198de2d156c5e1c9fb0f2 (not in R3 list)
+.gitignore: 2fd28f465b7273ff7b444c42244a8ecc0b00529c82e81258482b95e3a967d850 == R3
+existing evidence (reports/, output/qr; 404 files) unchanged: True bad=[]
+V1 snapshot vs reports/v2/restructure/r0_snapshot: responses=42 status=42 body_bytes=42 headers=41 header_diff=['css']
+V1 snapshot vs reports/v2/ui/a0_post_commit/snapshot_v1: responses=42 status=42 body_bytes=42 headers=42 header_diff=[]

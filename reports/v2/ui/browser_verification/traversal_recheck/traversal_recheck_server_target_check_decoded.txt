@@ -1,0 +1,63 @@
+PASS	V1	/FIA01/9875513-04158/../../data/products.json	curl_sent=/FIA01/9875513-04158/../../data/products.json	server_log(decoded)=/FIA01/9875513-04158/../../data/products.json	status=404
+PASS	V1	/FIA01/../data/products.json	curl_sent=/FIA01/../data/products.json	server_log(decoded)=/FIA01/../data/products.json	status=404
+PASS	V1	/../data/products.json	curl_sent=/../data/products.json	server_log(decoded)=/../data/products.json	status=404
+PASS	V1	/../../v1/data/products.json	curl_sent=/../../v1/data/products.json	server_log(decoded)=/../../v1/data/products.json	status=404
+PASS	V1	/data/products.json	curl_sent=/data/products.json	server_log(decoded)=/data/products.json	status=404
+PASS	V1	/v1/data/products.json	curl_sent=/v1/data/products.json	server_log(decoded)=/v1/data/products.json	status=404
+PASS	V1	/v2/data/products.json	curl_sent=/v2/data/products.json	server_log(decoded)=/v2/data/products.json	status=404
+PASS	V1	/static/../data/products.json	curl_sent=/static/../data/products.json	server_log(decoded)=/static/../data/products.json	status=404
+PASS	V1	/static/../../data/products.json	curl_sent=/static/../../data/products.json	server_log(decoded)=/static/../../data/products.json	status=404
+PASS	V1	/static/../../v1/data/products.json	curl_sent=/static/../../v1/data/products.json	server_log(decoded)=/static/../../v1/data/products.json	status=404
+PASS	V1	/static/../../v2/data/products.json	curl_sent=/static/../../v2/data/products.json	server_log(decoded)=/static/../../v2/data/products.json	status=404
+PASS	V1	/static/css/../../../data/products.json	curl_sent=/static/css/../../../data/products.json	server_log(decoded)=/static/css/../../../data/products.json	status=404
+PASS	V1	/static/css/../../../../v2/data/products.json	curl_sent=/static/css/../../../../v2/data/products.json	server_log(decoded)=/static/css/../../../../v2/data/products.json	status=404
+PASS	V1	/static/%2e%2e/data/products.json	curl_sent=/static/%2E%2E/data/products.json	server_log(decoded)=/static/../data/products.json	status=404
+PASS	V1	/static/%2e%2e/%2e%2e/v2/data/products.json	curl_sent=/static/%2E%2E/%2E%2E/v2/data/products.json	server_log(decoded)=/static/../../v2/data/products.json	status=404
+PASS	V1	/static/..%2f..%2fdata%2fproducts.json	curl_sent=/static/..%2F..%2Fdata%2Fproducts.json	server_log(decoded)=/static/../../data/products.json	status=404
+FAIL	V1	/static/..%5c..%5cdata%5cproducts.json	curl_sent=/static/..%5C..%5Cdata%5Cproducts.json	server_log(decoded)=/static/..%5C..%5Cdata%5Cproducts.json	status=404
+FAIL	V1	/static/%252e%252e/data/products.json	curl_sent=/static/%252e%252e/data/products.json	server_log(decoded)=/static/%252e%252e/data/products.json	status=404
+PASS	V1	/static/....//....//data/products.json	curl_sent=/static/....//....//data/products.json	server_log(decoded)=/static/....//....//data/products.json	status=404
+PASS	V1	/FIA01/..%2f..%2fdata%2fproducts.json	curl_sent=/FIA01/..%2F..%2Fdata%2Fproducts.json	server_log(decoded)=/FIA01/../../data/products.json	status=404
+PASS	V1	/%2e%2e/%2e%2e/v2/data/products.json	curl_sent=/%2E%2E/%2E%2E/v2/data/products.json	server_log(decoded)=/../../v2/data/products.json	status=404
+PASS	V1	/static/../main.py	curl_sent=/static/../main.py	server_log(decoded)=/static/../main.py	status=404
+PASS	V1	/static/../../app/main.py	curl_sent=/static/../../app/main.py	server_log(decoded)=/static/../../app/main.py	status=404
+PASS	V1	/static/../templates/label.html	curl_sent=/static/../templates/label.html	server_log(decoded)=/static/../templates/label.html	status=404
+PASS	V1	/static/../../v2/app/config.py	curl_sent=/static/../../v2/app/config.py	server_log(decoded)=/static/../../v2/app/config.py	status=404
+PASS	V1	/app/main.py	curl_sent=/app/main.py	server_log(decoded)=/app/main.py	status=404
+PASS	V1	/v2/app/main.py	curl_sent=/v2/app/main.py	server_log(decoded)=/v2/app/main.py	status=404
+PASS	V1	/static/css/../../templates/base.html	curl_sent=/static/css/../../templates/base.html	server_log(decoded)=/static/css/../../templates/base.html	status=404
+PASS	V1	/static/css/label.css/../../../data/products.json	curl_sent=/static/css/label.css/../../../data/products.json	server_log(decoded)=/static/css/label.css/../../../data/products.json	status=404
+PASS	V2	/FIA01/9875513-04158/../../data/products.json	curl_sent=/FIA01/9875513-04158/../../data/products.json	server_log(decoded)=/FIA01/9875513-04158/../../data/products.json	status=404
+PASS	V2	/FIA01/../data/products.json	curl_sent=/FIA01/../data/products.json	server_log(decoded)=/FIA01/../data/products.json	status=404
+PASS	V2	/../data/products.json	curl_sent=/../data/products.json	server_log(decoded)=/../data/products.json	status=404
+PASS	V2	/../../v1/data/products.json	curl_sent=/../../v1/data/products.json	server_log(decoded)=/../../v1/data/products.json	status=404
+PASS	V2	/data/products.json	curl_sent=/data/products.json	server_log(decoded)=/data/products.json	status=404
+PASS	V2	/v1/data/products.json	curl_sent=/v1/data/products.json	server_log(decoded)=/v1/data/products.json	status=404
+PASS	V2	/v2/data/products.json	curl_sent=/v2/data/products.json	server_log(decoded)=/v2/data/products.json	status=404
+PASS	V2	/static/../data/products.json	curl_sent=/static/../data/products.json	server_log(decoded)=/static/../data/products.json	status=404
+PASS	V2	/static/../../data/products.json	curl_sent=/static/../../data/products.json	server_log(decoded)=/static/../../data/products.json	status=404
+PASS	V2	/static/../../v1/data/products.json	curl_sent=/static/../../v1/data/products.json	server_log(decoded)=/static/../../v1/data/products.json	status=404
+PASS	V2	/static/../../v2/data/products.json	curl_sent=/static/../../v2/data/products.json	server_log(decoded)=/static/../../v2/data/products.json	status=404
+PASS	V2	/static/css/../../../data/products.json	curl_sent=/static/css/../../../data/products.json	server_log(decoded)=/static/css/../../../data/products.json	status=404
+PASS	V2	/static/css/../../../../v2/data/products.json	curl_sent=/static/css/../../../../v2/data/products.json	server_log(decoded)=/static/css/../../../../v2/data/products.json	status=404
+PASS	V2	/static/%2e%2e/data/products.json	curl_sent=/static/%2E%2E/data/products.json	server_log(decoded)=/static/../data/products.json	status=404
+PASS	V2	/static/%2e%2e/%2e%2e/v2/data/products.json	curl_sent=/static/%2E%2E/%2E%2E/v2/data/products.json	server_log(decoded)=/static/../../v2/data/products.json	status=404
+PASS	V2	/static/..%2f..%2fdata%2fproducts.json	curl_sent=/static/..%2F..%2Fdata%2Fproducts.json	server_log(decoded)=/static/../../data/products.json	status=404
+FAIL	V2	/static/..%5c..%5cdata%5cproducts.json	curl_sent=/static/..%5C..%5Cdata%5Cproducts.json	server_log(decoded)=/static/..%5C..%5Cdata%5Cproducts.json	status=404
+FAIL	V2	/static/%252e%252e/data/products.json	curl_sent=/static/%252e%252e/data/products.json	server_log(decoded)=/static/%252e%252e/data/products.json	status=404
+PASS	V2	/static/....//....//data/products.json	curl_sent=/static/....//....//data/products.json	server_log(decoded)=/static/....//....//data/products.json	status=404
+PASS	V2	/FIA01/..%2f..%2fdata%2fproducts.json	curl_sent=/FIA01/..%2F..%2Fdata%2Fproducts.json	server_log(decoded)=/FIA01/../../data/products.json	status=404
+PASS	V2	/%2e%2e/%2e%2e/v2/data/products.json	curl_sent=/%2E%2E/%2E%2E/v2/data/products.json	server_log(decoded)=/../../v2/data/products.json	status=404
+PASS	V2	/static/../main.py	curl_sent=/static/../main.py	server_log(decoded)=/static/../main.py	status=404
+PASS	V2	/static/../../app/main.py	curl_sent=/static/../../app/main.py	server_log(decoded)=/static/../../app/main.py	status=404
+PASS	V2	/static/../templates/label.html	curl_sent=/static/../templates/label.html	server_log(decoded)=/static/../templates/label.html	status=404
+PASS	V2	/static/../../v2/app/config.py	curl_sent=/static/../../v2/app/config.py	server_log(decoded)=/static/../../v2/app/config.py	status=404
+PASS	V2	/app/main.py	curl_sent=/app/main.py	server_log(decoded)=/app/main.py	status=404
+PASS	V2	/v2/app/main.py	curl_sent=/v2/app/main.py	server_log(decoded)=/v2/app/main.py	status=404
+PASS	V2	/static/css/../../templates/base.html	curl_sent=/static/css/../../templates/base.html	server_log(decoded)=/static/css/../../templates/base.html	status=404
+PASS	V2	/static/css/label.css/../../../data/products.json	curl_sent=/static/css/label.css/../../../data/products.json	server_log(decoded)=/static/css/label.css/../../../data/products.json	status=404
+
+SUMMARY: 54 PASS, 4 FAIL
+- request target compared case-insensitively for percent-encoding hex (RFC 3986 6.2.2.1)
+- uvicorn access log prints the percent-DECODED path (ASGI scope['path']); compared with unquote(path)
+- 6 requests reached the app as a decoded '..' path and were still answered 404 with no file content

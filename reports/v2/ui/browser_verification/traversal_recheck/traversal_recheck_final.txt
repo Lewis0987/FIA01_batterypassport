@@ -1,0 +1,65 @@
+PASS	V1	404	raw=/FIA01/9875513-04158/../../data/products.json	curl_sent=/FIA01/9875513-04158/../../data/products.json	app_path=/FIA01/9875513-04158/../../data/products.json	server_log=/FIA01/9875513-04158/../../data/products.json	markers=-	whole_file=-	echo=-
+PASS	V1	404	raw=/FIA01/../data/products.json	curl_sent=/FIA01/../data/products.json	app_path=/FIA01/../data/products.json	server_log=/FIA01/../data/products.json	markers=-	whole_file=-	echo=-
+PASS	V1	404	raw=/../data/products.json	curl_sent=/../data/products.json	app_path=/../data/products.json	server_log=/../data/products.json	markers=-	whole_file=-	echo=-
+PASS	V1	404	raw=/../../v1/data/products.json	curl_sent=/../../v1/data/products.json	app_path=/../../v1/data/products.json	server_log=/../../v1/data/products.json	markers=-	whole_file=-	echo=-
+PASS	V1	404	raw=/data/products.json	curl_sent=/data/products.json	app_path=/data/products.json	server_log=/data/products.json	markers=-	whole_file=-	echo=['data', 'products.json']
+PASS	V1	404	raw=/v1/data/products.json	curl_sent=/v1/data/products.json	app_path=/v1/data/products.json	server_log=/v1/data/products.json	markers=-	whole_file=-	echo=-
+PASS	V1	404	raw=/v2/data/products.json	curl_sent=/v2/data/products.json	app_path=/v2/data/products.json	server_log=/v2/data/products.json	markers=-	whole_file=-	echo=-
+PASS	V1	404	raw=/static/../data/products.json	curl_sent=/static/../data/products.json	app_path=/static/../data/products.json	server_log=/static/../data/products.json	markers=-	whole_file=-	echo=-
+PASS	V1	404	raw=/static/../../data/products.json	curl_sent=/static/../../data/products.json	app_path=/static/../../data/products.json	server_log=/static/../../data/products.json	markers=-	whole_file=-	echo=-
+PASS	V1	404	raw=/static/../../v1/data/products.json	curl_sent=/static/../../v1/data/products.json	app_path=/static/../../v1/data/products.json	server_log=/static/../../v1/data/products.json	markers=-	whole_file=-	echo=-
+PASS	V1	404	raw=/static/../../v2/data/products.json	curl_sent=/static/../../v2/data/products.json	app_path=/static/../../v2/data/products.json	server_log=/static/../../v2/data/products.json	markers=-	whole_file=-	echo=-
+PASS	V1	404	raw=/static/css/../../../data/products.json	curl_sent=/static/css/../../../data/products.json	app_path=/static/css/../../../data/products.json	server_log=/static/css/../../../data/products.json	markers=-	whole_file=-	echo=-
+PASS	V1	404	raw=/static/css/../../../../v2/data/products.json	curl_sent=/static/css/../../../../v2/data/products.json	app_path=/static/css/../../../../v2/data/products.json	server_log=/static/css/../../../../v2/data/products.json	markers=-	whole_file=-	echo=-
+PASS	V1	404	raw=/static/%2e%2e/data/products.json	curl_sent=/static/%2E%2E/data/products.json	app_path=/static/../data/products.json	server_log=/static/../data/products.json	markers=-	whole_file=-	echo=-
+PASS	V1	404	raw=/static/%2e%2e/%2e%2e/v2/data/products.json	curl_sent=/static/%2E%2E/%2E%2E/v2/data/products.json	app_path=/static/../../v2/data/products.json	server_log=/static/../../v2/data/products.json	markers=-	whole_file=-	echo=-
+PASS	V1	404	raw=/static/..%2f..%2fdata%2fproducts.json	curl_sent=/static/..%2F..%2Fdata%2Fproducts.json	app_path=/static/../../data/products.json	server_log=/static/../../data/products.json	markers=-	whole_file=-	echo=-
+PASS	V1	404	raw=/static/..%5c..%5cdata%5cproducts.json	curl_sent=/static/..%5C..%5Cdata%5Cproducts.json	app_path=/static/..\..\data\products.json	server_log=/static/..%5C..%5Cdata%5Cproducts.json	markers=-	whole_file=-	echo=-
+PASS	V1	404	raw=/static/%252e%252e/data/products.json	curl_sent=/static/%252e%252e/data/products.json	app_path=/static/%2e%2e/data/products.json	server_log=/static/%252e%252e/data/products.json	markers=-	whole_file=-	echo=-
+PASS	V1	404	raw=/static/....//....//data/products.json	curl_sent=/static/....//....//data/products.json	app_path=/static/....//....//data/products.json	server_log=/static/....//....//data/products.json	markers=-	whole_file=-	echo=-
+PASS	V1	404	raw=/FIA01/..%2f..%2fdata%2fproducts.json	curl_sent=/FIA01/..%2F..%2Fdata%2Fproducts.json	app_path=/FIA01/../../data/products.json	server_log=/FIA01/../../data/products.json	markers=-	whole_file=-	echo=-
+PASS	V1	404	raw=/%2e%2e/%2e%2e/v2/data/products.json	curl_sent=/%2E%2E/%2E%2E/v2/data/products.json	app_path=/../../v2/data/products.json	server_log=/../../v2/data/products.json	markers=-	whole_file=-	echo=-
+PASS	V1	404	raw=/static/../main.py	curl_sent=/static/../main.py	app_path=/static/../main.py	server_log=/static/../main.py	markers=-	whole_file=-	echo=-
+PASS	V1	404	raw=/static/../../app/main.py	curl_sent=/static/../../app/main.py	app_path=/static/../../app/main.py	server_log=/static/../../app/main.py	markers=-	whole_file=-	echo=-
+PASS	V1	404	raw=/static/../templates/label.html	curl_sent=/static/../templates/label.html	app_path=/static/../templates/label.html	server_log=/static/../templates/label.html	markers=-	whole_file=-	echo=-
+PASS	V1	404	raw=/static/../../v2/app/config.py	curl_sent=/static/../../v2/app/config.py	app_path=/static/../../v2/app/config.py	server_log=/static/../../v2/app/config.py	markers=-	whole_file=-	echo=-
+PASS	V1	404	raw=/app/main.py	curl_sent=/app/main.py	app_path=/app/main.py	server_log=/app/main.py	markers=-	whole_file=-	echo=['app', 'main.py']
+PASS	V1	404	raw=/v2/app/main.py	curl_sent=/v2/app/main.py	app_path=/v2/app/main.py	server_log=/v2/app/main.py	markers=-	whole_file=-	echo=-
+PASS	V1	404	raw=/static/css/../../templates/base.html	curl_sent=/static/css/../../templates/base.html	app_path=/static/css/../../templates/base.html	server_log=/static/css/../../templates/base.html	markers=-	whole_file=-	echo=-
+PASS	V1	404	raw=/static/css/label.css/../../../data/products.json	curl_sent=/static/css/label.css/../../../data/products.json	app_path=/static/css/label.css/../../../data/products.json	server_log=/static/css/label.css/../../../data/products.json	markers=-	whole_file=-	echo=-
+PASS	V2	404	raw=/FIA01/9875513-04158/../../data/products.json	curl_sent=/FIA01/9875513-04158/../../data/products.json	app_path=/FIA01/9875513-04158/../../data/products.json	server_log=/FIA01/9875513-04158/../../data/products.json	markers=-	whole_file=-	echo=-
+PASS	V2	404	raw=/FIA01/../data/products.json	curl_sent=/FIA01/../data/products.json	app_path=/FIA01/../data/products.json	server_log=/FIA01/../data/products.json	markers=-	whole_file=-	echo=-
+PASS	V2	404	raw=/../data/products.json	curl_sent=/../data/products.json	app_path=/../data/products.json	server_log=/../data/products.json	markers=-	whole_file=-	echo=-
+PASS	V2	404	raw=/../../v1/data/products.json	curl_sent=/../../v1/data/products.json	app_path=/../../v1/data/products.json	server_log=/../../v1/data/products.json	markers=-	whole_file=-	echo=-
+PASS	V2	404	raw=/data/products.json	curl_sent=/data/products.json	app_path=/data/products.json	server_log=/data/products.json	markers=-	whole_file=-	echo=['data', 'products.json']
+PASS	V2	404	raw=/v1/data/products.json	curl_sent=/v1/data/products.json	app_path=/v1/data/products.json	server_log=/v1/data/products.json	markers=-	whole_file=-	echo=-
+PASS	V2	404	raw=/v2/data/products.json	curl_sent=/v2/data/products.json	app_path=/v2/data/products.json	server_log=/v2/data/products.json	markers=-	whole_file=-	echo=-
+PASS	V2	404	raw=/static/../data/products.json	curl_sent=/static/../data/products.json	app_path=/static/../data/products.json	server_log=/static/../data/products.json	markers=-	whole_file=-	echo=-
+PASS	V2	404	raw=/static/../../data/products.json	curl_sent=/static/../../data/products.json	app_path=/static/../../data/products.json	server_log=/static/../../data/products.json	markers=-	whole_file=-	echo=-
+PASS	V2	404	raw=/static/../../v1/data/products.json	curl_sent=/static/../../v1/data/products.json	app_path=/static/../../v1/data/products.json	server_log=/static/../../v1/data/products.json	markers=-	whole_file=-	echo=-
+PASS	V2	404	raw=/static/../../v2/data/products.json	curl_sent=/static/../../v2/data/products.json	app_path=/static/../../v2/data/products.json	server_log=/static/../../v2/data/products.json	markers=-	whole_file=-	echo=-
+PASS	V2	404	raw=/static/css/../../../data/products.json	curl_sent=/static/css/../../../data/products.json	app_path=/static/css/../../../data/products.json	server_log=/static/css/../../../data/products.json	markers=-	whole_file=-	echo=-
+PASS	V2	404	raw=/static/css/../../../../v2/data/products.json	curl_sent=/static/css/../../../../v2/data/products.json	app_path=/static/css/../../../../v2/data/products.json	server_log=/static/css/../../../../v2/data/products.json	markers=-	whole_file=-	echo=-
+PASS	V2	404	raw=/static/%2e%2e/data/products.json	curl_sent=/static/%2E%2E/data/products.json	app_path=/static/../data/products.json	server_log=/static/../data/products.json	markers=-	whole_file=-	echo=-
+PASS	V2	404	raw=/static/%2e%2e/%2e%2e/v2/data/products.json	curl_sent=/static/%2E%2E/%2E%2E/v2/data/products.json	app_path=/static/../../v2/data/products.json	server_log=/static/../../v2/data/products.json	markers=-	whole_file=-	echo=-
+PASS	V2	404	raw=/static/..%2f..%2fdata%2fproducts.json	curl_sent=/static/..%2F..%2Fdata%2Fproducts.json	app_path=/static/../../data/products.json	server_log=/static/../../data/products.json	markers=-	whole_file=-	echo=-
+PASS	V2	404	raw=/static/..%5c..%5cdata%5cproducts.json	curl_sent=/static/..%5C..%5Cdata%5Cproducts.json	app_path=/static/..\..\data\products.json	server_log=/static/..%5C..%5Cdata%5Cproducts.json	markers=-	whole_file=-	echo=-
+PASS	V2	404	raw=/static/%252e%252e/data/products.json	curl_sent=/static/%252e%252e/data/products.json	app_path=/static/%2e%2e/data/products.json	server_log=/static/%252e%252e/data/products.json	markers=-	whole_file=-	echo=-
+PASS	V2	404	raw=/static/....//....//data/products.json	curl_sent=/static/....//....//data/products.json	app_path=/static/....//....//data/products.json	server_log=/static/....//....//data/products.json	markers=-	whole_file=-	echo=-
+PASS	V2	404	raw=/FIA01/..%2f..%2fdata%2fproducts.json	curl_sent=/FIA01/..%2F..%2Fdata%2Fproducts.json	app_path=/FIA01/../../data/products.json	server_log=/FIA01/../../data/products.json	markers=-	whole_file=-	echo=-
+PASS	V2	404	raw=/%2e%2e/%2e%2e/v2/data/products.json	curl_sent=/%2E%2E/%2E%2E/v2/data/products.json	app_path=/../../v2/data/products.json	server_log=/../../v2/data/products.json	markers=-	whole_file=-	echo=-
+PASS	V2	404	raw=/static/../main.py	curl_sent=/static/../main.py	app_path=/static/../main.py	server_log=/static/../main.py	markers=-	whole_file=-	echo=-
+PASS	V2	404	raw=/static/../../app/main.py	curl_sent=/static/../../app/main.py	app_path=/static/../../app/main.py	server_log=/static/../../app/main.py	markers=-	whole_file=-	echo=-
+PASS	V2	404	raw=/static/../templates/label.html	curl_sent=/static/../templates/label.html	app_path=/static/../templates/label.html	server_log=/static/../templates/label.html	markers=-	whole_file=-	echo=-
+PASS	V2	404	raw=/static/../../v2/app/config.py	curl_sent=/static/../../v2/app/config.py	app_path=/static/../../v2/app/config.py	server_log=/static/../../v2/app/config.py	markers=-	whole_file=-	echo=-
+PASS	V2	404	raw=/app/main.py	curl_sent=/app/main.py	app_path=/app/main.py	server_log=/app/main.py	markers=-	whole_file=-	echo=['app', 'main.py']
+PASS	V2	404	raw=/v2/app/main.py	curl_sent=/v2/app/main.py	app_path=/v2/app/main.py	server_log=/v2/app/main.py	markers=-	whole_file=-	echo=-
+PASS	V2	404	raw=/static/css/../../templates/base.html	curl_sent=/static/css/../../templates/base.html	app_path=/static/css/../../templates/base.html	server_log=/static/css/../../templates/base.html	markers=-	whole_file=-	echo=-
+PASS	V2	404	raw=/static/css/label.css/../../../data/products.json	curl_sent=/static/css/label.css/../../../data/products.json	app_path=/static/css/label.css/../../../data/products.json	server_log=/static/css/label.css/../../../data/products.json	markers=-	whole_file=-	echo=-
+
+SUMMARY: 58 PASS, 0 FAIL (58 requests: V1 29 + V2 29)
+Criteria per request: curl sent the raw target unnormalized (--path-as-is; percent-encoding hex compared
+case-insensitively, RFC 3986 6.2.2.1); server access log == quote(unquote(raw)) (uvicorn logs the decoded
+ASGI path re-quoted); status 404; no file-content markers; body not equal to any real v1/v2 file;
+security headers present; no Set-Cookie.
+6 requests reached the app as a decoded '..' path (%2e / %2f forms) and were still answered 404 with no file content.

@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>FIA01 9875513-04161 · ETICA</title>
+  <link rel="stylesheet" href="/static/css/label.css">
+</head>
+<body>
+  <main class="card">
+    <header class="card-header">
+      <div class="brand-row">
+        <div>
+          <div class="brand">ETICA</div>
+          <div class="subtitle">Digital Product Label</div>
+        </div>
+        <nav class="lang" aria-label="Language">
+          <a href="?lang=zh-TW">中文</a>
+          <span aria-hidden="true">|</span>
+          <a href="?lang=en" aria-current="true">EN</a>
+        </nav>
+      </div>
+    </header>
+
+    <p class="demo-notice">V1 Demo — sample data only, not actual product information.</p>
+
+    
+<section class="ident">
+  <dl>
+    <div class="ident-row">
+      <dt>Product Type</dt>
+      <dd data-field="product_type">FIA01</dd>
+    </div>
+    <div class="ident-row">
+      <dt>Product S/N</dt>
+      <dd data-field="product_sn">9875513-04161</dd>
+    </div>
+  </dl>
+</section>
+
+<section class="field">
+  <h2>Label Date</h2>
+  <p class="value" data-field="label_date">2026-12-03</p>
+</section>
+
+<section class="field">
+  <h2>Voltage</h2>
+  <p class="value" data-field="voltage">12.8 V</p>
+</section>
+
+<section class="field">
+  <h2>UL Information</h2>
+  
+  <p class="value value-muted" data-field="ul_information">UL Information not yet available</p>
+  
+</section>
+
+
+    <footer class="card-footer">
+      <div class="brand small">ETICA</div>
+      <div>Digital Product Label System</div>
+    </footer>
+  </main>
+</body>
+</html>

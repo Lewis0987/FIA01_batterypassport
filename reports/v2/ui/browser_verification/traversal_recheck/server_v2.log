@@ -1,0 +1,37 @@
+INFO:     Started server process [62872]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8001 (Press CTRL+C to quit)
+INFO:     127.0.0.1:64897 - "GET /FIA01/9875513-04158/../../data/products.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64898 - "GET /FIA01/../data/products.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64899 - "GET /../data/products.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64900 - "GET /../../v1/data/products.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64901 - "GET /data/products.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64902 - "GET /v1/data/products.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64903 - "GET /v2/data/products.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64904 - "GET /static/../data/products.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64905 - "GET /static/../../data/products.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64906 - "GET /static/../../v1/data/products.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64907 - "GET /static/../../v2/data/products.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64908 - "GET /static/css/../../../data/products.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64909 - "GET /static/css/../../../../v2/data/products.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64910 - "GET /static/../data/products.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64911 - "GET /static/../../v2/data/products.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64912 - "GET /static/../../data/products.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64913 - "GET /static/..%5C..%5Cdata%5Cproducts.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64914 - "GET /static/%252e%252e/data/products.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64915 - "GET /static/....//....//data/products.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64916 - "GET /FIA01/../../data/products.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64917 - "GET /../../v2/data/products.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64918 - "GET /static/../main.py HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64919 - "GET /static/../../app/main.py HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64920 - "GET /static/../templates/label.html HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64921 - "GET /static/../../v2/app/config.py HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64922 - "GET /app/main.py HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64923 - "GET /v2/app/main.py HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64924 - "GET /static/css/../../templates/base.html HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64925 - "GET /static/css/label.css/../../../data/products.json HTTP/1.1" 404 Not Found
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [62872]

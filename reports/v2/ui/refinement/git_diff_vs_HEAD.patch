@@ -1,0 +1,684 @@
+diff --git a/v2/app/__init__.py b/v2/app/__init__.py
+index 6c6d053..7fcf573 100644
+--- a/v2/app/__init__.py
++++ b/v2/app/__init__.py
+@@ -1 +1 @@
+-"""FIA01 Digital Product Label System - V1 Demo (PoC)."""
++"""FIA01 Digital Product Label System - V2 Demo (PoC, V2-A UI)."""
+diff --git a/v2/app/i18n.py b/v2/app/i18n.py
+index 78b6dc5..4df4333 100644
+--- a/v2/app/i18n.py
++++ b/v2/app/i18n.py
+@@ -1,21 +1,51 @@
+-"""UI text for English and Traditional Chinese (V1 Demo)."""
++"""UI text for English and Traditional Chinese (V2 Demo)."""
+ 
+ DEFAULT_LANG = "en"
+ SUPPORTED_LANGS = ("en", "zh-TW")
++LANG_NAMES = {"en": "English", "zh-TW": "繁體中文"}
+ 
+ STRINGS: dict[str, dict[str, str]] = {
+     "en": {
+         "brand": "ETICA",
+         "subtitle": "Digital Product Label",
+         "footer": "Digital Product Label System",
+-        "demo_notice": "V1 Demo — sample data only, not actual product information.",
++        "demo_notice": "V2 Demo — sample data only, not actual product information.",
++        "lang_switch": "Language",
++        "na": "N/A",
++        "none": "NONE",
++        # cards
++        "card_identification": "Product Identification",
++        "card_label": "Label Information",
++        "card_manufacturing": "Manufacturing Information",
++        "card_specifications": "Product Specifications",
++        "card_certification": "Certification Information",
++        "card_safety": "Safety Information",
++        "card_environmental": "Environmental Information",
++        "card_documents": "Related Documents",
++        # fields
+         "product_type": "Product Type",
+         "product_sn": "Product S/N",
++        "model": "Model",
++        "part_number": "Part Number",
+         "label_date": "Label Date",
++        "label_version": "Label Version",
++        "last_updated": "Last Updated",
++        "manufacturing_place": "Manufacturing Place",
++        "manufacturing_date": "Manufacturing Date",
++        "manufacturer": "Manufacturer",
+         "voltage": "Voltage",
++        "rated_capacity": "Rated Capacity",
++        "mass": "Mass",
++        "chemistry": "Chemistry",
+         "ul_information": "UL Information",
+-        "ul_not_provided": "UL Information not yet available",
+-        "lang_switch": "Language",
++        "other_certifications": "Other Certifications",
++        "safety_precautions": "Safety Precautions",
++        "extinguishing_agent": "Extinguishing Agent",
++        "hazardous_substances": "Hazardous Substances",
++        "disposal_recycling": "Disposal & Recycling",
++        "collection_symbols": "Collection Symbols",
++        "documents": "Documents",
++        # errors
+         "error_404_title": "Product not found",
+         "error_404_body": "No label data was found for this product.",
+         "error_503_title": "Label data temporarily unavailable",
+@@ -30,14 +60,40 @@ STRINGS: dict[str, dict[str, str]] = {
+         "brand": "ETICA",
+         "subtitle": "電子產品標籤",
+         "footer": "電子產品標籤系統",
+-        "demo_notice": "V1 Demo — 僅為示範資料，非正式產品資訊。",
++        "demo_notice": "V2 Demo — 僅為示範資料，非正式產品資訊。",
++        "lang_switch": "語言",
++        "na": "N/A",
++        "none": "NONE",
++        "card_identification": "產品識別",
++        "card_label": "標籤資訊",
++        "card_manufacturing": "製造資訊",
++        "card_specifications": "產品規格",
++        "card_certification": "認證資訊",
++        "card_safety": "安全資訊",
++        "card_environmental": "環境資訊",
++        "card_documents": "相關文件",
+         "product_type": "產品類別",
+         "product_sn": "產品序號",
++        "model": "型號",
++        "part_number": "料號",
+         "label_date": "標籤日期",
++        "label_version": "標籤版本",
++        "last_updated": "最後更新",
++        "manufacturing_place": "製造地",
++        "manufacturing_date": "製造日期",
++        "manufacturer": "製造商",
+         "voltage": "電壓",
++        "rated_capacity": "額定容量",
++        "mass": "重量",
++        "chemistry": "化學系統",
+         "ul_information": "UL 資訊",
+-        "ul_not_provided": "UL 資訊尚未提供",
+-        "lang_switch": "語言",
++        "other_certifications": "其他認證",
++        "safety_precautions": "安全注意事項",
++        "extinguishing_agent": "滅火劑",
++        "hazardous_substances": "有害物質",
++        "disposal_recycling": "廢棄與回收",
++        "collection_symbols": "回收標示",
++        "documents": "文件",
+         "error_404_title": "查無產品資料",
+         "error_404_body": "找不到此產品的標籤資料。",
+         "error_503_title": "標籤資料暫時無法使用",
+diff --git a/v2/app/main.py b/v2/app/main.py
+index 858aed3..b6c6cdc 100644
+--- a/v2/app/main.py
++++ b/v2/app/main.py
+@@ -1,7 +1,7 @@
+-"""FastAPI entry point (V1 Demo).
++"""FastAPI entry point (V2 Demo).
+ 
+-Run (Phase 1C onward, only when authorized):
+-    .venv\\Scripts\\python.exe -m uvicorn app.main:app --host 127.0.0.1 --port 8000
++Run (only when authorized), from the project root:
++    .venv\\Scripts\\python.exe -m uvicorn v2.app.main:app --host 127.0.0.1 --port 8001
+ """
+ 
+ import logging
+@@ -14,7 +14,7 @@ from fastapi.staticfiles import StaticFiles
+ from fastapi.templating import Jinja2Templates
+ from starlette.exceptions import HTTPException as StarletteHTTPException
+ 
+-from . import config, i18n
++from . import config, i18n, presentation
+ from .models import is_valid_identifier
+ from .repository import DataUnavailableError, JsonLabelRepository
+ 
+@@ -35,6 +35,11 @@ def create_app(
+ ) -> FastAPI:
+     repo = repository or JsonLabelRepository(data_file or config.data_file())
+     templates = Jinja2Templates(directory=str(config.TEMPLATES_DIR))
++    templates.env.globals.update(
++        lang_names=i18n.LANG_NAMES,
++        supported_langs=i18n.SUPPORTED_LANGS,
++        primary_field=presentation.PRIMARY_FIELD,
++    )
+ 
+     @asynccontextmanager
+     async def lifespan(_app: FastAPI):
+@@ -48,7 +53,7 @@ def create_app(
+         yield
+ 
+     app = FastAPI(
+-        title="FIA01 Digital Product Label (V1 Demo)",
++        title="FIA01 Digital Product Label (V2 Demo)",
+         debug=False,
+         docs_url=None,
+         redoc_url=None,
+@@ -116,7 +121,12 @@ def create_app(
+         return templates.TemplateResponse(
+             request,
+             "label.html",
+-            {"lang": lang, "t": i18n.strings(lang), "label": label},
++            {
++                "lang": lang,
++                "t": i18n.strings(lang),
++                "label": label,
++                "cards": presentation.build_cards(label),
++            },
+             headers=SECURITY_HEADERS,
+         )
+ 
+diff --git a/v2/app/static/css/label.css b/v2/app/static/css/label.css
+index bcc1f3f..b98d01c 100644
+--- a/v2/app/static/css/label.css
++++ b/v2/app/static/css/label.css
+@@ -1,14 +1,21 @@
+-/* FIA01 V1 Demo - mobile first, single column card. No external fonts or CDN. */
++/* FIA01 V2 Demo - mobile-first card label page. No external fonts, CDN or JavaScript.
++   Layout: <600px single column (phone) / 600-959px single column centered / >=960px two columns.
++   Fields: name on top, value below. Real values are dark and bold; N/A is lighter but readable. */
+ 
+ :root {
+-  --bg: #f2f4f7;
+-  --card: #ffffff;
+-  --text: #1a1d21;
+-  --muted: #5f6b7a;
+-  --line: #dde2e8;
+-  --accent: #0b5cad;
++  --bg: #eef4f2;          /* pale grey-green page background */
++  --surface: #ffffff;
++  --text: #17262b;
++  --label: #5d6d72;       /* field names */
++  --muted: #687579;       /* N/A / NONE: lighter than values, still >= 4.5:1 on white */
++  --line: #dfe8e5;
++  --teal: #0b7a70;        /* card titles (>= 4.5:1 on white) */
++  --brand: #17262b;
+   --notice-bg: #fff6db;
+   --notice-text: #6b4e00;
++  --radius: 14px;
++  --page-narrow: 640px;
++  --page-wide: 1040px;
+ }
+ 
+ * { box-sizing: border-box; }
+@@ -25,105 +32,184 @@ body {
+   line-height: 1.5;
+ }
+ 
+-.card {
+-  max-width: 480px;
+-  margin: 0 auto;
+-  background: var(--card);
+-  min-height: 100vh;
+-}
++.icon { width: 20px; height: 20px; flex: none; color: var(--label); }
++.icon-small { width: 16px; height: 16px; }
+ 
+-.card-header,
+-.ident,
+-.field,
+-.card-footer {
+-  padding: 16px;
++/* Header */
++.site-header {
++  background: var(--surface);
+   border-bottom: 1px solid var(--line);
+ }
+ 
+-.brand-row {
++.site-header-inner,
++.page,
++.site-footer {
++  width: 100%;
++  margin: 0 auto;
++  padding-left: 16px;
++  padding-right: 16px;
++}
++
++.site-header-inner {
+   display: flex;
+   justify-content: space-between;
+-  align-items: flex-start;
++  align-items: center;
+   gap: 12px;
++  padding-top: 12px;
++  padding-bottom: 12px;
+ }
+ 
+ .brand {
+   font-size: 1.5rem;
+   font-weight: 700;
+-  letter-spacing: 0.08em;
+-  color: var(--accent);
++  letter-spacing: 0.1em;
++  color: var(--brand);
+ }
+ 
+ .brand.small { font-size: 1rem; }
+ 
+-.subtitle { color: var(--muted); }
++.subtitle { color: var(--label); font-size: 0.875rem; }
++
++/* Language dropdown (details/summary, no JavaScript) */
++.lang-menu { position: relative; }
++
++.lang-menu summary {
++  display: flex;
++  align-items: center;
++  gap: 6px;
++  min-height: 44px;
++  padding: 6px 12px;
++  border: 1px solid var(--line);
++  border-radius: 999px;
++  cursor: pointer;
++  list-style: none;
++  color: var(--text);
++  font-size: 0.875rem;
++  white-space: nowrap;
++}
++
++.lang-menu summary::-webkit-details-marker { display: none; }
++
++.lang-list {
++  position: absolute;
++  right: 0;
++  z-index: 10;
++  min-width: 140px;
++  margin: 4px 0 0;
++  padding: 4px 0;
++  list-style: none;
++  background: var(--surface);
++  border: 1px solid var(--line);
++  border-radius: 10px;
++  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
++}
++
++.lang-list a {
++  display: block;
++  padding: 10px 14px;
++  color: var(--text);
++  text-decoration: none;
++}
+ 
+-.lang { white-space: nowrap; color: var(--muted); }
+-.lang a { color: var(--accent); text-decoration: none; padding: 4px; }
+-.lang a[aria-current="true"] { font-weight: 700; text-decoration: underline; }
++.lang-list a:hover,
++.lang-list a:focus { background: var(--bg); }
++.lang-list a[aria-current="true"] { font-weight: 700; color: var(--teal); }
+ 
++/* Demo notice */
+ .demo-notice {
+   margin: 0;
+   padding: 8px 16px;
+   background: var(--notice-bg);
+   color: var(--notice-text);
+   font-size: 0.875rem;
+-  border-bottom: 1px solid var(--line);
++  text-align: center;
+ }
+ 
+-.ident dl,
+-dl.ident { margin: 0; }
++/* Page */
++.page { padding-top: 16px; padding-bottom: 16px; }
+ 
+-.ident-row {
+-  display: flex;
+-  justify-content: space-between;
+-  gap: 12px;
+-  padding: 2px 0;
++.cards {
++  display: grid;
++  grid-template-columns: 1fr;
++  gap: 14px;
++}
++
++.info-card {
++  background: var(--surface);
++  border-radius: var(--radius);
++  padding: 18px 20px 8px;
++  min-width: 0;
++  box-shadow: 0 1px 3px rgba(23, 38, 43, 0.06);
++}
++
++.info-card-title {
++  margin: 0 0 10px;
++  font-size: 1.0625rem;
++  font-weight: 700;
++  color: var(--teal);
+ }
+ 
+-.ident dt { color: var(--muted); }
+-.ident dd { margin: 0; font-weight: 600; overflow-wrap: anywhere; text-align: right; }
++/* Fields: name on top, value below, no row dividers */
++.fields { margin: 0; }
++
++.field { padding: 0 0 14px; }
+ 
+-.field h2 {
+-  margin: 0 0 4px;
++.field dt {
++  margin: 0 0 2px;
++  color: var(--label);
+   font-size: 0.8125rem;
+-  font-weight: 600;
+-  text-transform: uppercase;
+-  letter-spacing: 0.06em;
+-  color: var(--muted);
+ }
+ 
+-.field .value {
++.field dd {
+   margin: 0;
+-  font-size: 1.75rem;
++  color: var(--text);
++  font-size: 1.0625rem;
+   font-weight: 700;
+-  font-variant-numeric: tabular-nums;
+   overflow-wrap: anywhere;
++  font-variant-numeric: tabular-nums;
++}
++
++/* Main value of the page: Product Type */
++.field-primary dd {
++  font-size: 1.75rem;
++  line-height: 1.2;
++  letter-spacing: 0.01em;
+ }
+ 
+-.field .value-muted {
+-  font-size: 1.125rem;
+-  font-weight: 500;
++.field dd.value-empty {
+   color: var(--muted);
++  font-weight: 400;
+ }
+ 
+-.error p { margin: 4px 0 0; }
+-.error .ident { padding: 12px 0 0; border: 0; }
++.value-list { margin: 0; padding: 0; list-style: none; }
+ 
+-.card-footer {
+-  border-bottom: 0;
+-  color: var(--muted);
++/* Error card */
++.error-card { padding-bottom: 18px; }
++.error-card .error-title { margin: 0; font-size: 1.25rem; font-weight: 700; }
++.error-card .error-body { margin: 4px 0 0; color: var(--label); }
++.error-card .fields { margin-top: 14px; }
++
++/* Footer */
++.site-footer {
++  padding-top: 16px;
++  padding-bottom: 24px;
++  color: var(--label);
+   font-size: 0.875rem;
+   text-align: center;
+ }
+ 
+-/* Tablet / desktop: centered card with some breathing room. */
++/* 600-959px: single column, centered */
+ @media (min-width: 600px) {
+-  body { padding: 32px 16px; }
+-  .card {
+-    min-height: 0;
+-    border: 1px solid var(--line);
+-    border-radius: 12px;
+-    overflow: hidden;
+-  }
++  .site-header-inner,
++  .page,
++  .site-footer { max-width: var(--page-narrow); }
++  .page { padding-top: 24px; }
++}
++
++/* >=960px: two columns */
++@media (min-width: 960px) {
++  .site-header-inner,
++  .page,
++  .site-footer { max-width: var(--page-wide); }
++  .cards { grid-template-columns: 1fr 1fr; gap: 16px; align-items: start; }
+ }
+diff --git a/v2/app/templates/base.html b/v2/app/templates/base.html
+index ffb0413..1e721b9 100644
+--- a/v2/app/templates/base.html
++++ b/v2/app/templates/base.html
+@@ -1,4 +1,4 @@
+-<!doctype html>
++{% from "_icons.html" import icon %}<!doctype html>
+ <html lang="{{ lang }}">
+ <head>
+   <meta charset="utf-8">
+@@ -8,29 +8,32 @@
+   <link rel="stylesheet" href="/static/css/label.css">
+ </head>
+ <body>
+-  <main class="card">
+-    <header class="card-header">
+-      <div class="brand-row">
+-        <div>
+-          <div class="brand">{{ t.brand }}</div>
+-          <div class="subtitle">{{ t.subtitle }}</div>
+-        </div>
+-        <nav class="lang" aria-label="{{ t.lang_switch }}">
+-          <a href="?lang=zh-TW"{% if lang == "zh-TW" %} aria-current="true"{% endif %}>中文</a>
+-          <span aria-hidden="true">|</span>
+-          <a href="?lang=en"{% if lang == "en" %} aria-current="true"{% endif %}>EN</a>
+-        </nav>
++  <header class="site-header">
++    <div class="site-header-inner">
++      <div class="brand-block">
++        <div class="brand">{{ t.brand }}</div>
++        <div class="subtitle">{{ t.subtitle }}</div>
+       </div>
+-    </header>
++      <details class="lang-menu">
++        <summary aria-label="{{ t.lang_switch }}">{{ icon("globe") }}<span class="lang-current">{{ lang_names[lang] }}</span>{{ icon("chevron", "icon icon-small") }}</summary>
++        <ul class="lang-list">
++          {%- for code in supported_langs %}
++          <li><a href="?lang={{ code }}" lang="{{ code }}"{% if code == lang %} aria-current="true"{% endif %}>{{ lang_names[code] }}</a></li>
++          {%- endfor %}
++        </ul>
++      </details>
++    </div>
++  </header>
+ 
+-    <p class="demo-notice">{{ t.demo_notice }}</p>
++  <p class="demo-notice">{{ t.demo_notice }}</p>
+ 
++  <main class="page">
+     {% block content %}{% endblock %}
+-
+-    <footer class="card-footer">
+-      <div class="brand small">{{ t.brand }}</div>
+-      <div>{{ t.footer }}</div>
+-    </footer>
+   </main>
++
++  <footer class="site-footer">
++    <div class="brand small">{{ t.brand }}</div>
++    <div>{{ t.footer }}</div>
++  </footer>
+ </body>
+ </html>
+diff --git a/v2/app/templates/error.html b/v2/app/templates/error.html
+index 04630e7..c053994 100644
+--- a/v2/app/templates/error.html
++++ b/v2/app/templates/error.html
+@@ -1,19 +1,19 @@
+ {% extends "base.html" %}
+ {% block title %}{{ t["error_" ~ kind ~ "_title"] }}{% endblock %}
+ {% block content %}
+-<section class="field error" data-status="{{ status_code }}">
+-  <h2>{{ t.error_code }} {{ status_code }}</h2>
+-  <p class="value">{{ t["error_" ~ kind ~ "_title"] }}</p>
+-  <p>{{ t["error_" ~ kind ~ "_body"] }}</p>
++<section class="info-card error-card" data-status="{{ status_code }}">
++  <h2 class="info-card-title">{{ t.error_code }} {{ status_code }}</h2>
++  <p class="error-title">{{ t["error_" ~ kind ~ "_title"] }}</p>
++  <p class="error-body">{{ t["error_" ~ kind ~ "_body"] }}</p>
+   {% if query_type or query_sn %}
+-  <dl class="ident">
+-    <div class="ident-row">
++  <dl class="fields">
++    <div class="field">
+       <dt>{{ t.product_type }}</dt>
+-      <dd>{{ query_type }}</dd>
++      <dd class="value">{{ query_type }}</dd>
+     </div>
+-    <div class="ident-row">
++    <div class="field">
+       <dt>{{ t.product_sn }}</dt>
+-      <dd>{{ query_sn }}</dd>
++      <dd class="value">{{ query_sn }}</dd>
+     </div>
+   </dl>
+   {% endif %}
+diff --git a/v2/app/templates/label.html b/v2/app/templates/label.html
+index 67c1c3b..5a1b0e2 100644
+--- a/v2/app/templates/label.html
++++ b/v2/app/templates/label.html
+@@ -1,33 +1,27 @@
+ {% extends "base.html" %}
+ {% block title %}{{ label.product_type }} {{ label.product_sn }}{% endblock %}
+ {% block content %}
+-<section class="ident">
+-  <dl>
+-    <div class="ident-row">
+-      <dt>{{ t.product_type }}</dt>
+-      <dd data-field="product_type">{{ label.product_type }}</dd>
+-    </div>
+-    <div class="ident-row">
+-      <dt>{{ t.product_sn }}</dt>
+-      <dd data-field="product_sn">{{ label.product_sn }}</dd>
+-    </div>
+-  </dl>
+-</section>
+-
+-<section class="field">
+-  <h2>{{ t.label_date }}</h2>
+-  <p class="value" data-field="label_date">{{ label.label_date.isoformat() }}</p>
+-</section>
+-
+-<section class="field">
+-  <h2>{{ t.voltage }}</h2>
+-  <p class="value" data-field="voltage">{{ label.voltage }} {{ label.voltage_unit }}</p>
+-</section>
+-
+-<section class="field">
+-  <h2>{{ t.ul_information }}</h2>
+-  {% if label.ul_status == "not_provided" %}
+-  <p class="value value-muted" data-field="ul_information">{{ t.ul_not_provided }}</p>
+-  {% endif %}
+-</section>
++<div class="cards">
++  {%- for card in cards %}
++  <section class="info-card" data-card="{{ card.key }}" aria-labelledby="card-{{ card.key }}">
++    <h2 class="info-card-title" id="card-{{ card.key }}">{{ t["card_" ~ card.key] }}</h2>
++    <dl class="fields">
++      {%- for f in card.fields %}
++      <div class="field{% if f.key == primary_field %} field-primary{% endif %}">
++        <dt>{{ t[f.key] }}</dt>
++        {%- if f.state == "value" and f.items %}
++        <dd class="value" data-state="value" data-field="{{ f.key }}"><ul class="value-list">{% for item in f.items %}<li>{{ item }}</li>{% endfor %}</ul></dd>
++        {%- elif f.state == "value" %}
++        <dd class="value" data-state="value" data-field="{{ f.key }}">{{ f.text }}</dd>
++        {%- elif f.state == "none" %}
++        <dd class="value value-empty" data-state="none" data-field="{{ f.key }}">{{ t.none }}</dd>
++        {%- else %}
++        <dd class="value value-empty" data-state="na" data-field="{{ f.key }}">{{ t.na }}</dd>
++        {%- endif %}
++      </div>
++      {%- endfor %}
++    </dl>
++  </section>
++  {%- endfor %}
++</div>
+ {% endblock %}
+diff --git a/v2/tests/test_routes.py b/v2/tests/test_routes.py
+index f1e06e5..216c3ff 100644
+--- a/v2/tests/test_routes.py
++++ b/v2/tests/test_routes.py
+@@ -41,8 +41,8 @@ def test_D03_D04_D05_D06_each_demo_record(demo_client, rec):
+     assert field(html, "label_date") == rec["label_date"]
+     # D-05: "N V" with original precision
+     assert field(html, "voltage") == f"{rec['voltage']} V"
+-    # D-06: neutral placeholder only
+-    assert field(html, "ul_information") == "UL Information not yet available"
++    # D-06: neutral placeholder only (V2-A: ul_status "not_provided" is shown as N/A)
++    assert field(html, "ul_information") == "N/A"
+ 
+ 
+ def test_D03_records_differ(demo_client):
+@@ -59,7 +59,7 @@ def test_D03_records_differ(demo_client):
+ 
+ def test_D06_placeholder_zh_tw_and_no_misleading_words(demo_client):
+     html = demo_client.get("/FIA01/9875513-04158?lang=zh-TW").text
+-    assert field(html, "ul_information") == "UL 資訊尚未提供"
++    assert field(html, "ul_information") == "N/A"  # V2-A: same neutral N/A in zh-TW
+     for lang in ("en", "zh-TW"):
+         page = demo_client.get(f"/FIA01/9875513-04158?lang={lang}").text
+         for word in ("Pending", "pending", "Certified", "certified", "Verification", "已認證", "審查中"):
+@@ -67,8 +67,10 @@ def test_D06_placeholder_zh_tw_and_no_misleading_words(demo_client):
+ 
+ 
+ def test_demo_notice_shown(demo_client):
+-    assert "V1 Demo" in demo_client.get("/FIA01/9875513-04158").text
+-    assert "示範資料" in demo_client.get("/FIA01/9875513-04158?lang=zh-TW").text
++    en = demo_client.get("/FIA01/9875513-04158").text
++    zh = demo_client.get("/FIA01/9875513-04158?lang=zh-TW").text
++    assert "V2 Demo" in en and "V1 Demo" not in en
++    assert "V2 Demo" in zh and "示範資料" in zh and "V1 Demo" not in zh
+ 
+ 
+ # D-07 (automated part only): viewport + stylesheet
+@@ -77,7 +79,10 @@ def test_D07_viewport_and_css(demo_client):
+     assert '<meta name="viewport" content="width=device-width, initial-scale=1">' in html
+     assert '<link rel="stylesheet" href="/static/css/label.css">' in html
+     css = demo_client.get("/static/css/label.css")
+-    assert css.status_code == 200 and "max-width: 480px" in css.text
++    # V2-A layout: <600 single column, 600-959 single column centered, >=960 two columns.
++    assert css.status_code == 200
++    assert "@media (min-width: 600px)" in css.text and "@media (min-width: 960px)" in css.text
++    assert "grid-template-columns: 1fr 1fr" in css.text
+     assert "<script" not in html  # core content needs no JavaScript
+     assert "http://" not in html and "https://" not in html  # no CDN / external links
+ 
+@@ -201,7 +206,9 @@ def test_T04_runtime_missing_file_gives_503(client, data_file, tmp_path):
+ def test_T08_unsupported_language_falls_back_to_en(demo_client, q):
+     html = demo_client.get(f"/FIA01/9875513-04158{q}").text
+     assert '<html lang="en">' in html
+-    assert field(html, "ul_information") == "UL Information not yet available"
++    assert field(html, "ul_information") == "N/A"
++    # N/A is language neutral, so prove the English fallback with English labels instead.
++    assert "Label Date" in html and "Product Identification" in html and "標籤日期" not in html
+ 
+ 
+ def test_T08_zh_tw(demo_client):
+diff --git a/v2/tests/test_version_isolation.py b/v2/tests/test_version_isolation.py
+index 3bbde90..4663c94 100644
+--- a/v2/tests/test_version_isolation.py
++++ b/v2/tests/test_version_isolation.py
+@@ -171,6 +171,21 @@ def test_v2_update_and_failure_do_not_affect_v1(clean_env, fixtures):
+         assert c2.get(URL).status_code == 200
+ 
+ 
++def test_v2a_ui_does_not_change_v1_page(clean_env, fixtures):
++    # V2-A changed only the v2 presentation layer; the v1 page keeps its V1 UI.
++    clean_env.setenv("FIA01_DATA_FILE", str(fixtures[0]))
++    clean_env.setenv("FIA01_V2_DATA_FILE", str(fixtures[1]))
++    with TestClient(v1_main.create_app()) as c1, TestClient(v2_main.create_app()) as c2:
++        h1, h2 = c1.get(URL).text, c2.get(URL).text
++    assert "V1 Demo" in h1 and "V2 Demo" not in h1
++    assert "UL Information not yet available" in h1
++    assert "data-card=" not in h1 and "lang-menu" not in h1 and "<svg" not in h1
++    assert "V2 Demo" in h2 and "V1 Demo" not in h2 and len(re.findall(r'data-card="', h2)) == 8
++    assert v1_config.TEMPLATES_DIR != v2_config.TEMPLATES_DIR
++    assert not (v1_config.TEMPLATES_DIR / "_icons.html").exists()
++    assert not (ROOT / "v1" / "app" / "presentation.py").exists()
++
++
+ def test_official_demo_files_untouched_by_isolation_tests():
+     # R2 baseline: v2 demo data is an unmodified copy of the accepted v1 demo data.
+     v1_baseline = "a18b5f53fdd0ab40518230c0be32d609af47372f1eaab920b9b5db16cb64678f"

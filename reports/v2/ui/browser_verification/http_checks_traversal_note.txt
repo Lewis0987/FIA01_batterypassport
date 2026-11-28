@@ -1,0 +1,13 @@
+http_checks.txt 中 2 筆「404 traversal」FAIL 的判定說明（原始紀錄保留，不修改）
+
+- 測試路徑：/FIA01/9875513-04158/../../data/products.json
+- httpx 依 URL 規範，先把路徑正規化為 /data/products.json 才送出（伺服器實際收到的請求是 /data/products.json）。
+- 路由把它當成 product_type=data、product_sn=products.json。這兩個值都不是合法的識別碼，因此回傳 404。
+- 404 頁依原有設計，會回顯訪客輸入的查詢值（已 escape，最多 64 字）：
+  - V1：<dd>products.json</dd>
+  - V2：<dd class="value">products.json</dd>
+- 我在 http_checks 中自訂的洩漏檢查，把字串 "products.json" 也列為洩漏特徵，所以這筆被判為 FAIL。
+- 另外檢查頁面內容，沒有任何產品 JSON 資料："product_sn"、"label_date"、"voltage"、ul_status、2026-11-30、3.6 V 都不存在。
+- 結論：這是回顯訪客自己輸入的路徑，不是資料洩漏。V1 與 V2 的行為相同。
+  - 既有的 D-15 測試（TestClient）以 JSON 欄位特徵判斷，對同類路徑的結果是 PASS。
+- 判定：PASS（依上述說明）。如果你不同意這個判定，請以原始的 FAIL 紀錄為準。

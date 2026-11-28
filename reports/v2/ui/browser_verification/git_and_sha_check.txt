@@ -1,0 +1,34 @@
+## refs
+feature/v2-demo
+c93a3e21a73eb4ea405df23dd34b37ec03d16745
+11bcc2f25fa99d38dcef913c46e7920640854228
+11bcc2f25fa99d38dcef913c46e7920640854228
+11bcc2f25fa99d38dcef913c46e7920640854228
+## index
+7b21ad505b8b3faeae95f910230bbe0fe671912529809ddd2a8449da2c4c7a5e *.git/index
+ls: cannot access '.git/index.lock': No such file or directory
+## diff --cached
+## V2-A code unchanged vs development evidence
+git diff == development/git_diff.patch
+new files == development/new_files_content.txt
+## V1 18 + gen_qr + products.json + protected
+R3 99 non-V2-A entries OK
+0955eacc770fa52b8e4f336204d28babe6bff394e79198de2d156c5e1c9fb0f2 *.gitattributes
+a18b5f53fdd0ab40518230c0be32d609af47372f1eaab920b9b5db16cb64678f *v1/data/products.json
+a18b5f53fdd0ab40518230c0be32d609af47372f1eaab920b9b5db16cb64678f *v2/data/products.json
+590953e48ed8ed5cf12e5f44b96719d6baa5d350f41caf0c2e7223a207b54255 *tools/gen_qr.py
+## existing evidence (404 files, index_rehash record)
+404 evidence files OK
+## status
+ M v2/app/__init__.py
+ M v2/app/i18n.py
+ M v2/app/main.py
+ M v2/app/static/css/label.css
+ M v2/app/templates/base.html
+ M v2/app/templates/error.html
+ M v2/app/templates/label.html
+ M v2/tests/test_routes.py
+ M v2/tests/test_version_isolation.py
+?? v2/app/presentation.py
+?? v2/app/templates/_icons.html
+?? v2/tests/test_ui_v2.py
