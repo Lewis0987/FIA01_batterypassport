@@ -1,0 +1,22 @@
+PASS	R2 accepts exact echo of visitor input
+PASS	R2 still flags 'products.json' outside the echo
+PASS	R2 flags an echo that is not the visitor input
+PASS	R2 flags unescaped echo (V1 markup)
+PASS	R2 file markers scan the whole body incl. echo
+PASS	R2 internal path detected
+PASS	R1 case-only difference accepted
+PASS	R1 normalized path rejected
+PASS	R1 decoded vs encoded rejected
+PASS	R1 only %XX triplets are case-folded
+PASS	R4 favicon 404 accepted
+PASS	R4 favicon from another origin rejected
+PASS	R4 favicon with status 500 rejected
+PASS	R4 favicon recorded status != 404 rejected
+PASS	R4 404 of a page resource (CSS) rejected
+PASS	R4 JS exception rejected
+PASS	R4 console.warning rejected
+PASS	R4 self-404 rejected on a normal page
+PASS	R4 self-404 accepted only on a 404 test page
+PASS	R4 self-404 rejected when page status is 200
+
+SUMMARY: 20 / 20 negative controls behave as required (rule still rejects the real problem)

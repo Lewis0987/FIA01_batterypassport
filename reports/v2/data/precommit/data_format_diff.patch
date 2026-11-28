@@ -1,0 +1,11 @@
+--- a/v2/docs/DATA_FORMAT.md
++++ b/v2/docs/DATA_FORMAT.md
+@@ -74,7 +74,7 @@
+ 
+ | JSON key | 型別 | 說明 |
+ |---|---|---|
+-| `is_mock_data` | `true`／`false`，可以省略 | 設為 `true` 時，頁面會加上「Mock Data」提示。**所有 V2 頁面都固定會顯示「V2 Demo」提示**，不論這個值是什麼，或是否有提供 |
++| `is_mock_data` | `true`／`false`，可以省略 | 設為 `true` 時，V2 Demo 黃色橫幅會多出第二行 Mock 提示：英文「Mock Data — For demonstration purposes only.」，繁體中文「模擬資料 — 僅供功能展示使用。」。設為 `false` 或省略時不顯示這一行，橫幅只有一行。**所有 V2 頁面都固定會顯示「V2 Demo」提示**，不論這個值是什麼，或是否有提供 |
+ 
+ ## 4. 共通文字規則
+ 

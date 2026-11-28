@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>FIA01 9875513-04161 · ETICA</title>
+  <link rel="stylesheet" href="/static/css/label.css">
+</head>
+<body>
+  <main class="card">
+    <header class="card-header">
+      <div class="brand-row">
+        <div>
+          <div class="brand">ETICA</div>
+          <div class="subtitle">電子產品標籤</div>
+        </div>
+        <nav class="lang" aria-label="語言">
+          <a href="?lang=zh-TW" aria-current="true">中文</a>
+          <span aria-hidden="true">|</span>
+          <a href="?lang=en">EN</a>
+        </nav>
+      </div>
+    </header>
+
+    <p class="demo-notice">V1 Demo — 僅為示範資料，非正式產品資訊。</p>
+
+    
+<section class="ident">
+  <dl>
+    <div class="ident-row">
+      <dt>產品類別</dt>
+      <dd data-field="product_type">FIA01</dd>
+    </div>
+    <div class="ident-row">
+      <dt>產品序號</dt>
+      <dd data-field="product_sn">9875513-04161</dd>
+    </div>
+  </dl>
+</section>
+
+<section class="field">
+  <h2>標籤日期</h2>
+  <p class="value" data-field="label_date">2026-12-03</p>
+</section>
+
+<section class="field">
+  <h2>電壓</h2>
+  <p class="value" data-field="voltage">12.8 V</p>
+</section>
+
+<section class="field">
+  <h2>UL 資訊</h2>
+  
+  <p class="value value-muted" data-field="ul_information">UL 資訊尚未提供</p>
+  
+</section>
+
+
+    <footer class="card-footer">
+      <div class="brand small">ETICA</div>
+      <div>電子產品標籤系統</div>
+    </footer>
+  </main>
+</body>
+</html>

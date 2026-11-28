@@ -125,6 +125,9 @@ body {
   text-align: center;
 }
 
+/* V2-B: Mock Data notice = second line of the Demo banner (same banner style) */
+.demo-notice .mock-notice { display: block; }
+
 /* Page */
 .page { padding-top: 16px; padding-bottom: 16px; }
 
@@ -182,6 +185,11 @@ body {
 }
 
 .value-list { margin: 0; padding: 0; list-style: none; }
+
+/* V2-B data: long text keeps its line breaks and reads as a paragraph; list items get a small gap */
+.field dd[data-state="value"] { white-space: pre-line; }
+.field dd[data-field="disposal_recycling"][data-state="value"] { font-weight: 500; line-height: 1.6; }
+.value-list li + li { margin-top: 6px; }
 
 /* Error card */
 .error-card { padding-bottom: 18px; }

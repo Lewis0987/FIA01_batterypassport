@@ -1,0 +1,5 @@
+V2-A vs V2-B /FIA01/9875513-04158 @390 (default en): size (390, 2197) vs (390, 2400)
+V2-A vs V2-B /FIA01/9875513-04159 @390 (default en): size (390, 2197) vs (390, 2277)
+V2-A vs V2-B /FIA01/9875513-04160 @390 (default en): pixel-identical
+V2-A vs V2-B /FIA01/9875513-04161 @390 (default en): size (390, 2197) vs (390, 2277)
+V2-A vs V2-B /FIA01/9875513-04162 @390 (default en): size (390, 2197) vs (390, 2869)

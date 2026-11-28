@@ -1,0 +1,113 @@
+## chrome: Chrome/156.0.8078.81
+FAIL	p_04158_en_390	9875513-04158 en 390px	cols=1 cardW=358 docH=2400 disposal_lines~2 part_no_h=26 mock[h=48 fs=16px contrast=13.98]	external/console/cookie/script/img [] ['log.error: Failed to load resource: the server responded with a status of 404 (Not Found) http://127.0.0.1:8001/favicon.ico']
+PASS	p_04158_zhTW_390	9875513-04158 zh-TW 390px	cols=1 cardW=358 docH=2379 disposal_lines~2 part_no_h=26 mock[h=48 fs=16px contrast=13.98]	
+PASS	p_04158_en_1280	9875513-04158 en 1280px	cols=2 cardW=496 docH=1487 disposal_lines~2 part_no_h=26 mock[h=24 fs=16px contrast=13.98]	
+PASS	p_04158_zhTW_1280	9875513-04158 zh-TW 1280px	cols=2 cardW=496 docH=1487 disposal_lines~2 part_no_h=26 mock[h=24 fs=16px contrast=13.98]	
+PASS	p_04159_en_390	9875513-04159 en 390px	cols=1 cardW=358 docH=2277 disposal_lines~- part_no_h=- mock[h=48 fs=16px contrast=13.98]	
+PASS	p_04159_zhTW_390	9875513-04159 zh-TW 390px	cols=1 cardW=358 docH=2256 disposal_lines~- part_no_h=- mock[h=48 fs=16px contrast=13.98]	
+PASS	p_04159_en_1280	9875513-04159 en 1280px	cols=2 cardW=496 docH=1395 disposal_lines~- part_no_h=- mock[h=24 fs=16px contrast=13.98]	
+PASS	p_04159_zhTW_1280	9875513-04159 zh-TW 1280px	cols=2 cardW=496 docH=1395 disposal_lines~- part_no_h=- mock[h=24 fs=16px contrast=13.98]	
+PASS	p_04160_en_390	9875513-04160 en 390px	cols=1 cardW=358 docH=2197 disposal_lines~- part_no_h=-	
+PASS	p_04160_zhTW_390	9875513-04160 zh-TW 390px	cols=1 cardW=358 docH=2176 disposal_lines~- part_no_h=-	
+PASS	p_04160_en_1280	9875513-04160 en 1280px	cols=2 cardW=496 docH=1339 disposal_lines~- part_no_h=-	
+PASS	p_04160_zhTW_1280	9875513-04160 zh-TW 1280px	cols=2 cardW=496 docH=1339 disposal_lines~- part_no_h=-	
+PASS	p_04161_en_390	9875513-04161 en 390px	cols=1 cardW=358 docH=2277 disposal_lines~- part_no_h=- mock[h=48 fs=16px contrast=13.98]	
+PASS	p_04161_zhTW_390	9875513-04161 zh-TW 390px	cols=1 cardW=358 docH=2256 disposal_lines~- part_no_h=- mock[h=48 fs=16px contrast=13.98]	
+PASS	p_04161_en_1280	9875513-04161 en 1280px	cols=2 cardW=496 docH=1395 disposal_lines~- part_no_h=- mock[h=24 fs=16px contrast=13.98]	
+PASS	p_04161_zhTW_1280	9875513-04161 zh-TW 1280px	cols=2 cardW=496 docH=1395 disposal_lines~- part_no_h=- mock[h=24 fs=16px contrast=13.98]	
+PASS	p_04162_en_390	9875513-04162 en 390px	cols=1 cardW=358 docH=2869 disposal_lines~15 part_no_h=77 mock[h=48 fs=16px contrast=13.98]	
+PASS	p_04162_zhTW_390	9875513-04162 zh-TW 390px	cols=1 cardW=358 docH=2848 disposal_lines~15 part_no_h=77 mock[h=48 fs=16px contrast=13.98]	
+PASS	p_04162_en_1280	9875513-04162 en 1280px	cols=2 cardW=496 docH=1724 disposal_lines~10 part_no_h=51 mock[h=24 fs=16px contrast=13.98]	
+PASS	p_04162_zhTW_1280	9875513-04162 zh-TW 1280px	cols=2 cardW=496 docH=1724 disposal_lines~10 part_no_h=51 mock[h=24 fs=16px contrast=13.98]	
+PASS	p_04158_en_360	9875513-04158 en 360px	cols=1 cardW=328 docH=2555 disposal_lines~3 part_no_h=26 mock[h=48 fs=16px contrast=13.98]	
+PASS	p_04158_zhTW_360	9875513-04158 zh-TW 360px	cols=1 cardW=328 docH=2534 disposal_lines~3 part_no_h=26 mock[h=48 fs=16px contrast=13.98]	
+PASS	p_04158_en_599	9875513-04158 en 599px	cols=1 cardW=567 docH=2379 disposal_lines~2 part_no_h=26 mock[h=48 fs=16px contrast=13.98]	
+PASS	p_04158_zhTW_599	9875513-04158 zh-TW 599px	cols=1 cardW=567 docH=2355 disposal_lines~2 part_no_h=26 mock[h=24 fs=16px contrast=13.98]	
+PASS	p_04158_en_600	9875513-04158 en 600px	cols=1 cardW=553 docH=2387 disposal_lines~2 part_no_h=26 mock[h=48 fs=16px contrast=13.98]	
+PASS	p_04158_zhTW_600	9875513-04158 zh-TW 600px	cols=1 cardW=553 docH=2363 disposal_lines~2 part_no_h=26 mock[h=24 fs=16px contrast=13.98]	
+PASS	p_04158_en_768	9875513-04158 en 768px	cols=1 cardW=608 docH=2363 disposal_lines~2 part_no_h=26 mock[h=24 fs=16px contrast=13.98]	
+PASS	p_04158_zhTW_768	9875513-04158 zh-TW 768px	cols=1 cardW=608 docH=2363 disposal_lines~2 part_no_h=26 mock[h=24 fs=16px contrast=13.98]	
+PASS	p_04158_en_959	9875513-04158 en 959px	cols=1 cardW=608 docH=2363 disposal_lines~2 part_no_h=26 mock[h=24 fs=16px contrast=13.98]	
+PASS	p_04158_zhTW_959	9875513-04158 zh-TW 959px	cols=1 cardW=608 docH=2363 disposal_lines~2 part_no_h=26 mock[h=24 fs=16px contrast=13.98]	
+PASS	p_04158_en_960	9875513-04158 en 960px	cols=2 cardW=449 docH=1487 disposal_lines~2 part_no_h=26 mock[h=24 fs=16px contrast=13.98]	
+PASS	p_04158_zhTW_960	9875513-04158 zh-TW 960px	cols=2 cardW=449 docH=1487 disposal_lines~2 part_no_h=26 mock[h=24 fs=16px contrast=13.98]	
+PASS	p_04158_en_1920	9875513-04158 en 1920px	cols=2 cardW=496 docH=1487 disposal_lines~2 part_no_h=26 mock[h=24 fs=16px contrast=13.98]	
+PASS	p_04158_zhTW_1920	9875513-04158 zh-TW 1920px	cols=2 cardW=496 docH=1487 disposal_lines~2 part_no_h=26 mock[h=24 fs=16px contrast=13.98]	
+PASS	p_04162_en_360	9875513-04162 en 360px	cols=1 cardW=328 docH=2973 disposal_lines~16 part_no_h=102 mock[h=48 fs=16px contrast=13.98]	
+PASS	p_04162_zhTW_360	9875513-04162 zh-TW 360px	cols=1 cardW=328 docH=2952 disposal_lines~16 part_no_h=102 mock[h=48 fs=16px contrast=13.98]	
+PASS	p_04162_en_599	9875513-04162 en 599px	cols=1 cardW=567 docH=2583 disposal_lines~9 part_no_h=51 mock[h=48 fs=16px contrast=13.98]	
+PASS	p_04162_zhTW_599	9875513-04162 zh-TW 599px	cols=1 cardW=567 docH=2559 disposal_lines~9 part_no_h=51 mock[h=24 fs=16px contrast=13.98]	
+PASS	p_04162_en_600	9875513-04162 en 600px	cols=1 cardW=553 docH=2591 disposal_lines~9 part_no_h=51 mock[h=48 fs=16px contrast=13.98]	
+PASS	p_04162_zhTW_600	9875513-04162 zh-TW 600px	cols=1 cardW=553 docH=2567 disposal_lines~9 part_no_h=51 mock[h=24 fs=16px contrast=13.98]	
+PASS	p_04162_en_768	9875513-04162 en 768px	cols=1 cardW=608 docH=2489 disposal_lines~8 part_no_h=51 mock[h=24 fs=16px contrast=13.98]	
+PASS	p_04162_zhTW_768	9875513-04162 zh-TW 768px	cols=1 cardW=608 docH=2489 disposal_lines~8 part_no_h=51 mock[h=24 fs=16px contrast=13.98]	
+PASS	p_04162_en_959	9875513-04162 en 959px	cols=1 cardW=608 docH=2489 disposal_lines~8 part_no_h=51 mock[h=24 fs=16px contrast=13.98]	
+PASS	p_04162_zhTW_959	9875513-04162 zh-TW 959px	cols=1 cardW=608 docH=2489 disposal_lines~8 part_no_h=51 mock[h=24 fs=16px contrast=13.98]	
+PASS	p_04162_en_960	9875513-04162 en 960px	cols=2 cardW=449 docH=1777 disposal_lines~11 part_no_h=77 mock[h=24 fs=16px contrast=13.98]	
+PASS	p_04162_zhTW_960	9875513-04162 zh-TW 960px	cols=2 cardW=449 docH=1777 disposal_lines~11 part_no_h=77 mock[h=24 fs=16px contrast=13.98]	
+PASS	p_04162_en_1920	9875513-04162 en 1920px	cols=2 cardW=496 docH=1724 disposal_lines~10 part_no_h=51 mock[h=24 fs=16px contrast=13.98]	
+PASS	p_04162_zhTW_1920	9875513-04162 zh-TW 1920px	cols=2 cardW=496 docH=1724 disposal_lines~10 part_no_h=51 mock[h=24 fs=16px contrast=13.98]	
+PASS	v2_product_9875513-04158_390	9875513-04158 en 390px	cols=1 cardW=358 docH=2400 disposal_lines~2 part_no_h=26 mock[h=48 fs=16px contrast=13.98]	
+PASS	v2_product_9875513-04159_390	9875513-04159 en 390px	cols=1 cardW=358 docH=2277 disposal_lines~- part_no_h=- mock[h=48 fs=16px contrast=13.98]	
+PASS	v2_product_9875513-04160_390	9875513-04160 en 390px	cols=1 cardW=358 docH=2197 disposal_lines~- part_no_h=-	
+PASS	v2_product_9875513-04161_390	9875513-04161 en 390px	cols=1 cardW=358 docH=2277 disposal_lines~- part_no_h=- mock[h=48 fs=16px contrast=13.98]	
+PASS	v2_product_9875513-04162_390	9875513-04162 en 390px	cols=1 cardW=358 docH=2869 disposal_lines~15 part_no_h=77 mock[h=48 fs=16px contrast=13.98]	
+PASS	rwd_v2_en_390	9875513-04158 en 390px	cols=1 cardW=358 docH=2400 disposal_lines~2 part_no_h=26 mock[h=48 fs=16px contrast=13.98]	
+PASS	rwd_v2_zhTW_390	9875513-04158 zh-TW 390px	cols=1 cardW=358 docH=2379 disposal_lines~2 part_no_h=26 mock[h=48 fs=16px contrast=13.98]	
+PASS	rwd_v2_en_1280	9875513-04158 en 1280px	cols=2 cardW=496 docH=1487 disposal_lines~2 part_no_h=26 mock[h=24 fs=16px contrast=13.98]	
+PASS	rwd_v2_zhTW_1280	9875513-04158 zh-TW 1280px	cols=2 cardW=496 docH=1487 disposal_lines~2 part_no_h=26 mock[h=24 fs=16px contrast=13.98]	
+PASS	v1_04158_390	V1 page	status=200 v2_cards=0 mock=None
+PASS	v1_04159_390	V1 page	status=200 v2_cards=0 mock=None
+PASS	v1_04160_390	V1 page	status=200 v2_cards=0 mock=None
+PASS	v1_04161_390	V1 page	status=200 v2_cards=0 mock=None
+PASS	v1_04162_390	V1 page	status=200 v2_cards=0 mock=None
+PASS	v2_error404_en_390	V2 404	status=404 mock=None
+PASS	v2_error404_zhTW_390	V2 404	status=404 mock=None
+PASS	interaction	mouse open/close 9875513-04158 @390	{"before": false, "afterOpen": true, "afterClose": false, "items": [["English", "?lang=en", "true"], ["繁體中文", "?lang=zh-TW", null]], "menuVisible": true, "menuOverMock": {"menuZ": "10", "menuBottom": 164.5, "mockTop": 172, "topElementAtMenuCenter": true}}
+PASS	interaction	mouse select zh-TW 9875513-04158 @390	{"location": "http://127.0.0.1:8001/FIA01/9875513-04158?lang=zh-TW", "lang": "zh-TW", "sn": "9875513-04158", "mockText": "Mock Data — 本頁所有內容皆為虛構的測試資料，不代表任何產品聲明。"}
+PASS	interaction	mouse open/close 9875513-04158 @1280	{"before": false, "afterOpen": true, "afterClose": false, "items": [["English", "?lang=en", "true"], ["繁體中文", "?lang=zh-TW", null]], "menuVisible": true, "menuOverMock": {"menuZ": "10", "menuBottom": 164.5, "mockTop": 159, "topElementAtMenuCenter": true}}
+PASS	interaction	mouse select zh-TW 9875513-04158 @1280	{"location": "http://127.0.0.1:8001/FIA01/9875513-04158?lang=zh-TW", "lang": "zh-TW", "sn": "9875513-04158", "mockText": "Mock Data — 本頁所有內容皆為虛構的測試資料，不代表任何產品聲明。"}
+PASS	interaction	mouse open/close 9875513-04162 @360	{"before": false, "afterOpen": true, "afterClose": false, "items": [["English", "?lang=en", "true"], ["繁體中文", "?lang=zh-TW", null]], "menuVisible": true, "menuOverMock": {"menuZ": "10", "menuBottom": 164.5, "mockTop": 172, "topElementAtMenuCenter": true}}
+PASS	interaction	mouse select zh-TW 9875513-04162 @360	{"location": "http://127.0.0.1:8001/FIA01/9875513-04162?lang=zh-TW", "lang": "zh-TW", "sn": "9875513-04162", "mockText": "Mock Data — 本頁所有內容皆為虛構的測試資料，不代表任何產品聲明。"}
+PASS	interaction	mouse open/close 9875513-04160 @390	{"before": false, "afterOpen": true, "afterClose": false, "items": [["English", "?lang=en", "true"], ["繁體中文", "?lang=zh-TW", null]], "menuVisible": true, "menuOverMock": null}
+FAIL	interaction	mouse select zh-TW 9875513-04160 @390	{"location": "http://127.0.0.1:8001/FIA01/9875513-04160?lang=zh-TW", "lang": "zh-TW", "sn": "9875513-04160", "mockText": null}
+PASS	interaction	keyboard 04158	{"tabPath": ["SUMMARY|繁體中文"], "summaryReached": true, "enterOpens": true, "firstItemAfterTab": "A|?lang=en", "enterOnEnglish": "http://127.0.0.1:8001/FIA01/9875513-04158?lang=en", "langAfter": "en", "spaceOpens": true, "spaceCloses": true}
+PASS	interaction	JavaScript disabled: summary click opens menu (04158)	{"open": true}
+-- chrome: 72 PASS, 2 FAIL
+
+## edge: Edg/158.0.4370.45
+FAIL	p_04158_en_390	9875513-04158 en 390px	cols=1 cardW=358 docH=2400 disposal_lines~2 part_no_h=26 mock[h=48 fs=16px contrast=13.98]	external/console/cookie/script/img [] ['log.error: Failed to load resource: the server responded with a status of 404 (Not Found) http://127.0.0.1:8001/favicon.ico']
+PASS	p_04158_zhTW_390	9875513-04158 zh-TW 390px	cols=1 cardW=358 docH=2379 disposal_lines~2 part_no_h=26 mock[h=48 fs=16px contrast=13.98]	
+PASS	p_04158_en_1280	9875513-04158 en 1280px	cols=2 cardW=496 docH=1487 disposal_lines~2 part_no_h=26 mock[h=24 fs=16px contrast=13.98]	
+PASS	p_04158_zhTW_1280	9875513-04158 zh-TW 1280px	cols=2 cardW=496 docH=1487 disposal_lines~2 part_no_h=26 mock[h=24 fs=16px contrast=13.98]	
+PASS	p_04159_en_390	9875513-04159 en 390px	cols=1 cardW=358 docH=2277 disposal_lines~- part_no_h=- mock[h=48 fs=16px contrast=13.98]	
+PASS	p_04159_zhTW_390	9875513-04159 zh-TW 390px	cols=1 cardW=358 docH=2256 disposal_lines~- part_no_h=- mock[h=48 fs=16px contrast=13.98]	
+PASS	p_04159_en_1280	9875513-04159 en 1280px	cols=2 cardW=496 docH=1395 disposal_lines~- part_no_h=- mock[h=24 fs=16px contrast=13.98]	
+PASS	p_04159_zhTW_1280	9875513-04159 zh-TW 1280px	cols=2 cardW=496 docH=1395 disposal_lines~- part_no_h=- mock[h=24 fs=16px contrast=13.98]	
+PASS	p_04160_en_390	9875513-04160 en 390px	cols=1 cardW=358 docH=2197 disposal_lines~- part_no_h=-	
+PASS	p_04160_zhTW_390	9875513-04160 zh-TW 390px	cols=1 cardW=358 docH=2176 disposal_lines~- part_no_h=-	
+PASS	p_04160_en_1280	9875513-04160 en 1280px	cols=2 cardW=496 docH=1339 disposal_lines~- part_no_h=-	
+PASS	p_04160_zhTW_1280	9875513-04160 zh-TW 1280px	cols=2 cardW=496 docH=1339 disposal_lines~- part_no_h=-	
+PASS	p_04161_en_390	9875513-04161 en 390px	cols=1 cardW=358 docH=2277 disposal_lines~- part_no_h=- mock[h=48 fs=16px contrast=13.98]	
+PASS	p_04161_zhTW_390	9875513-04161 zh-TW 390px	cols=1 cardW=358 docH=2256 disposal_lines~- part_no_h=- mock[h=48 fs=16px contrast=13.98]	
+PASS	p_04161_en_1280	9875513-04161 en 1280px	cols=2 cardW=496 docH=1395 disposal_lines~- part_no_h=- mock[h=24 fs=16px contrast=13.98]	
+PASS	p_04161_zhTW_1280	9875513-04161 zh-TW 1280px	cols=2 cardW=496 docH=1395 disposal_lines~- part_no_h=- mock[h=24 fs=16px contrast=13.98]	
+PASS	p_04162_en_390	9875513-04162 en 390px	cols=1 cardW=358 docH=2869 disposal_lines~15 part_no_h=77 mock[h=48 fs=16px contrast=13.98]	
+PASS	p_04162_zhTW_390	9875513-04162 zh-TW 390px	cols=1 cardW=358 docH=2848 disposal_lines~15 part_no_h=77 mock[h=48 fs=16px contrast=13.98]	
+PASS	p_04162_en_1280	9875513-04162 en 1280px	cols=2 cardW=496 docH=1724 disposal_lines~10 part_no_h=51 mock[h=24 fs=16px contrast=13.98]	
+PASS	p_04162_zhTW_1280	9875513-04162 zh-TW 1280px	cols=2 cardW=496 docH=1724 disposal_lines~10 part_no_h=51 mock[h=24 fs=16px contrast=13.98]	
+PASS	p_04158_en_360	9875513-04158 en 360px	cols=1 cardW=328 docH=2555 disposal_lines~3 part_no_h=26 mock[h=48 fs=16px contrast=13.98]	
+PASS	p_04158_zhTW_360	9875513-04158 zh-TW 360px	cols=1 cardW=328 docH=2534 disposal_lines~3 part_no_h=26 mock[h=48 fs=16px contrast=13.98]	
+PASS	p_04158_en_1920	9875513-04158 en 1920px	cols=2 cardW=496 docH=1487 disposal_lines~2 part_no_h=26 mock[h=24 fs=16px contrast=13.98]	
+PASS	p_04158_zhTW_1920	9875513-04158 zh-TW 1920px	cols=2 cardW=496 docH=1487 disposal_lines~2 part_no_h=26 mock[h=24 fs=16px contrast=13.98]	
+PASS	p_04162_en_360	9875513-04162 en 360px	cols=1 cardW=328 docH=2973 disposal_lines~16 part_no_h=102 mock[h=48 fs=16px contrast=13.98]	
+PASS	p_04162_zhTW_360	9875513-04162 zh-TW 360px	cols=1 cardW=328 docH=2952 disposal_lines~16 part_no_h=102 mock[h=48 fs=16px contrast=13.98]	
+PASS	p_04162_en_1920	9875513-04162 en 1920px	cols=2 cardW=496 docH=1724 disposal_lines~10 part_no_h=51 mock[h=24 fs=16px contrast=13.98]	
+PASS	p_04162_zhTW_1920	9875513-04162 zh-TW 1920px	cols=2 cardW=496 docH=1724 disposal_lines~10 part_no_h=51 mock[h=24 fs=16px contrast=13.98]	
+PASS	interaction	mouse open/close 9875513-04158 @390	{"before": false, "afterOpen": true, "afterClose": false, "items": [["English", "?lang=en", "true"], ["繁體中文", "?lang=zh-TW", null]], "menuVisible": true, "menuOverMock": {"menuZ": "10", "menuBottom": 164.5, "mockTop": 172, "topElementAtMenuCenter": true}}
+PASS	interaction	mouse select zh-TW 9875513-04158 @390	{"location": "http://127.0.0.1:8001/FIA01/9875513-04158?lang=zh-TW", "lang": "zh-TW", "sn": "9875513-04158", "mockText": "Mock Data — 本頁所有內容皆為虛構的測試資料，不代表任何產品聲明。"}
+PASS	interaction	keyboard 04158	{"tabPath": ["SUMMARY|繁體中文"], "summaryReached": true, "enterOpens": true, "firstItemAfterTab": "A|?lang=en", "enterOnEnglish": "http://127.0.0.1:8001/FIA01/9875513-04158?lang=en", "langAfter": "en", "spaceOpens": true, "spaceCloses": true}
+PASS	interaction	JavaScript disabled: summary click opens menu (04158)	{"open": true}
+-- edge: 31 PASS, 1 FAIL
+
+SUMMARY: chrome 72 PASS / 2 FAIL, edge 31 PASS / 1 FAIL

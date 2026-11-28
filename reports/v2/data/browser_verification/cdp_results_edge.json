@@ -1,0 +1,8285 @@
+{
+ "browser": "edge",
+ "version": "Edg/158.0.4370.45",
+ "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0",
+ "pages": [
+  {
+   "name": "p_04158_en_390",
+   "url": "http://127.0.0.1:8001/FIA01/9875513-04158?lang=en",
+   "requestedWidth": 390,
+   "httpStatus": 200,
+   "innerWidth": 390,
+   "clientWidth": 390,
+   "scrollWidth": 390,
+   "docHeight": 2400,
+   "hScroll": false,
+   "mq600": false,
+   "mq960": false,
+   "lang": "en",
+   "title": "FIA01 9875513-04158 · ETICA",
+   "cards": 8,
+   "cardOrder": [
+    "identification",
+    "label",
+    "manufacturing",
+    "specifications",
+    "certification",
+    "safety",
+    "environmental",
+    "documents"
+   ],
+   "columns": 1,
+   "cardWidth": 358,
+   "overlap": [],
+   "outside": [],
+   "clipped": [],
+   "fieldOverlap": [],
+   "trunc": [],
+   "headerOverlap": false,
+   "cardFields": [
+    {
+     "key": "product_type",
+     "state": "value",
+     "text": "FIA01",
+     "items": [],
+     "h": 34,
+     "lines": 1
+    },
+    {
+     "key": "product_sn",
+     "state": "value",
+     "text": "9875513-04158",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "model",
+     "state": "value",
+     "text": "MOCK-MODEL-A1",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "part_number",
+     "state": "value",
+     "text": "MOCK-PN-0001",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "label_date",
+     "state": "value",
+     "text": "2026-11-30",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "label_version",
+     "state": "value",
+     "text": "1.0",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "last_updated",
+     "state": "value",
+     "text": "2026-11-30 10:00 (UTC+08:00)",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturing_place",
+     "state": "value",
+     "text": "Demo Place A (Mock)",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturing_date",
+     "state": "value",
+     "text": "2026-11-20",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturer",
+     "state": "value",
+     "text": "Demo Manufacturer Co. (Mock Data)",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "voltage",
+     "state": "value",
+     "text": "3.6 V",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "rated_capacity",
+     "state": "value",
+     "text": "2600 mAh",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "mass",
+     "state": "value",
+     "text": "45.50 g",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "chemistry",
+     "state": "value",
+     "text": "Demo Chemistry X (Mock)",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "ul_information",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "other_certifications",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "safety_precautions",
+     "state": "value",
+     "text": "Demo text 1 (Mock, not an instruction)\nDemo text 2 (Mock, not an instruction)",
+     "items": [
+      "Demo text 1 (Mock, not an instruction)",
+      "Demo text 2 (Mock, not an instruction)"
+     ],
+     "h": 57,
+     "lines": 2
+    },
+    {
+     "key": "extinguishing_agent",
+     "state": "value",
+     "text": "Demo value (Mock, not guidance)",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "hazardous_substances",
+     "state": "value",
+     "text": "Demo substance A (Mock)\nDemo substance B (Mock)",
+     "items": [
+      "Demo substance A (Mock)",
+      "Demo substance B (Mock)"
+     ],
+     "h": 57,
+     "lines": 2
+    },
+    {
+     "key": "disposal_recycling",
+     "state": "value",
+     "text": "Demo text only (Mock Data). This is not a disposal or recycling instruction.",
+     "items": [],
+     "h": 54,
+     "lines": 2
+    },
+    {
+     "key": "collection_symbols",
+     "state": "value",
+     "text": "DEMO-SYMBOL-A (Mock)",
+     "items": [
+      "DEMO-SYMBOL-A (Mock)"
+     ],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "documents",
+     "state": "value",
+     "text": "Demo document title A (Mock, no file)\nDemo document title B (Mock, no file)",
+     "items": [
+      "Demo document title A (Mock, no file)",
+      "Demo document title B (Mock, no file)"
+     ],
+     "h": 57,
+     "lines": 2
+    }
+   ],
+   "fieldCount": 22,
+   "mockNotice": {
+    "text": "Mock Data — every value on this page is fictitious test data, not a product claim.",
+    "x": 16,
+    "y": 172,
+    "w": 358,
+    "h": 48,
+    "r": 374,
+    "b": 220,
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "color": "rgb(23, 38, 43)",
+    "background": "rgb(238,244,242)",
+    "ownBackground": "rgba(0, 0, 0, 0)",
+    "textAlign": "start",
+    "padding": "0px",
+    "border": "0px none",
+    "contrast": 13.98,
+    "visible": true,
+    "parent": "MAIN.page"
+   },
+   "demoNotice": {
+    "text": "V2 Demo — sample data only, not actual product information.",
+    "x": 0,
+    "y": 82,
+    "w": 390,
+    "h": 58,
+    "r": 390,
+    "b": 140,
+    "fontSize": "14px",
+    "fontWeight": "400",
+    "color": "rgb(107, 78, 0)",
+    "background": "rgb(255,246,219)",
+    "ownBackground": "rgb(255, 246, 219)",
+    "textAlign": "center",
+    "padding": "8px 16px",
+    "border": "0px none",
+    "contrast": 7.17,
+    "visible": true,
+    "parent": "BODY."
+   },
+   "mockOverlap": false,
+   "mockBeforeCards": true,
+   "links": [
+    "?lang=en",
+    "?lang=zh-TW"
+   ],
+   "imgs": 0,
+   "scripts": 0,
+   "svgs": 2,
+   "cookie": "",
+   "requests": [
+    "http://127.0.0.1:8001/FIA01/9875513-04158?lang=en",
+    "http://127.0.0.1:8001/static/css/label.css",
+    "http://127.0.0.1:8001/favicon.ico"
+   ],
+   "external": [],
+   "console": [
+    "log.error: Failed to load resource: the server responded with a status of 404 (Not Found) http://127.0.0.1:8001/favicon.ico"
+   ],
+   "cookies": 0,
+   "screenshot": "p_04158_en_390.png"
+  },
+  {
+   "name": "p_04158_zhTW_390",
+   "url": "http://127.0.0.1:8001/FIA01/9875513-04158?lang=zh-TW",
+   "requestedWidth": 390,
+   "httpStatus": 200,
+   "innerWidth": 390,
+   "clientWidth": 390,
+   "scrollWidth": 390,
+   "docHeight": 2379,
+   "hScroll": false,
+   "mq600": false,
+   "mq960": false,
+   "lang": "zh-TW",
+   "title": "FIA01 9875513-04158 · ETICA",
+   "cards": 8,
+   "cardOrder": [
+    "identification",
+    "label",
+    "manufacturing",
+    "specifications",
+    "certification",
+    "safety",
+    "environmental",
+    "documents"
+   ],
+   "columns": 1,
+   "cardWidth": 358,
+   "overlap": [],
+   "outside": [],
+   "clipped": [],
+   "fieldOverlap": [],
+   "trunc": [],
+   "headerOverlap": false,
+   "cardFields": [
+    {
+     "key": "product_type",
+     "state": "value",
+     "text": "FIA01",
+     "items": [],
+     "h": 34,
+     "lines": 1
+    },
+    {
+     "key": "product_sn",
+     "state": "value",
+     "text": "9875513-04158",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "model",
+     "state": "value",
+     "text": "MOCK-MODEL-A1",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "part_number",
+     "state": "value",
+     "text": "MOCK-PN-0001",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "label_date",
+     "state": "value",
+     "text": "2026-11-30",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "label_version",
+     "state": "value",
+     "text": "1.0",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "last_updated",
+     "state": "value",
+     "text": "2026-11-30 10:00 (UTC+08:00)",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturing_place",
+     "state": "value",
+     "text": "Demo Place A (Mock)",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturing_date",
+     "state": "value",
+     "text": "2026-11-20",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturer",
+     "state": "value",
+     "text": "Demo Manufacturer Co. (Mock Data)",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "voltage",
+     "state": "value",
+     "text": "3.6 V",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "rated_capacity",
+     "state": "value",
+     "text": "2600 mAh",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "mass",
+     "state": "value",
+     "text": "45.50 g",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "chemistry",
+     "state": "value",
+     "text": "Demo Chemistry X (Mock)",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "ul_information",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "other_certifications",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "safety_precautions",
+     "state": "value",
+     "text": "Demo text 1 (Mock, not an instruction)\nDemo text 2 (Mock, not an instruction)",
+     "items": [
+      "Demo text 1 (Mock, not an instruction)",
+      "Demo text 2 (Mock, not an instruction)"
+     ],
+     "h": 57,
+     "lines": 2
+    },
+    {
+     "key": "extinguishing_agent",
+     "state": "value",
+     "text": "Demo value (Mock, not guidance)",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "hazardous_substances",
+     "state": "value",
+     "text": "Demo substance A (Mock)\nDemo substance B (Mock)",
+     "items": [
+      "Demo substance A (Mock)",
+      "Demo substance B (Mock)"
+     ],
+     "h": 57,
+     "lines": 2
+    },
+    {
+     "key": "disposal_recycling",
+     "state": "value",
+     "text": "Demo text only (Mock Data). This is not a disposal or recycling instruction.",
+     "items": [],
+     "h": 54,
+     "lines": 2
+    },
+    {
+     "key": "collection_symbols",
+     "state": "value",
+     "text": "DEMO-SYMBOL-A (Mock)",
+     "items": [
+      "DEMO-SYMBOL-A (Mock)"
+     ],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "documents",
+     "state": "value",
+     "text": "Demo document title A (Mock, no file)\nDemo document title B (Mock, no file)",
+     "items": [
+      "Demo document title A (Mock, no file)",
+      "Demo document title B (Mock, no file)"
+     ],
+     "h": 57,
+     "lines": 2
+    }
+   ],
+   "fieldCount": 22,
+   "mockNotice": {
+    "text": "Mock Data — 本頁所有內容皆為虛構的測試資料，不代表任何產品聲明。",
+    "x": 16,
+    "y": 151,
+    "w": 358,
+    "h": 48,
+    "r": 374,
+    "b": 199,
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "color": "rgb(23, 38, 43)",
+    "background": "rgb(238,244,242)",
+    "ownBackground": "rgba(0, 0, 0, 0)",
+    "textAlign": "start",
+    "padding": "0px",
+    "border": "0px none",
+    "contrast": 13.98,
+    "visible": true,
+    "parent": "MAIN.page"
+   },
+   "demoNotice": {
+    "text": "V2 Demo — 僅為示範資料，非正式產品資訊。",
+    "x": 0,
+    "y": 82,
+    "w": 390,
+    "h": 37,
+    "r": 390,
+    "b": 119,
+    "fontSize": "14px",
+    "fontWeight": "400",
+    "color": "rgb(107, 78, 0)",
+    "background": "rgb(255,246,219)",
+    "ownBackground": "rgb(255, 246, 219)",
+    "textAlign": "center",
+    "padding": "8px 16px",
+    "border": "0px none",
+    "contrast": 7.17,
+    "visible": true,
+    "parent": "BODY."
+   },
+   "mockOverlap": false,
+   "mockBeforeCards": true,
+   "links": [
+    "?lang=en",
+    "?lang=zh-TW"
+   ],
+   "imgs": 0,
+   "scripts": 0,
+   "svgs": 2,
+   "cookie": "",
+   "requests": [
+    "http://127.0.0.1:8001/FIA01/9875513-04158?lang=zh-TW",
+    "http://127.0.0.1:8001/static/css/label.css"
+   ],
+   "external": [],
+   "console": [],
+   "cookies": 0,
+   "screenshot": "p_04158_zhTW_390.png"
+  },
+  {
+   "name": "p_04158_en_1280",
+   "url": "http://127.0.0.1:8001/FIA01/9875513-04158?lang=en",
+   "requestedWidth": 1280,
+   "httpStatus": 200,
+   "innerWidth": 1280,
+   "clientWidth": 1265,
+   "scrollWidth": 1265,
+   "docHeight": 1487,
+   "hScroll": false,
+   "mq600": true,
+   "mq960": true,
+   "lang": "en",
+   "title": "FIA01 9875513-04158 · ETICA",
+   "cards": 8,
+   "cardOrder": [
+    "identification",
+    "label",
+    "manufacturing",
+    "specifications",
+    "certification",
+    "safety",
+    "environmental",
+    "documents"
+   ],
+   "columns": 2,
+   "cardWidth": 496,
+   "overlap": [],
+   "outside": [],
+   "clipped": [],
+   "fieldOverlap": [],
+   "trunc": [],
+   "headerOverlap": false,
+   "cardFields": [
+    {
+     "key": "product_type",
+     "state": "value",
+     "text": "FIA01",
+     "items": [],
+     "h": 34,
+     "lines": 1
+    },
+    {
+     "key": "product_sn",
+     "state": "value",
+     "text": "9875513-04158",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "model",
+     "state": "value",
+     "text": "MOCK-MODEL-A1",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "part_number",
+     "state": "value",
+     "text": "MOCK-PN-0001",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "label_date",
+     "state": "value",
+     "text": "2026-11-30",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "label_version",
+     "state": "value",
+     "text": "1.0",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "last_updated",
+     "state": "value",
+     "text": "2026-11-30 10:00 (UTC+08:00)",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturing_place",
+     "state": "value",
+     "text": "Demo Place A (Mock)",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturing_date",
+     "state": "value",
+     "text": "2026-11-20",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturer",
+     "state": "value",
+     "text": "Demo Manufacturer Co. (Mock Data)",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "voltage",
+     "state": "value",
+     "text": "3.6 V",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "rated_capacity",
+     "state": "value",
+     "text": "2600 mAh",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "mass",
+     "state": "value",
+     "text": "45.50 g",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "chemistry",
+     "state": "value",
+     "text": "Demo Chemistry X (Mock)",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "ul_information",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "other_certifications",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "safety_precautions",
+     "state": "value",
+     "text": "Demo text 1 (Mock, not an instruction)\nDemo text 2 (Mock, not an instruction)",
+     "items": [
+      "Demo text 1 (Mock, not an instruction)",
+      "Demo text 2 (Mock, not an instruction)"
+     ],
+     "h": 57,
+     "lines": 2
+    },
+    {
+     "key": "extinguishing_agent",
+     "state": "value",
+     "text": "Demo value (Mock, not guidance)",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "hazardous_substances",
+     "state": "value",
+     "text": "Demo substance A (Mock)\nDemo substance B (Mock)",
+     "items": [
+      "Demo substance A (Mock)",
+      "Demo substance B (Mock)"
+     ],
+     "h": 57,
+     "lines": 2
+    },
+    {
+     "key": "disposal_recycling",
+     "state": "value",
+     "text": "Demo text only (Mock Data). This is not a disposal or recycling instruction.",
+     "items": [],
+     "h": 54,
+     "lines": 2
+    },
+    {
+     "key": "collection_symbols",
+     "state": "value",
+     "text": "DEMO-SYMBOL-A (Mock)",
+     "items": [
+      "DEMO-SYMBOL-A (Mock)"
+     ],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "documents",
+     "state": "value",
+     "text": "Demo document title A (Mock, no file)\nDemo document title B (Mock, no file)",
+     "items": [
+      "Demo document title A (Mock, no file)",
+      "Demo document title B (Mock, no file)"
+     ],
+     "h": 57,
+     "lines": 2
+    }
+   ],
+   "fieldCount": 22,
+   "mockNotice": {
+    "text": "Mock Data — every value on this page is fictitious test data, not a product claim.",
+    "x": 128.5,
+    "y": 159,
+    "w": 1008,
+    "h": 24,
+    "r": 1136.5,
+    "b": 183,
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "color": "rgb(23, 38, 43)",
+    "background": "rgb(238,244,242)",
+    "ownBackground": "rgba(0, 0, 0, 0)",
+    "textAlign": "start",
+    "padding": "0px",
+    "border": "0px none",
+    "contrast": 13.98,
+    "visible": true,
+    "parent": "MAIN.page"
+   },
+   "demoNotice": {
+    "text": "V2 Demo — sample data only, not actual product information.",
+    "x": 0,
+    "y": 82,
+    "w": 1265,
+    "h": 37,
+    "r": 1265,
+    "b": 119,
+    "fontSize": "14px",
+    "fontWeight": "400",
+    "color": "rgb(107, 78, 0)",
+    "background": "rgb(255,246,219)",
+    "ownBackground": "rgb(255, 246, 219)",
+    "textAlign": "center",
+    "padding": "8px 16px",
+    "border": "0px none",
+    "contrast": 7.17,
+    "visible": true,
+    "parent": "BODY."
+   },
+   "mockOverlap": false,
+   "mockBeforeCards": true,
+   "links": [
+    "?lang=en",
+    "?lang=zh-TW"
+   ],
+   "imgs": 0,
+   "scripts": 0,
+   "svgs": 2,
+   "cookie": "",
+   "requests": [
+    "http://127.0.0.1:8001/FIA01/9875513-04158?lang=en",
+    "http://127.0.0.1:8001/static/css/label.css"
+   ],
+   "external": [],
+   "console": [],
+   "cookies": 0,
+   "screenshot": "p_04158_en_1280.png"
+  },
+  {
+   "name": "p_04158_zhTW_1280",
+   "url": "http://127.0.0.1:8001/FIA01/9875513-04158?lang=zh-TW",
+   "requestedWidth": 1280,
+   "httpStatus": 200,
+   "innerWidth": 1280,
+   "clientWidth": 1265,
+   "scrollWidth": 1265,
+   "docHeight": 1487,
+   "hScroll": false,
+   "mq600": true,
+   "mq960": true,
+   "lang": "zh-TW",
+   "title": "FIA01 9875513-04158 · ETICA",
+   "cards": 8,
+   "cardOrder": [
+    "identification",
+    "label",
+    "manufacturing",
+    "specifications",
+    "certification",
+    "safety",
+    "environmental",
+    "documents"
+   ],
+   "columns": 2,
+   "cardWidth": 496,
+   "overlap": [],
+   "outside": [],
+   "clipped": [],
+   "fieldOverlap": [],
+   "trunc": [],
+   "headerOverlap": false,
+   "cardFields": [
+    {
+     "key": "product_type",
+     "state": "value",
+     "text": "FIA01",
+     "items": [],
+     "h": 34,
+     "lines": 1
+    },
+    {
+     "key": "product_sn",
+     "state": "value",
+     "text": "9875513-04158",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "model",
+     "state": "value",
+     "text": "MOCK-MODEL-A1",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "part_number",
+     "state": "value",
+     "text": "MOCK-PN-0001",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "label_date",
+     "state": "value",
+     "text": "2026-11-30",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "label_version",
+     "state": "value",
+     "text": "1.0",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "last_updated",
+     "state": "value",
+     "text": "2026-11-30 10:00 (UTC+08:00)",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturing_place",
+     "state": "value",
+     "text": "Demo Place A (Mock)",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturing_date",
+     "state": "value",
+     "text": "2026-11-20",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturer",
+     "state": "value",
+     "text": "Demo Manufacturer Co. (Mock Data)",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "voltage",
+     "state": "value",
+     "text": "3.6 V",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "rated_capacity",
+     "state": "value",
+     "text": "2600 mAh",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "mass",
+     "state": "value",
+     "text": "45.50 g",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "chemistry",
+     "state": "value",
+     "text": "Demo Chemistry X (Mock)",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "ul_information",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "other_certifications",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "safety_precautions",
+     "state": "value",
+     "text": "Demo text 1 (Mock, not an instruction)\nDemo text 2 (Mock, not an instruction)",
+     "items": [
+      "Demo text 1 (Mock, not an instruction)",
+      "Demo text 2 (Mock, not an instruction)"
+     ],
+     "h": 57,
+     "lines": 2
+    },
+    {
+     "key": "extinguishing_agent",
+     "state": "value",
+     "text": "Demo value (Mock, not guidance)",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "hazardous_substances",
+     "state": "value",
+     "text": "Demo substance A (Mock)\nDemo substance B (Mock)",
+     "items": [
+      "Demo substance A (Mock)",
+      "Demo substance B (Mock)"
+     ],
+     "h": 57,
+     "lines": 2
+    },
+    {
+     "key": "disposal_recycling",
+     "state": "value",
+     "text": "Demo text only (Mock Data). This is not a disposal or recycling instruction.",
+     "items": [],
+     "h": 54,
+     "lines": 2
+    },
+    {
+     "key": "collection_symbols",
+     "state": "value",
+     "text": "DEMO-SYMBOL-A (Mock)",
+     "items": [
+      "DEMO-SYMBOL-A (Mock)"
+     ],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "documents",
+     "state": "value",
+     "text": "Demo document title A (Mock, no file)\nDemo document title B (Mock, no file)",
+     "items": [
+      "Demo document title A (Mock, no file)",
+      "Demo document title B (Mock, no file)"
+     ],
+     "h": 57,
+     "lines": 2
+    }
+   ],
+   "fieldCount": 22,
+   "mockNotice": {
+    "text": "Mock Data — 本頁所有內容皆為虛構的測試資料，不代表任何產品聲明。",
+    "x": 128.5,
+    "y": 159,
+    "w": 1008,
+    "h": 24,
+    "r": 1136.5,
+    "b": 183,
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "color": "rgb(23, 38, 43)",
+    "background": "rgb(238,244,242)",
+    "ownBackground": "rgba(0, 0, 0, 0)",
+    "textAlign": "start",
+    "padding": "0px",
+    "border": "0px none",
+    "contrast": 13.98,
+    "visible": true,
+    "parent": "MAIN.page"
+   },
+   "demoNotice": {
+    "text": "V2 Demo — 僅為示範資料，非正式產品資訊。",
+    "x": 0,
+    "y": 82,
+    "w": 1265,
+    "h": 37,
+    "r": 1265,
+    "b": 119,
+    "fontSize": "14px",
+    "fontWeight": "400",
+    "color": "rgb(107, 78, 0)",
+    "background": "rgb(255,246,219)",
+    "ownBackground": "rgb(255, 246, 219)",
+    "textAlign": "center",
+    "padding": "8px 16px",
+    "border": "0px none",
+    "contrast": 7.17,
+    "visible": true,
+    "parent": "BODY."
+   },
+   "mockOverlap": false,
+   "mockBeforeCards": true,
+   "links": [
+    "?lang=en",
+    "?lang=zh-TW"
+   ],
+   "imgs": 0,
+   "scripts": 0,
+   "svgs": 2,
+   "cookie": "",
+   "requests": [
+    "http://127.0.0.1:8001/FIA01/9875513-04158?lang=zh-TW",
+    "http://127.0.0.1:8001/static/css/label.css"
+   ],
+   "external": [],
+   "console": [],
+   "cookies": 0,
+   "screenshot": "p_04158_zhTW_1280.png"
+  },
+  {
+   "name": "p_04159_en_390",
+   "url": "http://127.0.0.1:8001/FIA01/9875513-04159?lang=en",
+   "requestedWidth": 390,
+   "httpStatus": 200,
+   "innerWidth": 390,
+   "clientWidth": 390,
+   "scrollWidth": 390,
+   "docHeight": 2277,
+   "hScroll": false,
+   "mq600": false,
+   "mq960": false,
+   "lang": "en",
+   "title": "FIA01 9875513-04159 · ETICA",
+   "cards": 8,
+   "cardOrder": [
+    "identification",
+    "label",
+    "manufacturing",
+    "specifications",
+    "certification",
+    "safety",
+    "environmental",
+    "documents"
+   ],
+   "columns": 1,
+   "cardWidth": 358,
+   "overlap": [],
+   "outside": [],
+   "clipped": [],
+   "fieldOverlap": [],
+   "trunc": [],
+   "headerOverlap": false,
+   "cardFields": [
+    {
+     "key": "product_type",
+     "state": "value",
+     "text": "FIA01",
+     "items": [],
+     "h": 34,
+     "lines": 1
+    },
+    {
+     "key": "product_sn",
+     "state": "value",
+     "text": "9875513-04159",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "model",
+     "state": "value",
+     "text": "MOCK-MODEL-B2",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "part_number",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "label_date",
+     "state": "value",
+     "text": "2026-12-01",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "label_version",
+     "state": "value",
+     "text": "1.1",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "last_updated",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturing_place",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturing_date",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturer",
+     "state": "value",
+     "text": "Demo Manufacturer Co. (Mock Data)",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "voltage",
+     "state": "value",
+     "text": "3.60 V",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "rated_capacity",
+     "state": "value",
+     "text": "2.5 Ah",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "mass",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "chemistry",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "ul_information",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "other_certifications",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "safety_precautions",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "extinguishing_agent",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "hazardous_substances",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "disposal_recycling",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "collection_symbols",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "documents",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    }
+   ],
+   "fieldCount": 22,
+   "mockNotice": {
+    "text": "Mock Data — every value on this page is fictitious test data, not a product claim.",
+    "x": 16,
+    "y": 172,
+    "w": 358,
+    "h": 48,
+    "r": 374,
+    "b": 220,
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "color": "rgb(23, 38, 43)",
+    "background": "rgb(238,244,242)",
+    "ownBackground": "rgba(0, 0, 0, 0)",
+    "textAlign": "start",
+    "padding": "0px",
+    "border": "0px none",
+    "contrast": 13.98,
+    "visible": true,
+    "parent": "MAIN.page"
+   },
+   "demoNotice": {
+    "text": "V2 Demo — sample data only, not actual product information.",
+    "x": 0,
+    "y": 82,
+    "w": 390,
+    "h": 58,
+    "r": 390,
+    "b": 140,
+    "fontSize": "14px",
+    "fontWeight": "400",
+    "color": "rgb(107, 78, 0)",
+    "background": "rgb(255,246,219)",
+    "ownBackground": "rgb(255, 246, 219)",
+    "textAlign": "center",
+    "padding": "8px 16px",
+    "border": "0px none",
+    "contrast": 7.17,
+    "visible": true,
+    "parent": "BODY."
+   },
+   "mockOverlap": false,
+   "mockBeforeCards": true,
+   "links": [
+    "?lang=en",
+    "?lang=zh-TW"
+   ],
+   "imgs": 0,
+   "scripts": 0,
+   "svgs": 2,
+   "cookie": "",
+   "requests": [
+    "http://127.0.0.1:8001/FIA01/9875513-04159?lang=en",
+    "http://127.0.0.1:8001/static/css/label.css"
+   ],
+   "external": [],
+   "console": [],
+   "cookies": 0,
+   "screenshot": "p_04159_en_390.png"
+  },
+  {
+   "name": "p_04159_zhTW_390",
+   "url": "http://127.0.0.1:8001/FIA01/9875513-04159?lang=zh-TW",
+   "requestedWidth": 390,
+   "httpStatus": 200,
+   "innerWidth": 390,
+   "clientWidth": 390,
+   "scrollWidth": 390,
+   "docHeight": 2256,
+   "hScroll": false,
+   "mq600": false,
+   "mq960": false,
+   "lang": "zh-TW",
+   "title": "FIA01 9875513-04159 · ETICA",
+   "cards": 8,
+   "cardOrder": [
+    "identification",
+    "label",
+    "manufacturing",
+    "specifications",
+    "certification",
+    "safety",
+    "environmental",
+    "documents"
+   ],
+   "columns": 1,
+   "cardWidth": 358,
+   "overlap": [],
+   "outside": [],
+   "clipped": [],
+   "fieldOverlap": [],
+   "trunc": [],
+   "headerOverlap": false,
+   "cardFields": [
+    {
+     "key": "product_type",
+     "state": "value",
+     "text": "FIA01",
+     "items": [],
+     "h": 34,
+     "lines": 1
+    },
+    {
+     "key": "product_sn",
+     "state": "value",
+     "text": "9875513-04159",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "model",
+     "state": "value",
+     "text": "MOCK-MODEL-B2",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "part_number",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "label_date",
+     "state": "value",
+     "text": "2026-12-01",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "label_version",
+     "state": "value",
+     "text": "1.1",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "last_updated",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturing_place",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturing_date",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturer",
+     "state": "value",
+     "text": "Demo Manufacturer Co. (Mock Data)",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "voltage",
+     "state": "value",
+     "text": "3.60 V",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "rated_capacity",
+     "state": "value",
+     "text": "2.5 Ah",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "mass",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "chemistry",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "ul_information",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "other_certifications",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "safety_precautions",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "extinguishing_agent",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "hazardous_substances",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "disposal_recycling",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "collection_symbols",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "documents",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    }
+   ],
+   "fieldCount": 22,
+   "mockNotice": {
+    "text": "Mock Data — 本頁所有內容皆為虛構的測試資料，不代表任何產品聲明。",
+    "x": 16,
+    "y": 151,
+    "w": 358,
+    "h": 48,
+    "r": 374,
+    "b": 199,
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "color": "rgb(23, 38, 43)",
+    "background": "rgb(238,244,242)",
+    "ownBackground": "rgba(0, 0, 0, 0)",
+    "textAlign": "start",
+    "padding": "0px",
+    "border": "0px none",
+    "contrast": 13.98,
+    "visible": true,
+    "parent": "MAIN.page"
+   },
+   "demoNotice": {
+    "text": "V2 Demo — 僅為示範資料，非正式產品資訊。",
+    "x": 0,
+    "y": 82,
+    "w": 390,
+    "h": 37,
+    "r": 390,
+    "b": 119,
+    "fontSize": "14px",
+    "fontWeight": "400",
+    "color": "rgb(107, 78, 0)",
+    "background": "rgb(255,246,219)",
+    "ownBackground": "rgb(255, 246, 219)",
+    "textAlign": "center",
+    "padding": "8px 16px",
+    "border": "0px none",
+    "contrast": 7.17,
+    "visible": true,
+    "parent": "BODY."
+   },
+   "mockOverlap": false,
+   "mockBeforeCards": true,
+   "links": [
+    "?lang=en",
+    "?lang=zh-TW"
+   ],
+   "imgs": 0,
+   "scripts": 0,
+   "svgs": 2,
+   "cookie": "",
+   "requests": [
+    "http://127.0.0.1:8001/FIA01/9875513-04159?lang=zh-TW",
+    "http://127.0.0.1:8001/static/css/label.css"
+   ],
+   "external": [],
+   "console": [],
+   "cookies": 0,
+   "screenshot": "p_04159_zhTW_390.png"
+  },
+  {
+   "name": "p_04159_en_1280",
+   "url": "http://127.0.0.1:8001/FIA01/9875513-04159?lang=en",
+   "requestedWidth": 1280,
+   "httpStatus": 200,
+   "innerWidth": 1280,
+   "clientWidth": 1265,
+   "scrollWidth": 1265,
+   "docHeight": 1395,
+   "hScroll": false,
+   "mq600": true,
+   "mq960": true,
+   "lang": "en",
+   "title": "FIA01 9875513-04159 · ETICA",
+   "cards": 8,
+   "cardOrder": [
+    "identification",
+    "label",
+    "manufacturing",
+    "specifications",
+    "certification",
+    "safety",
+    "environmental",
+    "documents"
+   ],
+   "columns": 2,
+   "cardWidth": 496,
+   "overlap": [],
+   "outside": [],
+   "clipped": [],
+   "fieldOverlap": [],
+   "trunc": [],
+   "headerOverlap": false,
+   "cardFields": [
+    {
+     "key": "product_type",
+     "state": "value",
+     "text": "FIA01",
+     "items": [],
+     "h": 34,
+     "lines": 1
+    },
+    {
+     "key": "product_sn",
+     "state": "value",
+     "text": "9875513-04159",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "model",
+     "state": "value",
+     "text": "MOCK-MODEL-B2",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "part_number",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "label_date",
+     "state": "value",
+     "text": "2026-12-01",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "label_version",
+     "state": "value",
+     "text": "1.1",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "last_updated",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturing_place",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturing_date",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturer",
+     "state": "value",
+     "text": "Demo Manufacturer Co. (Mock Data)",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "voltage",
+     "state": "value",
+     "text": "3.60 V",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "rated_capacity",
+     "state": "value",
+     "text": "2.5 Ah",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "mass",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "chemistry",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "ul_information",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "other_certifications",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "safety_precautions",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "extinguishing_agent",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "hazardous_substances",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "disposal_recycling",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "collection_symbols",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "documents",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    }
+   ],
+   "fieldCount": 22,
+   "mockNotice": {
+    "text": "Mock Data — every value on this page is fictitious test data, not a product claim.",
+    "x": 128.5,
+    "y": 159,
+    "w": 1008,
+    "h": 24,
+    "r": 1136.5,
+    "b": 183,
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "color": "rgb(23, 38, 43)",
+    "background": "rgb(238,244,242)",
+    "ownBackground": "rgba(0, 0, 0, 0)",
+    "textAlign": "start",
+    "padding": "0px",
+    "border": "0px none",
+    "contrast": 13.98,
+    "visible": true,
+    "parent": "MAIN.page"
+   },
+   "demoNotice": {
+    "text": "V2 Demo — sample data only, not actual product information.",
+    "x": 0,
+    "y": 82,
+    "w": 1265,
+    "h": 37,
+    "r": 1265,
+    "b": 119,
+    "fontSize": "14px",
+    "fontWeight": "400",
+    "color": "rgb(107, 78, 0)",
+    "background": "rgb(255,246,219)",
+    "ownBackground": "rgb(255, 246, 219)",
+    "textAlign": "center",
+    "padding": "8px 16px",
+    "border": "0px none",
+    "contrast": 7.17,
+    "visible": true,
+    "parent": "BODY."
+   },
+   "mockOverlap": false,
+   "mockBeforeCards": true,
+   "links": [
+    "?lang=en",
+    "?lang=zh-TW"
+   ],
+   "imgs": 0,
+   "scripts": 0,
+   "svgs": 2,
+   "cookie": "",
+   "requests": [
+    "http://127.0.0.1:8001/FIA01/9875513-04159?lang=en",
+    "http://127.0.0.1:8001/static/css/label.css"
+   ],
+   "external": [],
+   "console": [],
+   "cookies": 0,
+   "screenshot": "p_04159_en_1280.png"
+  },
+  {
+   "name": "p_04159_zhTW_1280",
+   "url": "http://127.0.0.1:8001/FIA01/9875513-04159?lang=zh-TW",
+   "requestedWidth": 1280,
+   "httpStatus": 200,
+   "innerWidth": 1280,
+   "clientWidth": 1265,
+   "scrollWidth": 1265,
+   "docHeight": 1395,
+   "hScroll": false,
+   "mq600": true,
+   "mq960": true,
+   "lang": "zh-TW",
+   "title": "FIA01 9875513-04159 · ETICA",
+   "cards": 8,
+   "cardOrder": [
+    "identification",
+    "label",
+    "manufacturing",
+    "specifications",
+    "certification",
+    "safety",
+    "environmental",
+    "documents"
+   ],
+   "columns": 2,
+   "cardWidth": 496,
+   "overlap": [],
+   "outside": [],
+   "clipped": [],
+   "fieldOverlap": [],
+   "trunc": [],
+   "headerOverlap": false,
+   "cardFields": [
+    {
+     "key": "product_type",
+     "state": "value",
+     "text": "FIA01",
+     "items": [],
+     "h": 34,
+     "lines": 1
+    },
+    {
+     "key": "product_sn",
+     "state": "value",
+     "text": "9875513-04159",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "model",
+     "state": "value",
+     "text": "MOCK-MODEL-B2",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "part_number",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "label_date",
+     "state": "value",
+     "text": "2026-12-01",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "label_version",
+     "state": "value",
+     "text": "1.1",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "last_updated",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturing_place",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturing_date",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturer",
+     "state": "value",
+     "text": "Demo Manufacturer Co. (Mock Data)",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "voltage",
+     "state": "value",
+     "text": "3.60 V",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "rated_capacity",
+     "state": "value",
+     "text": "2.5 Ah",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "mass",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "chemistry",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "ul_information",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "other_certifications",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "safety_precautions",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "extinguishing_agent",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "hazardous_substances",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "disposal_recycling",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "collection_symbols",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "documents",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    }
+   ],
+   "fieldCount": 22,
+   "mockNotice": {
+    "text": "Mock Data — 本頁所有內容皆為虛構的測試資料，不代表任何產品聲明。",
+    "x": 128.5,
+    "y": 159,
+    "w": 1008,
+    "h": 24,
+    "r": 1136.5,
+    "b": 183,
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "color": "rgb(23, 38, 43)",
+    "background": "rgb(238,244,242)",
+    "ownBackground": "rgba(0, 0, 0, 0)",
+    "textAlign": "start",
+    "padding": "0px",
+    "border": "0px none",
+    "contrast": 13.98,
+    "visible": true,
+    "parent": "MAIN.page"
+   },
+   "demoNotice": {
+    "text": "V2 Demo — 僅為示範資料，非正式產品資訊。",
+    "x": 0,
+    "y": 82,
+    "w": 1265,
+    "h": 37,
+    "r": 1265,
+    "b": 119,
+    "fontSize": "14px",
+    "fontWeight": "400",
+    "color": "rgb(107, 78, 0)",
+    "background": "rgb(255,246,219)",
+    "ownBackground": "rgb(255, 246, 219)",
+    "textAlign": "center",
+    "padding": "8px 16px",
+    "border": "0px none",
+    "contrast": 7.17,
+    "visible": true,
+    "parent": "BODY."
+   },
+   "mockOverlap": false,
+   "mockBeforeCards": true,
+   "links": [
+    "?lang=en",
+    "?lang=zh-TW"
+   ],
+   "imgs": 0,
+   "scripts": 0,
+   "svgs": 2,
+   "cookie": "",
+   "requests": [
+    "http://127.0.0.1:8001/FIA01/9875513-04159?lang=zh-TW",
+    "http://127.0.0.1:8001/static/css/label.css"
+   ],
+   "external": [],
+   "console": [],
+   "cookies": 0,
+   "screenshot": "p_04159_zhTW_1280.png"
+  },
+  {
+   "name": "p_04160_en_390",
+   "url": "http://127.0.0.1:8001/FIA01/9875513-04160?lang=en",
+   "requestedWidth": 390,
+   "httpStatus": 200,
+   "innerWidth": 390,
+   "clientWidth": 390,
+   "scrollWidth": 390,
+   "docHeight": 2197,
+   "hScroll": false,
+   "mq600": false,
+   "mq960": false,
+   "lang": "en",
+   "title": "FIA01 9875513-04160 · ETICA",
+   "cards": 8,
+   "cardOrder": [
+    "identification",
+    "label",
+    "manufacturing",
+    "specifications",
+    "certification",
+    "safety",
+    "environmental",
+    "documents"
+   ],
+   "columns": 1,
+   "cardWidth": 358,
+   "overlap": [],
+   "outside": [],
+   "clipped": [],
+   "fieldOverlap": [],
+   "trunc": [],
+   "headerOverlap": false,
+   "cardFields": [
+    {
+     "key": "product_type",
+     "state": "value",
+     "text": "FIA01",
+     "items": [],
+     "h": 34,
+     "lines": 1
+    },
+    {
+     "key": "product_sn",
+     "state": "value",
+     "text": "9875513-04160",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "model",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "part_number",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "label_date",
+     "state": "value",
+     "text": "2026-12-02",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "label_version",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "last_updated",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturing_place",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturing_date",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturer",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "voltage",
+     "state": "value",
+     "text": "3.8 V",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "rated_capacity",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "mass",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "chemistry",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "ul_information",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "other_certifications",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "safety_precautions",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "extinguishing_agent",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "hazardous_substances",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "disposal_recycling",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "collection_symbols",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "documents",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    }
+   ],
+   "fieldCount": 22,
+   "mockNotice": null,
+   "demoNotice": {
+    "text": "V2 Demo — sample data only, not actual product information.",
+    "x": 0,
+    "y": 82,
+    "w": 390,
+    "h": 58,
+    "r": 390,
+    "b": 140,
+    "fontSize": "14px",
+    "fontWeight": "400",
+    "color": "rgb(107, 78, 0)",
+    "background": "rgb(255,246,219)",
+    "ownBackground": "rgb(255, 246, 219)",
+    "textAlign": "center",
+    "padding": "8px 16px",
+    "border": "0px none",
+    "contrast": 7.17,
+    "visible": true,
+    "parent": "BODY."
+   },
+   "mockOverlap": null,
+   "mockBeforeCards": null,
+   "links": [
+    "?lang=en",
+    "?lang=zh-TW"
+   ],
+   "imgs": 0,
+   "scripts": 0,
+   "svgs": 2,
+   "cookie": "",
+   "requests": [
+    "http://127.0.0.1:8001/FIA01/9875513-04160?lang=en",
+    "http://127.0.0.1:8001/static/css/label.css"
+   ],
+   "external": [],
+   "console": [],
+   "cookies": 0,
+   "screenshot": "p_04160_en_390.png"
+  },
+  {
+   "name": "p_04160_zhTW_390",
+   "url": "http://127.0.0.1:8001/FIA01/9875513-04160?lang=zh-TW",
+   "requestedWidth": 390,
+   "httpStatus": 200,
+   "innerWidth": 390,
+   "clientWidth": 390,
+   "scrollWidth": 390,
+   "docHeight": 2176,
+   "hScroll": false,
+   "mq600": false,
+   "mq960": false,
+   "lang": "zh-TW",
+   "title": "FIA01 9875513-04160 · ETICA",
+   "cards": 8,
+   "cardOrder": [
+    "identification",
+    "label",
+    "manufacturing",
+    "specifications",
+    "certification",
+    "safety",
+    "environmental",
+    "documents"
+   ],
+   "columns": 1,
+   "cardWidth": 358,
+   "overlap": [],
+   "outside": [],
+   "clipped": [],
+   "fieldOverlap": [],
+   "trunc": [],
+   "headerOverlap": false,
+   "cardFields": [
+    {
+     "key": "product_type",
+     "state": "value",
+     "text": "FIA01",
+     "items": [],
+     "h": 34,
+     "lines": 1
+    },
+    {
+     "key": "product_sn",
+     "state": "value",
+     "text": "9875513-04160",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "model",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "part_number",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "label_date",
+     "state": "value",
+     "text": "2026-12-02",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "label_version",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "last_updated",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturing_place",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturing_date",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturer",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "voltage",
+     "state": "value",
+     "text": "3.8 V",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "rated_capacity",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "mass",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "chemistry",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "ul_information",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "other_certifications",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "safety_precautions",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "extinguishing_agent",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "hazardous_substances",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "disposal_recycling",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "collection_symbols",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "documents",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    }
+   ],
+   "fieldCount": 22,
+   "mockNotice": null,
+   "demoNotice": {
+    "text": "V2 Demo — 僅為示範資料，非正式產品資訊。",
+    "x": 0,
+    "y": 82,
+    "w": 390,
+    "h": 37,
+    "r": 390,
+    "b": 119,
+    "fontSize": "14px",
+    "fontWeight": "400",
+    "color": "rgb(107, 78, 0)",
+    "background": "rgb(255,246,219)",
+    "ownBackground": "rgb(255, 246, 219)",
+    "textAlign": "center",
+    "padding": "8px 16px",
+    "border": "0px none",
+    "contrast": 7.17,
+    "visible": true,
+    "parent": "BODY."
+   },
+   "mockOverlap": null,
+   "mockBeforeCards": null,
+   "links": [
+    "?lang=en",
+    "?lang=zh-TW"
+   ],
+   "imgs": 0,
+   "scripts": 0,
+   "svgs": 2,
+   "cookie": "",
+   "requests": [
+    "http://127.0.0.1:8001/FIA01/9875513-04160?lang=zh-TW",
+    "http://127.0.0.1:8001/static/css/label.css"
+   ],
+   "external": [],
+   "console": [],
+   "cookies": 0,
+   "screenshot": "p_04160_zhTW_390.png"
+  },
+  {
+   "name": "p_04160_en_1280",
+   "url": "http://127.0.0.1:8001/FIA01/9875513-04160?lang=en",
+   "requestedWidth": 1280,
+   "httpStatus": 200,
+   "innerWidth": 1280,
+   "clientWidth": 1265,
+   "scrollWidth": 1265,
+   "docHeight": 1339,
+   "hScroll": false,
+   "mq600": true,
+   "mq960": true,
+   "lang": "en",
+   "title": "FIA01 9875513-04160 · ETICA",
+   "cards": 8,
+   "cardOrder": [
+    "identification",
+    "label",
+    "manufacturing",
+    "specifications",
+    "certification",
+    "safety",
+    "environmental",
+    "documents"
+   ],
+   "columns": 2,
+   "cardWidth": 496,
+   "overlap": [],
+   "outside": [],
+   "clipped": [],
+   "fieldOverlap": [],
+   "trunc": [],
+   "headerOverlap": false,
+   "cardFields": [
+    {
+     "key": "product_type",
+     "state": "value",
+     "text": "FIA01",
+     "items": [],
+     "h": 34,
+     "lines": 1
+    },
+    {
+     "key": "product_sn",
+     "state": "value",
+     "text": "9875513-04160",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "model",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "part_number",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "label_date",
+     "state": "value",
+     "text": "2026-12-02",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "label_version",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "last_updated",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturing_place",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturing_date",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturer",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "voltage",
+     "state": "value",
+     "text": "3.8 V",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "rated_capacity",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "mass",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "chemistry",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "ul_information",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "other_certifications",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "safety_precautions",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "extinguishing_agent",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "hazardous_substances",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "disposal_recycling",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "collection_symbols",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "documents",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    }
+   ],
+   "fieldCount": 22,
+   "mockNotice": null,
+   "demoNotice": {
+    "text": "V2 Demo — sample data only, not actual product information.",
+    "x": 0,
+    "y": 82,
+    "w": 1265,
+    "h": 37,
+    "r": 1265,
+    "b": 119,
+    "fontSize": "14px",
+    "fontWeight": "400",
+    "color": "rgb(107, 78, 0)",
+    "background": "rgb(255,246,219)",
+    "ownBackground": "rgb(255, 246, 219)",
+    "textAlign": "center",
+    "padding": "8px 16px",
+    "border": "0px none",
+    "contrast": 7.17,
+    "visible": true,
+    "parent": "BODY."
+   },
+   "mockOverlap": null,
+   "mockBeforeCards": null,
+   "links": [
+    "?lang=en",
+    "?lang=zh-TW"
+   ],
+   "imgs": 0,
+   "scripts": 0,
+   "svgs": 2,
+   "cookie": "",
+   "requests": [
+    "http://127.0.0.1:8001/FIA01/9875513-04160?lang=en",
+    "http://127.0.0.1:8001/static/css/label.css"
+   ],
+   "external": [],
+   "console": [],
+   "cookies": 0,
+   "screenshot": "p_04160_en_1280.png"
+  },
+  {
+   "name": "p_04160_zhTW_1280",
+   "url": "http://127.0.0.1:8001/FIA01/9875513-04160?lang=zh-TW",
+   "requestedWidth": 1280,
+   "httpStatus": 200,
+   "innerWidth": 1280,
+   "clientWidth": 1265,
+   "scrollWidth": 1265,
+   "docHeight": 1339,
+   "hScroll": false,
+   "mq600": true,
+   "mq960": true,
+   "lang": "zh-TW",
+   "title": "FIA01 9875513-04160 · ETICA",
+   "cards": 8,
+   "cardOrder": [
+    "identification",
+    "label",
+    "manufacturing",
+    "specifications",
+    "certification",
+    "safety",
+    "environmental",
+    "documents"
+   ],
+   "columns": 2,
+   "cardWidth": 496,
+   "overlap": [],
+   "outside": [],
+   "clipped": [],
+   "fieldOverlap": [],
+   "trunc": [],
+   "headerOverlap": false,
+   "cardFields": [
+    {
+     "key": "product_type",
+     "state": "value",
+     "text": "FIA01",
+     "items": [],
+     "h": 34,
+     "lines": 1
+    },
+    {
+     "key": "product_sn",
+     "state": "value",
+     "text": "9875513-04160",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "model",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "part_number",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "label_date",
+     "state": "value",
+     "text": "2026-12-02",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "label_version",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "last_updated",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturing_place",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturing_date",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturer",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "voltage",
+     "state": "value",
+     "text": "3.8 V",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "rated_capacity",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "mass",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "chemistry",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "ul_information",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "other_certifications",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "safety_precautions",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "extinguishing_agent",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "hazardous_substances",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "disposal_recycling",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "collection_symbols",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "documents",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    }
+   ],
+   "fieldCount": 22,
+   "mockNotice": null,
+   "demoNotice": {
+    "text": "V2 Demo — 僅為示範資料，非正式產品資訊。",
+    "x": 0,
+    "y": 82,
+    "w": 1265,
+    "h": 37,
+    "r": 1265,
+    "b": 119,
+    "fontSize": "14px",
+    "fontWeight": "400",
+    "color": "rgb(107, 78, 0)",
+    "background": "rgb(255,246,219)",
+    "ownBackground": "rgb(255, 246, 219)",
+    "textAlign": "center",
+    "padding": "8px 16px",
+    "border": "0px none",
+    "contrast": 7.17,
+    "visible": true,
+    "parent": "BODY."
+   },
+   "mockOverlap": null,
+   "mockBeforeCards": null,
+   "links": [
+    "?lang=en",
+    "?lang=zh-TW"
+   ],
+   "imgs": 0,
+   "scripts": 0,
+   "svgs": 2,
+   "cookie": "",
+   "requests": [
+    "http://127.0.0.1:8001/FIA01/9875513-04160?lang=zh-TW",
+    "http://127.0.0.1:8001/static/css/label.css"
+   ],
+   "external": [],
+   "console": [],
+   "cookies": 0,
+   "screenshot": "p_04160_zhTW_1280.png"
+  },
+  {
+   "name": "p_04161_en_390",
+   "url": "http://127.0.0.1:8001/FIA01/9875513-04161?lang=en",
+   "requestedWidth": 390,
+   "httpStatus": 200,
+   "innerWidth": 390,
+   "clientWidth": 390,
+   "scrollWidth": 390,
+   "docHeight": 2277,
+   "hScroll": false,
+   "mq600": false,
+   "mq960": false,
+   "lang": "en",
+   "title": "FIA01 9875513-04161 · ETICA",
+   "cards": 8,
+   "cardOrder": [
+    "identification",
+    "label",
+    "manufacturing",
+    "specifications",
+    "certification",
+    "safety",
+    "environmental",
+    "documents"
+   ],
+   "columns": 1,
+   "cardWidth": 358,
+   "overlap": [],
+   "outside": [],
+   "clipped": [],
+   "fieldOverlap": [],
+   "trunc": [],
+   "headerOverlap": false,
+   "cardFields": [
+    {
+     "key": "product_type",
+     "state": "value",
+     "text": "FIA01",
+     "items": [],
+     "h": 34,
+     "lines": 1
+    },
+    {
+     "key": "product_sn",
+     "state": "value",
+     "text": "9875513-04161",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "model",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "part_number",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "label_date",
+     "state": "value",
+     "text": "2026-12-03",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "label_version",
+     "state": "value",
+     "text": "0",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "last_updated",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturing_place",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturing_date",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturer",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "voltage",
+     "state": "value",
+     "text": "12.8 V",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "rated_capacity",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "mass",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "chemistry",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "ul_information",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "other_certifications",
+     "state": "none",
+     "text": "NONE",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "safety_precautions",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "extinguishing_agent",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "hazardous_substances",
+     "state": "none",
+     "text": "NONE",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "disposal_recycling",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "collection_symbols",
+     "state": "none",
+     "text": "NONE",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "documents",
+     "state": "none",
+     "text": "NONE",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    }
+   ],
+   "fieldCount": 22,
+   "mockNotice": {
+    "text": "Mock Data — every value on this page is fictitious test data, not a product claim.",
+    "x": 16,
+    "y": 172,
+    "w": 358,
+    "h": 48,
+    "r": 374,
+    "b": 220,
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "color": "rgb(23, 38, 43)",
+    "background": "rgb(238,244,242)",
+    "ownBackground": "rgba(0, 0, 0, 0)",
+    "textAlign": "start",
+    "padding": "0px",
+    "border": "0px none",
+    "contrast": 13.98,
+    "visible": true,
+    "parent": "MAIN.page"
+   },
+   "demoNotice": {
+    "text": "V2 Demo — sample data only, not actual product information.",
+    "x": 0,
+    "y": 82,
+    "w": 390,
+    "h": 58,
+    "r": 390,
+    "b": 140,
+    "fontSize": "14px",
+    "fontWeight": "400",
+    "color": "rgb(107, 78, 0)",
+    "background": "rgb(255,246,219)",
+    "ownBackground": "rgb(255, 246, 219)",
+    "textAlign": "center",
+    "padding": "8px 16px",
+    "border": "0px none",
+    "contrast": 7.17,
+    "visible": true,
+    "parent": "BODY."
+   },
+   "mockOverlap": false,
+   "mockBeforeCards": true,
+   "links": [
+    "?lang=en",
+    "?lang=zh-TW"
+   ],
+   "imgs": 0,
+   "scripts": 0,
+   "svgs": 2,
+   "cookie": "",
+   "requests": [
+    "http://127.0.0.1:8001/FIA01/9875513-04161?lang=en",
+    "http://127.0.0.1:8001/static/css/label.css"
+   ],
+   "external": [],
+   "console": [],
+   "cookies": 0,
+   "screenshot": "p_04161_en_390.png"
+  },
+  {
+   "name": "p_04161_zhTW_390",
+   "url": "http://127.0.0.1:8001/FIA01/9875513-04161?lang=zh-TW",
+   "requestedWidth": 390,
+   "httpStatus": 200,
+   "innerWidth": 390,
+   "clientWidth": 390,
+   "scrollWidth": 390,
+   "docHeight": 2256,
+   "hScroll": false,
+   "mq600": false,
+   "mq960": false,
+   "lang": "zh-TW",
+   "title": "FIA01 9875513-04161 · ETICA",
+   "cards": 8,
+   "cardOrder": [
+    "identification",
+    "label",
+    "manufacturing",
+    "specifications",
+    "certification",
+    "safety",
+    "environmental",
+    "documents"
+   ],
+   "columns": 1,
+   "cardWidth": 358,
+   "overlap": [],
+   "outside": [],
+   "clipped": [],
+   "fieldOverlap": [],
+   "trunc": [],
+   "headerOverlap": false,
+   "cardFields": [
+    {
+     "key": "product_type",
+     "state": "value",
+     "text": "FIA01",
+     "items": [],
+     "h": 34,
+     "lines": 1
+    },
+    {
+     "key": "product_sn",
+     "state": "value",
+     "text": "9875513-04161",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "model",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "part_number",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "label_date",
+     "state": "value",
+     "text": "2026-12-03",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "label_version",
+     "state": "value",
+     "text": "0",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "last_updated",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturing_place",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturing_date",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturer",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "voltage",
+     "state": "value",
+     "text": "12.8 V",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "rated_capacity",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "mass",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "chemistry",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "ul_information",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "other_certifications",
+     "state": "none",
+     "text": "NONE",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "safety_precautions",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "extinguishing_agent",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "hazardous_substances",
+     "state": "none",
+     "text": "NONE",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "disposal_recycling",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "collection_symbols",
+     "state": "none",
+     "text": "NONE",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "documents",
+     "state": "none",
+     "text": "NONE",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    }
+   ],
+   "fieldCount": 22,
+   "mockNotice": {
+    "text": "Mock Data — 本頁所有內容皆為虛構的測試資料，不代表任何產品聲明。",
+    "x": 16,
+    "y": 151,
+    "w": 358,
+    "h": 48,
+    "r": 374,
+    "b": 199,
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "color": "rgb(23, 38, 43)",
+    "background": "rgb(238,244,242)",
+    "ownBackground": "rgba(0, 0, 0, 0)",
+    "textAlign": "start",
+    "padding": "0px",
+    "border": "0px none",
+    "contrast": 13.98,
+    "visible": true,
+    "parent": "MAIN.page"
+   },
+   "demoNotice": {
+    "text": "V2 Demo — 僅為示範資料，非正式產品資訊。",
+    "x": 0,
+    "y": 82,
+    "w": 390,
+    "h": 37,
+    "r": 390,
+    "b": 119,
+    "fontSize": "14px",
+    "fontWeight": "400",
+    "color": "rgb(107, 78, 0)",
+    "background": "rgb(255,246,219)",
+    "ownBackground": "rgb(255, 246, 219)",
+    "textAlign": "center",
+    "padding": "8px 16px",
+    "border": "0px none",
+    "contrast": 7.17,
+    "visible": true,
+    "parent": "BODY."
+   },
+   "mockOverlap": false,
+   "mockBeforeCards": true,
+   "links": [
+    "?lang=en",
+    "?lang=zh-TW"
+   ],
+   "imgs": 0,
+   "scripts": 0,
+   "svgs": 2,
+   "cookie": "",
+   "requests": [
+    "http://127.0.0.1:8001/FIA01/9875513-04161?lang=zh-TW",
+    "http://127.0.0.1:8001/static/css/label.css"
+   ],
+   "external": [],
+   "console": [],
+   "cookies": 0,
+   "screenshot": "p_04161_zhTW_390.png"
+  },
+  {
+   "name": "p_04161_en_1280",
+   "url": "http://127.0.0.1:8001/FIA01/9875513-04161?lang=en",
+   "requestedWidth": 1280,
+   "httpStatus": 200,
+   "innerWidth": 1280,
+   "clientWidth": 1265,
+   "scrollWidth": 1265,
+   "docHeight": 1395,
+   "hScroll": false,
+   "mq600": true,
+   "mq960": true,
+   "lang": "en",
+   "title": "FIA01 9875513-04161 · ETICA",
+   "cards": 8,
+   "cardOrder": [
+    "identification",
+    "label",
+    "manufacturing",
+    "specifications",
+    "certification",
+    "safety",
+    "environmental",
+    "documents"
+   ],
+   "columns": 2,
+   "cardWidth": 496,
+   "overlap": [],
+   "outside": [],
+   "clipped": [],
+   "fieldOverlap": [],
+   "trunc": [],
+   "headerOverlap": false,
+   "cardFields": [
+    {
+     "key": "product_type",
+     "state": "value",
+     "text": "FIA01",
+     "items": [],
+     "h": 34,
+     "lines": 1
+    },
+    {
+     "key": "product_sn",
+     "state": "value",
+     "text": "9875513-04161",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "model",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "part_number",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "label_date",
+     "state": "value",
+     "text": "2026-12-03",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "label_version",
+     "state": "value",
+     "text": "0",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "last_updated",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturing_place",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturing_date",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturer",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "voltage",
+     "state": "value",
+     "text": "12.8 V",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "rated_capacity",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "mass",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "chemistry",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "ul_information",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "other_certifications",
+     "state": "none",
+     "text": "NONE",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "safety_precautions",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "extinguishing_agent",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "hazardous_substances",
+     "state": "none",
+     "text": "NONE",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "disposal_recycling",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "collection_symbols",
+     "state": "none",
+     "text": "NONE",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "documents",
+     "state": "none",
+     "text": "NONE",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    }
+   ],
+   "fieldCount": 22,
+   "mockNotice": {
+    "text": "Mock Data — every value on this page is fictitious test data, not a product claim.",
+    "x": 128.5,
+    "y": 159,
+    "w": 1008,
+    "h": 24,
+    "r": 1136.5,
+    "b": 183,
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "color": "rgb(23, 38, 43)",
+    "background": "rgb(238,244,242)",
+    "ownBackground": "rgba(0, 0, 0, 0)",
+    "textAlign": "start",
+    "padding": "0px",
+    "border": "0px none",
+    "contrast": 13.98,
+    "visible": true,
+    "parent": "MAIN.page"
+   },
+   "demoNotice": {
+    "text": "V2 Demo — sample data only, not actual product information.",
+    "x": 0,
+    "y": 82,
+    "w": 1265,
+    "h": 37,
+    "r": 1265,
+    "b": 119,
+    "fontSize": "14px",
+    "fontWeight": "400",
+    "color": "rgb(107, 78, 0)",
+    "background": "rgb(255,246,219)",
+    "ownBackground": "rgb(255, 246, 219)",
+    "textAlign": "center",
+    "padding": "8px 16px",
+    "border": "0px none",
+    "contrast": 7.17,
+    "visible": true,
+    "parent": "BODY."
+   },
+   "mockOverlap": false,
+   "mockBeforeCards": true,
+   "links": [
+    "?lang=en",
+    "?lang=zh-TW"
+   ],
+   "imgs": 0,
+   "scripts": 0,
+   "svgs": 2,
+   "cookie": "",
+   "requests": [
+    "http://127.0.0.1:8001/FIA01/9875513-04161?lang=en",
+    "http://127.0.0.1:8001/static/css/label.css"
+   ],
+   "external": [],
+   "console": [],
+   "cookies": 0,
+   "screenshot": "p_04161_en_1280.png"
+  },
+  {
+   "name": "p_04161_zhTW_1280",
+   "url": "http://127.0.0.1:8001/FIA01/9875513-04161?lang=zh-TW",
+   "requestedWidth": 1280,
+   "httpStatus": 200,
+   "innerWidth": 1280,
+   "clientWidth": 1265,
+   "scrollWidth": 1265,
+   "docHeight": 1395,
+   "hScroll": false,
+   "mq600": true,
+   "mq960": true,
+   "lang": "zh-TW",
+   "title": "FIA01 9875513-04161 · ETICA",
+   "cards": 8,
+   "cardOrder": [
+    "identification",
+    "label",
+    "manufacturing",
+    "specifications",
+    "certification",
+    "safety",
+    "environmental",
+    "documents"
+   ],
+   "columns": 2,
+   "cardWidth": 496,
+   "overlap": [],
+   "outside": [],
+   "clipped": [],
+   "fieldOverlap": [],
+   "trunc": [],
+   "headerOverlap": false,
+   "cardFields": [
+    {
+     "key": "product_type",
+     "state": "value",
+     "text": "FIA01",
+     "items": [],
+     "h": 34,
+     "lines": 1
+    },
+    {
+     "key": "product_sn",
+     "state": "value",
+     "text": "9875513-04161",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "model",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "part_number",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "label_date",
+     "state": "value",
+     "text": "2026-12-03",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "label_version",
+     "state": "value",
+     "text": "0",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "last_updated",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturing_place",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturing_date",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturer",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "voltage",
+     "state": "value",
+     "text": "12.8 V",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "rated_capacity",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "mass",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "chemistry",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "ul_information",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "other_certifications",
+     "state": "none",
+     "text": "NONE",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "safety_precautions",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "extinguishing_agent",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "hazardous_substances",
+     "state": "none",
+     "text": "NONE",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "disposal_recycling",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "collection_symbols",
+     "state": "none",
+     "text": "NONE",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "documents",
+     "state": "none",
+     "text": "NONE",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    }
+   ],
+   "fieldCount": 22,
+   "mockNotice": {
+    "text": "Mock Data — 本頁所有內容皆為虛構的測試資料，不代表任何產品聲明。",
+    "x": 128.5,
+    "y": 159,
+    "w": 1008,
+    "h": 24,
+    "r": 1136.5,
+    "b": 183,
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "color": "rgb(23, 38, 43)",
+    "background": "rgb(238,244,242)",
+    "ownBackground": "rgba(0, 0, 0, 0)",
+    "textAlign": "start",
+    "padding": "0px",
+    "border": "0px none",
+    "contrast": 13.98,
+    "visible": true,
+    "parent": "MAIN.page"
+   },
+   "demoNotice": {
+    "text": "V2 Demo — 僅為示範資料，非正式產品資訊。",
+    "x": 0,
+    "y": 82,
+    "w": 1265,
+    "h": 37,
+    "r": 1265,
+    "b": 119,
+    "fontSize": "14px",
+    "fontWeight": "400",
+    "color": "rgb(107, 78, 0)",
+    "background": "rgb(255,246,219)",
+    "ownBackground": "rgb(255, 246, 219)",
+    "textAlign": "center",
+    "padding": "8px 16px",
+    "border": "0px none",
+    "contrast": 7.17,
+    "visible": true,
+    "parent": "BODY."
+   },
+   "mockOverlap": false,
+   "mockBeforeCards": true,
+   "links": [
+    "?lang=en",
+    "?lang=zh-TW"
+   ],
+   "imgs": 0,
+   "scripts": 0,
+   "svgs": 2,
+   "cookie": "",
+   "requests": [
+    "http://127.0.0.1:8001/FIA01/9875513-04161?lang=zh-TW",
+    "http://127.0.0.1:8001/static/css/label.css"
+   ],
+   "external": [],
+   "console": [],
+   "cookies": 0,
+   "screenshot": "p_04161_zhTW_1280.png"
+  },
+  {
+   "name": "p_04162_en_390",
+   "url": "http://127.0.0.1:8001/FIA01/9875513-04162?lang=en",
+   "requestedWidth": 390,
+   "httpStatus": 200,
+   "innerWidth": 390,
+   "clientWidth": 390,
+   "scrollWidth": 390,
+   "docHeight": 2869,
+   "hScroll": false,
+   "mq600": false,
+   "mq960": false,
+   "lang": "en",
+   "title": "FIA01 9875513-04162 · ETICA",
+   "cards": 8,
+   "cardOrder": [
+    "identification",
+    "label",
+    "manufacturing",
+    "specifications",
+    "certification",
+    "safety",
+    "environmental",
+    "documents"
+   ],
+   "columns": 1,
+   "cardWidth": 358,
+   "overlap": [],
+   "outside": [],
+   "clipped": [],
+   "fieldOverlap": [],
+   "trunc": [],
+   "headerOverlap": false,
+   "cardFields": [
+    {
+     "key": "product_type",
+     "state": "value",
+     "text": "FIA01",
+     "items": [],
+     "h": 34,
+     "lines": 1
+    },
+    {
+     "key": "product_sn",
+     "state": "value",
+     "text": "9875513-04162",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "model",
+     "state": "value",
+     "text": "MOCK-長型號-LONG-MODEL-NAME-0162",
+     "items": [],
+     "h": 51,
+     "lines": 2
+    },
+    {
+     "key": "part_number",
+     "state": "value",
+     "text": "MOCK-PN-0162.ABCDEFGHIJKLMNOPQRSTUV/REV-0001-LONG-PART-NUMBER",
+     "items": [],
+     "h": 77,
+     "lines": 3
+    },
+    {
+     "key": "label_date",
+     "state": "value",
+     "text": "2026-12-04",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "label_version",
+     "state": "value",
+     "text": "2.0-demo",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "last_updated",
+     "state": "value",
+     "text": "2026-12-04 08:30 (UTC+00:00)",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturing_place",
+     "state": "value",
+     "text": "示範地點 Demo Place（模擬）",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturing_date",
+     "state": "value",
+     "text": "2026-12-01",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturer",
+     "state": "value",
+     "text": "示範製造股份有限公司 Demo Manufacturing Ltd.（Mock Data，虛構）",
+     "items": [],
+     "h": 77,
+     "lines": 3
+    },
+    {
+     "key": "voltage",
+     "state": "value",
+     "text": "48 V",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "rated_capacity",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "mass",
+     "state": "value",
+     "text": "1.25 kg",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "chemistry",
+     "state": "value",
+     "text": "示範化學系統 Demo Chemistry（模擬）",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "ul_information",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "other_certifications",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "safety_precautions",
+     "state": "value",
+     "text": "示範文字（Mock），非操作指引。Demo text only, not an instruction.",
+     "items": [
+      "示範文字（Mock），非操作指引。Demo text only, not an instruction."
+     ],
+     "h": 51,
+     "lines": 2
+    },
+    {
+     "key": "extinguishing_agent",
+     "state": "value",
+     "text": "示範值 Demo value（模擬，非建議）",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "hazardous_substances",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "disposal_recycling",
+     "state": "value",
+     "text": "Demo long text (Mock Data) for layout testing only. This paragraph is not a disposal, recycling or handling instruction and does not describe any real product.\n示範長文字（模擬資料），僅用於測試版面換行與中英文混排，並非任何實際產品的廢棄、回收或處理說明。Demo sentence repeated to make the text longer: lorem ipsum style filler text without meaning, used to check wrapping on narrow phone screens and wide desktop screens. 示範用的補充文字，用來確認長段落在手機與桌面版的顯示是否完整且沒有被截斷。",
+     "items": [],
+     "h": 408,
+     "lines": 15
+    },
+    {
+     "key": "collection_symbols",
+     "state": "value",
+     "text": "DEMO-SYMBOL-B（模擬）\nDEMO-SYMBOL-C (Mock)",
+     "items": [
+      "DEMO-SYMBOL-B（模擬）",
+      "DEMO-SYMBOL-C (Mock)"
+     ],
+     "h": 57,
+     "lines": 2
+    },
+    {
+     "key": "documents",
+     "state": "value",
+     "text": "示範文件標題 Demo document（Mock，無檔案）",
+     "items": [
+      "示範文件標題 Demo document（Mock，無檔案）"
+     ],
+     "h": 51,
+     "lines": 2
+    }
+   ],
+   "fieldCount": 22,
+   "mockNotice": {
+    "text": "Mock Data — every value on this page is fictitious test data, not a product claim.",
+    "x": 16,
+    "y": 172,
+    "w": 358,
+    "h": 48,
+    "r": 374,
+    "b": 220,
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "color": "rgb(23, 38, 43)",
+    "background": "rgb(238,244,242)",
+    "ownBackground": "rgba(0, 0, 0, 0)",
+    "textAlign": "start",
+    "padding": "0px",
+    "border": "0px none",
+    "contrast": 13.98,
+    "visible": true,
+    "parent": "MAIN.page"
+   },
+   "demoNotice": {
+    "text": "V2 Demo — sample data only, not actual product information.",
+    "x": 0,
+    "y": 82,
+    "w": 390,
+    "h": 58,
+    "r": 390,
+    "b": 140,
+    "fontSize": "14px",
+    "fontWeight": "400",
+    "color": "rgb(107, 78, 0)",
+    "background": "rgb(255,246,219)",
+    "ownBackground": "rgb(255, 246, 219)",
+    "textAlign": "center",
+    "padding": "8px 16px",
+    "border": "0px none",
+    "contrast": 7.17,
+    "visible": true,
+    "parent": "BODY."
+   },
+   "mockOverlap": false,
+   "mockBeforeCards": true,
+   "links": [
+    "?lang=en",
+    "?lang=zh-TW"
+   ],
+   "imgs": 0,
+   "scripts": 0,
+   "svgs": 2,
+   "cookie": "",
+   "requests": [
+    "http://127.0.0.1:8001/FIA01/9875513-04162?lang=en",
+    "http://127.0.0.1:8001/static/css/label.css"
+   ],
+   "external": [],
+   "console": [],
+   "cookies": 0,
+   "screenshot": "p_04162_en_390.png"
+  },
+  {
+   "name": "p_04162_zhTW_390",
+   "url": "http://127.0.0.1:8001/FIA01/9875513-04162?lang=zh-TW",
+   "requestedWidth": 390,
+   "httpStatus": 200,
+   "innerWidth": 390,
+   "clientWidth": 390,
+   "scrollWidth": 390,
+   "docHeight": 2848,
+   "hScroll": false,
+   "mq600": false,
+   "mq960": false,
+   "lang": "zh-TW",
+   "title": "FIA01 9875513-04162 · ETICA",
+   "cards": 8,
+   "cardOrder": [
+    "identification",
+    "label",
+    "manufacturing",
+    "specifications",
+    "certification",
+    "safety",
+    "environmental",
+    "documents"
+   ],
+   "columns": 1,
+   "cardWidth": 358,
+   "overlap": [],
+   "outside": [],
+   "clipped": [],
+   "fieldOverlap": [],
+   "trunc": [],
+   "headerOverlap": false,
+   "cardFields": [
+    {
+     "key": "product_type",
+     "state": "value",
+     "text": "FIA01",
+     "items": [],
+     "h": 34,
+     "lines": 1
+    },
+    {
+     "key": "product_sn",
+     "state": "value",
+     "text": "9875513-04162",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "model",
+     "state": "value",
+     "text": "MOCK-長型號-LONG-MODEL-NAME-0162",
+     "items": [],
+     "h": 51,
+     "lines": 2
+    },
+    {
+     "key": "part_number",
+     "state": "value",
+     "text": "MOCK-PN-0162.ABCDEFGHIJKLMNOPQRSTUV/REV-0001-LONG-PART-NUMBER",
+     "items": [],
+     "h": 77,
+     "lines": 3
+    },
+    {
+     "key": "label_date",
+     "state": "value",
+     "text": "2026-12-04",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "label_version",
+     "state": "value",
+     "text": "2.0-demo",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "last_updated",
+     "state": "value",
+     "text": "2026-12-04 08:30 (UTC+00:00)",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturing_place",
+     "state": "value",
+     "text": "示範地點 Demo Place（模擬）",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturing_date",
+     "state": "value",
+     "text": "2026-12-01",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturer",
+     "state": "value",
+     "text": "示範製造股份有限公司 Demo Manufacturing Ltd.（Mock Data，虛構）",
+     "items": [],
+     "h": 77,
+     "lines": 3
+    },
+    {
+     "key": "voltage",
+     "state": "value",
+     "text": "48 V",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "rated_capacity",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "mass",
+     "state": "value",
+     "text": "1.25 kg",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "chemistry",
+     "state": "value",
+     "text": "示範化學系統 Demo Chemistry（模擬）",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "ul_information",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "other_certifications",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "safety_precautions",
+     "state": "value",
+     "text": "示範文字（Mock），非操作指引。Demo text only, not an instruction.",
+     "items": [
+      "示範文字（Mock），非操作指引。Demo text only, not an instruction."
+     ],
+     "h": 51,
+     "lines": 2
+    },
+    {
+     "key": "extinguishing_agent",
+     "state": "value",
+     "text": "示範值 Demo value（模擬，非建議）",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "hazardous_substances",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "disposal_recycling",
+     "state": "value",
+     "text": "Demo long text (Mock Data) for layout testing only. This paragraph is not a disposal, recycling or handling instruction and does not describe any real product.\n示範長文字（模擬資料），僅用於測試版面換行與中英文混排，並非任何實際產品的廢棄、回收或處理說明。Demo sentence repeated to make the text longer: lorem ipsum style filler text without meaning, used to check wrapping on narrow phone screens and wide desktop screens. 示範用的補充文字，用來確認長段落在手機與桌面版的顯示是否完整且沒有被截斷。",
+     "items": [],
+     "h": 408,
+     "lines": 15
+    },
+    {
+     "key": "collection_symbols",
+     "state": "value",
+     "text": "DEMO-SYMBOL-B（模擬）\nDEMO-SYMBOL-C (Mock)",
+     "items": [
+      "DEMO-SYMBOL-B（模擬）",
+      "DEMO-SYMBOL-C (Mock)"
+     ],
+     "h": 57,
+     "lines": 2
+    },
+    {
+     "key": "documents",
+     "state": "value",
+     "text": "示範文件標題 Demo document（Mock，無檔案）",
+     "items": [
+      "示範文件標題 Demo document（Mock，無檔案）"
+     ],
+     "h": 51,
+     "lines": 2
+    }
+   ],
+   "fieldCount": 22,
+   "mockNotice": {
+    "text": "Mock Data — 本頁所有內容皆為虛構的測試資料，不代表任何產品聲明。",
+    "x": 16,
+    "y": 151,
+    "w": 358,
+    "h": 48,
+    "r": 374,
+    "b": 199,
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "color": "rgb(23, 38, 43)",
+    "background": "rgb(238,244,242)",
+    "ownBackground": "rgba(0, 0, 0, 0)",
+    "textAlign": "start",
+    "padding": "0px",
+    "border": "0px none",
+    "contrast": 13.98,
+    "visible": true,
+    "parent": "MAIN.page"
+   },
+   "demoNotice": {
+    "text": "V2 Demo — 僅為示範資料，非正式產品資訊。",
+    "x": 0,
+    "y": 82,
+    "w": 390,
+    "h": 37,
+    "r": 390,
+    "b": 119,
+    "fontSize": "14px",
+    "fontWeight": "400",
+    "color": "rgb(107, 78, 0)",
+    "background": "rgb(255,246,219)",
+    "ownBackground": "rgb(255, 246, 219)",
+    "textAlign": "center",
+    "padding": "8px 16px",
+    "border": "0px none",
+    "contrast": 7.17,
+    "visible": true,
+    "parent": "BODY."
+   },
+   "mockOverlap": false,
+   "mockBeforeCards": true,
+   "links": [
+    "?lang=en",
+    "?lang=zh-TW"
+   ],
+   "imgs": 0,
+   "scripts": 0,
+   "svgs": 2,
+   "cookie": "",
+   "requests": [
+    "http://127.0.0.1:8001/FIA01/9875513-04162?lang=zh-TW",
+    "http://127.0.0.1:8001/static/css/label.css"
+   ],
+   "external": [],
+   "console": [],
+   "cookies": 0,
+   "screenshot": "p_04162_zhTW_390.png"
+  },
+  {
+   "name": "p_04162_en_1280",
+   "url": "http://127.0.0.1:8001/FIA01/9875513-04162?lang=en",
+   "requestedWidth": 1280,
+   "httpStatus": 200,
+   "innerWidth": 1280,
+   "clientWidth": 1265,
+   "scrollWidth": 1265,
+   "docHeight": 1724,
+   "hScroll": false,
+   "mq600": true,
+   "mq960": true,
+   "lang": "en",
+   "title": "FIA01 9875513-04162 · ETICA",
+   "cards": 8,
+   "cardOrder": [
+    "identification",
+    "label",
+    "manufacturing",
+    "specifications",
+    "certification",
+    "safety",
+    "environmental",
+    "documents"
+   ],
+   "columns": 2,
+   "cardWidth": 496,
+   "overlap": [],
+   "outside": [],
+   "clipped": [],
+   "fieldOverlap": [],
+   "trunc": [],
+   "headerOverlap": false,
+   "cardFields": [
+    {
+     "key": "product_type",
+     "state": "value",
+     "text": "FIA01",
+     "items": [],
+     "h": 34,
+     "lines": 1
+    },
+    {
+     "key": "product_sn",
+     "state": "value",
+     "text": "9875513-04162",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "model",
+     "state": "value",
+     "text": "MOCK-長型號-LONG-MODEL-NAME-0162",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "part_number",
+     "state": "value",
+     "text": "MOCK-PN-0162.ABCDEFGHIJKLMNOPQRSTUV/REV-0001-LONG-PART-NUMBER",
+     "items": [],
+     "h": 51,
+     "lines": 2
+    },
+    {
+     "key": "label_date",
+     "state": "value",
+     "text": "2026-12-04",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "label_version",
+     "state": "value",
+     "text": "2.0-demo",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "last_updated",
+     "state": "value",
+     "text": "2026-12-04 08:30 (UTC+00:00)",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturing_place",
+     "state": "value",
+     "text": "示範地點 Demo Place（模擬）",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturing_date",
+     "state": "value",
+     "text": "2026-12-01",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturer",
+     "state": "value",
+     "text": "示範製造股份有限公司 Demo Manufacturing Ltd.（Mock Data，虛構）",
+     "items": [],
+     "h": 51,
+     "lines": 2
+    },
+    {
+     "key": "voltage",
+     "state": "value",
+     "text": "48 V",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "rated_capacity",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "mass",
+     "state": "value",
+     "text": "1.25 kg",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "chemistry",
+     "state": "value",
+     "text": "示範化學系統 Demo Chemistry（模擬）",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "ul_information",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "other_certifications",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "safety_precautions",
+     "state": "value",
+     "text": "示範文字（Mock），非操作指引。Demo text only, not an instruction.",
+     "items": [
+      "示範文字（Mock），非操作指引。Demo text only, not an instruction."
+     ],
+     "h": 51,
+     "lines": 2
+    },
+    {
+     "key": "extinguishing_agent",
+     "state": "value",
+     "text": "示範值 Demo value（模擬，非建議）",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "hazardous_substances",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "disposal_recycling",
+     "state": "value",
+     "text": "Demo long text (Mock Data) for layout testing only. This paragraph is not a disposal, recycling or handling instruction and does not describe any real product.\n示範長文字（模擬資料），僅用於測試版面換行與中英文混排，並非任何實際產品的廢棄、回收或處理說明。Demo sentence repeated to make the text longer: lorem ipsum style filler text without meaning, used to check wrapping on narrow phone screens and wide desktop screens. 示範用的補充文字，用來確認長段落在手機與桌面版的顯示是否完整且沒有被截斷。",
+     "items": [],
+     "h": 272,
+     "lines": 10
+    },
+    {
+     "key": "collection_symbols",
+     "state": "value",
+     "text": "DEMO-SYMBOL-B（模擬）\nDEMO-SYMBOL-C (Mock)",
+     "items": [
+      "DEMO-SYMBOL-B（模擬）",
+      "DEMO-SYMBOL-C (Mock)"
+     ],
+     "h": 57,
+     "lines": 2
+    },
+    {
+     "key": "documents",
+     "state": "value",
+     "text": "示範文件標題 Demo document（Mock，無檔案）",
+     "items": [
+      "示範文件標題 Demo document（Mock，無檔案）"
+     ],
+     "h": 26,
+     "lines": 1
+    }
+   ],
+   "fieldCount": 22,
+   "mockNotice": {
+    "text": "Mock Data — every value on this page is fictitious test data, not a product claim.",
+    "x": 128.5,
+    "y": 159,
+    "w": 1008,
+    "h": 24,
+    "r": 1136.5,
+    "b": 183,
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "color": "rgb(23, 38, 43)",
+    "background": "rgb(238,244,242)",
+    "ownBackground": "rgba(0, 0, 0, 0)",
+    "textAlign": "start",
+    "padding": "0px",
+    "border": "0px none",
+    "contrast": 13.98,
+    "visible": true,
+    "parent": "MAIN.page"
+   },
+   "demoNotice": {
+    "text": "V2 Demo — sample data only, not actual product information.",
+    "x": 0,
+    "y": 82,
+    "w": 1265,
+    "h": 37,
+    "r": 1265,
+    "b": 119,
+    "fontSize": "14px",
+    "fontWeight": "400",
+    "color": "rgb(107, 78, 0)",
+    "background": "rgb(255,246,219)",
+    "ownBackground": "rgb(255, 246, 219)",
+    "textAlign": "center",
+    "padding": "8px 16px",
+    "border": "0px none",
+    "contrast": 7.17,
+    "visible": true,
+    "parent": "BODY."
+   },
+   "mockOverlap": false,
+   "mockBeforeCards": true,
+   "links": [
+    "?lang=en",
+    "?lang=zh-TW"
+   ],
+   "imgs": 0,
+   "scripts": 0,
+   "svgs": 2,
+   "cookie": "",
+   "requests": [
+    "http://127.0.0.1:8001/FIA01/9875513-04162?lang=en",
+    "http://127.0.0.1:8001/static/css/label.css"
+   ],
+   "external": [],
+   "console": [],
+   "cookies": 0,
+   "screenshot": "p_04162_en_1280.png"
+  },
+  {
+   "name": "p_04162_zhTW_1280",
+   "url": "http://127.0.0.1:8001/FIA01/9875513-04162?lang=zh-TW",
+   "requestedWidth": 1280,
+   "httpStatus": 200,
+   "innerWidth": 1280,
+   "clientWidth": 1265,
+   "scrollWidth": 1265,
+   "docHeight": 1724,
+   "hScroll": false,
+   "mq600": true,
+   "mq960": true,
+   "lang": "zh-TW",
+   "title": "FIA01 9875513-04162 · ETICA",
+   "cards": 8,
+   "cardOrder": [
+    "identification",
+    "label",
+    "manufacturing",
+    "specifications",
+    "certification",
+    "safety",
+    "environmental",
+    "documents"
+   ],
+   "columns": 2,
+   "cardWidth": 496,
+   "overlap": [],
+   "outside": [],
+   "clipped": [],
+   "fieldOverlap": [],
+   "trunc": [],
+   "headerOverlap": false,
+   "cardFields": [
+    {
+     "key": "product_type",
+     "state": "value",
+     "text": "FIA01",
+     "items": [],
+     "h": 34,
+     "lines": 1
+    },
+    {
+     "key": "product_sn",
+     "state": "value",
+     "text": "9875513-04162",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "model",
+     "state": "value",
+     "text": "MOCK-長型號-LONG-MODEL-NAME-0162",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "part_number",
+     "state": "value",
+     "text": "MOCK-PN-0162.ABCDEFGHIJKLMNOPQRSTUV/REV-0001-LONG-PART-NUMBER",
+     "items": [],
+     "h": 51,
+     "lines": 2
+    },
+    {
+     "key": "label_date",
+     "state": "value",
+     "text": "2026-12-04",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "label_version",
+     "state": "value",
+     "text": "2.0-demo",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "last_updated",
+     "state": "value",
+     "text": "2026-12-04 08:30 (UTC+00:00)",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturing_place",
+     "state": "value",
+     "text": "示範地點 Demo Place（模擬）",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturing_date",
+     "state": "value",
+     "text": "2026-12-01",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturer",
+     "state": "value",
+     "text": "示範製造股份有限公司 Demo Manufacturing Ltd.（Mock Data，虛構）",
+     "items": [],
+     "h": 51,
+     "lines": 2
+    },
+    {
+     "key": "voltage",
+     "state": "value",
+     "text": "48 V",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "rated_capacity",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "mass",
+     "state": "value",
+     "text": "1.25 kg",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "chemistry",
+     "state": "value",
+     "text": "示範化學系統 Demo Chemistry（模擬）",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "ul_information",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "other_certifications",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "safety_precautions",
+     "state": "value",
+     "text": "示範文字（Mock），非操作指引。Demo text only, not an instruction.",
+     "items": [
+      "示範文字（Mock），非操作指引。Demo text only, not an instruction."
+     ],
+     "h": 51,
+     "lines": 2
+    },
+    {
+     "key": "extinguishing_agent",
+     "state": "value",
+     "text": "示範值 Demo value（模擬，非建議）",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "hazardous_substances",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "disposal_recycling",
+     "state": "value",
+     "text": "Demo long text (Mock Data) for layout testing only. This paragraph is not a disposal, recycling or handling instruction and does not describe any real product.\n示範長文字（模擬資料），僅用於測試版面換行與中英文混排，並非任何實際產品的廢棄、回收或處理說明。Demo sentence repeated to make the text longer: lorem ipsum style filler text without meaning, used to check wrapping on narrow phone screens and wide desktop screens. 示範用的補充文字，用來確認長段落在手機與桌面版的顯示是否完整且沒有被截斷。",
+     "items": [],
+     "h": 272,
+     "lines": 10
+    },
+    {
+     "key": "collection_symbols",
+     "state": "value",
+     "text": "DEMO-SYMBOL-B（模擬）\nDEMO-SYMBOL-C (Mock)",
+     "items": [
+      "DEMO-SYMBOL-B（模擬）",
+      "DEMO-SYMBOL-C (Mock)"
+     ],
+     "h": 57,
+     "lines": 2
+    },
+    {
+     "key": "documents",
+     "state": "value",
+     "text": "示範文件標題 Demo document（Mock，無檔案）",
+     "items": [
+      "示範文件標題 Demo document（Mock，無檔案）"
+     ],
+     "h": 26,
+     "lines": 1
+    }
+   ],
+   "fieldCount": 22,
+   "mockNotice": {
+    "text": "Mock Data — 本頁所有內容皆為虛構的測試資料，不代表任何產品聲明。",
+    "x": 128.5,
+    "y": 159,
+    "w": 1008,
+    "h": 24,
+    "r": 1136.5,
+    "b": 183,
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "color": "rgb(23, 38, 43)",
+    "background": "rgb(238,244,242)",
+    "ownBackground": "rgba(0, 0, 0, 0)",
+    "textAlign": "start",
+    "padding": "0px",
+    "border": "0px none",
+    "contrast": 13.98,
+    "visible": true,
+    "parent": "MAIN.page"
+   },
+   "demoNotice": {
+    "text": "V2 Demo — 僅為示範資料，非正式產品資訊。",
+    "x": 0,
+    "y": 82,
+    "w": 1265,
+    "h": 37,
+    "r": 1265,
+    "b": 119,
+    "fontSize": "14px",
+    "fontWeight": "400",
+    "color": "rgb(107, 78, 0)",
+    "background": "rgb(255,246,219)",
+    "ownBackground": "rgb(255, 246, 219)",
+    "textAlign": "center",
+    "padding": "8px 16px",
+    "border": "0px none",
+    "contrast": 7.17,
+    "visible": true,
+    "parent": "BODY."
+   },
+   "mockOverlap": false,
+   "mockBeforeCards": true,
+   "links": [
+    "?lang=en",
+    "?lang=zh-TW"
+   ],
+   "imgs": 0,
+   "scripts": 0,
+   "svgs": 2,
+   "cookie": "",
+   "requests": [
+    "http://127.0.0.1:8001/FIA01/9875513-04162?lang=zh-TW",
+    "http://127.0.0.1:8001/static/css/label.css"
+   ],
+   "external": [],
+   "console": [],
+   "cookies": 0,
+   "screenshot": "p_04162_zhTW_1280.png"
+  },
+  {
+   "name": "p_04158_en_360",
+   "url": "http://127.0.0.1:8001/FIA01/9875513-04158?lang=en",
+   "requestedWidth": 360,
+   "httpStatus": 200,
+   "innerWidth": 360,
+   "clientWidth": 360,
+   "scrollWidth": 360,
+   "docHeight": 2555,
+   "hScroll": false,
+   "mq600": false,
+   "mq960": false,
+   "lang": "en",
+   "title": "FIA01 9875513-04158 · ETICA",
+   "cards": 8,
+   "cardOrder": [
+    "identification",
+    "label",
+    "manufacturing",
+    "specifications",
+    "certification",
+    "safety",
+    "environmental",
+    "documents"
+   ],
+   "columns": 1,
+   "cardWidth": 328,
+   "overlap": [],
+   "outside": [],
+   "clipped": [],
+   "fieldOverlap": [],
+   "trunc": [],
+   "headerOverlap": false,
+   "cardFields": [
+    {
+     "key": "product_type",
+     "state": "value",
+     "text": "FIA01",
+     "items": [],
+     "h": 34,
+     "lines": 1
+    },
+    {
+     "key": "product_sn",
+     "state": "value",
+     "text": "9875513-04158",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "model",
+     "state": "value",
+     "text": "MOCK-MODEL-A1",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "part_number",
+     "state": "value",
+     "text": "MOCK-PN-0001",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "label_date",
+     "state": "value",
+     "text": "2026-11-30",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "label_version",
+     "state": "value",
+     "text": "1.0",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "last_updated",
+     "state": "value",
+     "text": "2026-11-30 10:00 (UTC+08:00)",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturing_place",
+     "state": "value",
+     "text": "Demo Place A (Mock)",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturing_date",
+     "state": "value",
+     "text": "2026-11-20",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturer",
+     "state": "value",
+     "text": "Demo Manufacturer Co. (Mock Data)",
+     "items": [],
+     "h": 51,
+     "lines": 2
+    },
+    {
+     "key": "voltage",
+     "state": "value",
+     "text": "3.6 V",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "rated_capacity",
+     "state": "value",
+     "text": "2600 mAh",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "mass",
+     "state": "value",
+     "text": "45.50 g",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "chemistry",
+     "state": "value",
+     "text": "Demo Chemistry X (Mock)",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "ul_information",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "other_certifications",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "safety_precautions",
+     "state": "value",
+     "text": "Demo text 1 (Mock, not an instruction)\nDemo text 2 (Mock, not an instruction)",
+     "items": [
+      "Demo text 1 (Mock, not an instruction)",
+      "Demo text 2 (Mock, not an instruction)"
+     ],
+     "h": 108,
+     "lines": 4
+    },
+    {
+     "key": "extinguishing_agent",
+     "state": "value",
+     "text": "Demo value (Mock, not guidance)",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "hazardous_substances",
+     "state": "value",
+     "text": "Demo substance A (Mock)\nDemo substance B (Mock)",
+     "items": [
+      "Demo substance A (Mock)",
+      "Demo substance B (Mock)"
+     ],
+     "h": 57,
+     "lines": 2
+    },
+    {
+     "key": "disposal_recycling",
+     "state": "value",
+     "text": "Demo text only (Mock Data). This is not a disposal or recycling instruction.",
+     "items": [],
+     "h": 82,
+     "lines": 3
+    },
+    {
+     "key": "collection_symbols",
+     "state": "value",
+     "text": "DEMO-SYMBOL-A (Mock)",
+     "items": [
+      "DEMO-SYMBOL-A (Mock)"
+     ],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "documents",
+     "state": "value",
+     "text": "Demo document title A (Mock, no file)\nDemo document title B (Mock, no file)",
+     "items": [
+      "Demo document title A (Mock, no file)",
+      "Demo document title B (Mock, no file)"
+     ],
+     "h": 108,
+     "lines": 4
+    }
+   ],
+   "fieldCount": 22,
+   "mockNotice": {
+    "text": "Mock Data — every value on this page is fictitious test data, not a product claim.",
+    "x": 16,
+    "y": 172,
+    "w": 328,
+    "h": 48,
+    "r": 344,
+    "b": 220,
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "color": "rgb(23, 38, 43)",
+    "background": "rgb(238,244,242)",
+    "ownBackground": "rgba(0, 0, 0, 0)",
+    "textAlign": "start",
+    "padding": "0px",
+    "border": "0px none",
+    "contrast": 13.98,
+    "visible": true,
+    "parent": "MAIN.page"
+   },
+   "demoNotice": {
+    "text": "V2 Demo — sample data only, not actual product information.",
+    "x": 0,
+    "y": 82,
+    "w": 360,
+    "h": 58,
+    "r": 360,
+    "b": 140,
+    "fontSize": "14px",
+    "fontWeight": "400",
+    "color": "rgb(107, 78, 0)",
+    "background": "rgb(255,246,219)",
+    "ownBackground": "rgb(255, 246, 219)",
+    "textAlign": "center",
+    "padding": "8px 16px",
+    "border": "0px none",
+    "contrast": 7.17,
+    "visible": true,
+    "parent": "BODY."
+   },
+   "mockOverlap": false,
+   "mockBeforeCards": true,
+   "links": [
+    "?lang=en",
+    "?lang=zh-TW"
+   ],
+   "imgs": 0,
+   "scripts": 0,
+   "svgs": 2,
+   "cookie": "",
+   "requests": [
+    "http://127.0.0.1:8001/FIA01/9875513-04158?lang=en",
+    "http://127.0.0.1:8001/static/css/label.css"
+   ],
+   "external": [],
+   "console": [],
+   "cookies": 0,
+   "screenshot": "p_04158_en_360.png"
+  },
+  {
+   "name": "p_04158_zhTW_360",
+   "url": "http://127.0.0.1:8001/FIA01/9875513-04158?lang=zh-TW",
+   "requestedWidth": 360,
+   "httpStatus": 200,
+   "innerWidth": 360,
+   "clientWidth": 360,
+   "scrollWidth": 360,
+   "docHeight": 2534,
+   "hScroll": false,
+   "mq600": false,
+   "mq960": false,
+   "lang": "zh-TW",
+   "title": "FIA01 9875513-04158 · ETICA",
+   "cards": 8,
+   "cardOrder": [
+    "identification",
+    "label",
+    "manufacturing",
+    "specifications",
+    "certification",
+    "safety",
+    "environmental",
+    "documents"
+   ],
+   "columns": 1,
+   "cardWidth": 328,
+   "overlap": [],
+   "outside": [],
+   "clipped": [],
+   "fieldOverlap": [],
+   "trunc": [],
+   "headerOverlap": false,
+   "cardFields": [
+    {
+     "key": "product_type",
+     "state": "value",
+     "text": "FIA01",
+     "items": [],
+     "h": 34,
+     "lines": 1
+    },
+    {
+     "key": "product_sn",
+     "state": "value",
+     "text": "9875513-04158",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "model",
+     "state": "value",
+     "text": "MOCK-MODEL-A1",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "part_number",
+     "state": "value",
+     "text": "MOCK-PN-0001",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "label_date",
+     "state": "value",
+     "text": "2026-11-30",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "label_version",
+     "state": "value",
+     "text": "1.0",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "last_updated",
+     "state": "value",
+     "text": "2026-11-30 10:00 (UTC+08:00)",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturing_place",
+     "state": "value",
+     "text": "Demo Place A (Mock)",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturing_date",
+     "state": "value",
+     "text": "2026-11-20",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturer",
+     "state": "value",
+     "text": "Demo Manufacturer Co. (Mock Data)",
+     "items": [],
+     "h": 51,
+     "lines": 2
+    },
+    {
+     "key": "voltage",
+     "state": "value",
+     "text": "3.6 V",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "rated_capacity",
+     "state": "value",
+     "text": "2600 mAh",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "mass",
+     "state": "value",
+     "text": "45.50 g",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "chemistry",
+     "state": "value",
+     "text": "Demo Chemistry X (Mock)",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "ul_information",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "other_certifications",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "safety_precautions",
+     "state": "value",
+     "text": "Demo text 1 (Mock, not an instruction)\nDemo text 2 (Mock, not an instruction)",
+     "items": [
+      "Demo text 1 (Mock, not an instruction)",
+      "Demo text 2 (Mock, not an instruction)"
+     ],
+     "h": 108,
+     "lines": 4
+    },
+    {
+     "key": "extinguishing_agent",
+     "state": "value",
+     "text": "Demo value (Mock, not guidance)",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "hazardous_substances",
+     "state": "value",
+     "text": "Demo substance A (Mock)\nDemo substance B (Mock)",
+     "items": [
+      "Demo substance A (Mock)",
+      "Demo substance B (Mock)"
+     ],
+     "h": 57,
+     "lines": 2
+    },
+    {
+     "key": "disposal_recycling",
+     "state": "value",
+     "text": "Demo text only (Mock Data). This is not a disposal or recycling instruction.",
+     "items": [],
+     "h": 82,
+     "lines": 3
+    },
+    {
+     "key": "collection_symbols",
+     "state": "value",
+     "text": "DEMO-SYMBOL-A (Mock)",
+     "items": [
+      "DEMO-SYMBOL-A (Mock)"
+     ],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "documents",
+     "state": "value",
+     "text": "Demo document title A (Mock, no file)\nDemo document title B (Mock, no file)",
+     "items": [
+      "Demo document title A (Mock, no file)",
+      "Demo document title B (Mock, no file)"
+     ],
+     "h": 108,
+     "lines": 4
+    }
+   ],
+   "fieldCount": 22,
+   "mockNotice": {
+    "text": "Mock Data — 本頁所有內容皆為虛構的測試資料，不代表任何產品聲明。",
+    "x": 16,
+    "y": 151,
+    "w": 328,
+    "h": 48,
+    "r": 344,
+    "b": 199,
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "color": "rgb(23, 38, 43)",
+    "background": "rgb(238,244,242)",
+    "ownBackground": "rgba(0, 0, 0, 0)",
+    "textAlign": "start",
+    "padding": "0px",
+    "border": "0px none",
+    "contrast": 13.98,
+    "visible": true,
+    "parent": "MAIN.page"
+   },
+   "demoNotice": {
+    "text": "V2 Demo — 僅為示範資料，非正式產品資訊。",
+    "x": 0,
+    "y": 82,
+    "w": 360,
+    "h": 37,
+    "r": 360,
+    "b": 119,
+    "fontSize": "14px",
+    "fontWeight": "400",
+    "color": "rgb(107, 78, 0)",
+    "background": "rgb(255,246,219)",
+    "ownBackground": "rgb(255, 246, 219)",
+    "textAlign": "center",
+    "padding": "8px 16px",
+    "border": "0px none",
+    "contrast": 7.17,
+    "visible": true,
+    "parent": "BODY."
+   },
+   "mockOverlap": false,
+   "mockBeforeCards": true,
+   "links": [
+    "?lang=en",
+    "?lang=zh-TW"
+   ],
+   "imgs": 0,
+   "scripts": 0,
+   "svgs": 2,
+   "cookie": "",
+   "requests": [
+    "http://127.0.0.1:8001/FIA01/9875513-04158?lang=zh-TW",
+    "http://127.0.0.1:8001/static/css/label.css"
+   ],
+   "external": [],
+   "console": [],
+   "cookies": 0,
+   "screenshot": "p_04158_zhTW_360.png"
+  },
+  {
+   "name": "p_04158_en_1920",
+   "url": "http://127.0.0.1:8001/FIA01/9875513-04158?lang=en",
+   "requestedWidth": 1920,
+   "httpStatus": 200,
+   "innerWidth": 1920,
+   "clientWidth": 1905,
+   "scrollWidth": 1905,
+   "docHeight": 1487,
+   "hScroll": false,
+   "mq600": true,
+   "mq960": true,
+   "lang": "en",
+   "title": "FIA01 9875513-04158 · ETICA",
+   "cards": 8,
+   "cardOrder": [
+    "identification",
+    "label",
+    "manufacturing",
+    "specifications",
+    "certification",
+    "safety",
+    "environmental",
+    "documents"
+   ],
+   "columns": 2,
+   "cardWidth": 496,
+   "overlap": [],
+   "outside": [],
+   "clipped": [],
+   "fieldOverlap": [],
+   "trunc": [],
+   "headerOverlap": false,
+   "cardFields": [
+    {
+     "key": "product_type",
+     "state": "value",
+     "text": "FIA01",
+     "items": [],
+     "h": 34,
+     "lines": 1
+    },
+    {
+     "key": "product_sn",
+     "state": "value",
+     "text": "9875513-04158",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "model",
+     "state": "value",
+     "text": "MOCK-MODEL-A1",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "part_number",
+     "state": "value",
+     "text": "MOCK-PN-0001",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "label_date",
+     "state": "value",
+     "text": "2026-11-30",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "label_version",
+     "state": "value",
+     "text": "1.0",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "last_updated",
+     "state": "value",
+     "text": "2026-11-30 10:00 (UTC+08:00)",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturing_place",
+     "state": "value",
+     "text": "Demo Place A (Mock)",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturing_date",
+     "state": "value",
+     "text": "2026-11-20",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturer",
+     "state": "value",
+     "text": "Demo Manufacturer Co. (Mock Data)",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "voltage",
+     "state": "value",
+     "text": "3.6 V",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "rated_capacity",
+     "state": "value",
+     "text": "2600 mAh",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "mass",
+     "state": "value",
+     "text": "45.50 g",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "chemistry",
+     "state": "value",
+     "text": "Demo Chemistry X (Mock)",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "ul_information",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "other_certifications",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "safety_precautions",
+     "state": "value",
+     "text": "Demo text 1 (Mock, not an instruction)\nDemo text 2 (Mock, not an instruction)",
+     "items": [
+      "Demo text 1 (Mock, not an instruction)",
+      "Demo text 2 (Mock, not an instruction)"
+     ],
+     "h": 57,
+     "lines": 2
+    },
+    {
+     "key": "extinguishing_agent",
+     "state": "value",
+     "text": "Demo value (Mock, not guidance)",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "hazardous_substances",
+     "state": "value",
+     "text": "Demo substance A (Mock)\nDemo substance B (Mock)",
+     "items": [
+      "Demo substance A (Mock)",
+      "Demo substance B (Mock)"
+     ],
+     "h": 57,
+     "lines": 2
+    },
+    {
+     "key": "disposal_recycling",
+     "state": "value",
+     "text": "Demo text only (Mock Data). This is not a disposal or recycling instruction.",
+     "items": [],
+     "h": 54,
+     "lines": 2
+    },
+    {
+     "key": "collection_symbols",
+     "state": "value",
+     "text": "DEMO-SYMBOL-A (Mock)",
+     "items": [
+      "DEMO-SYMBOL-A (Mock)"
+     ],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "documents",
+     "state": "value",
+     "text": "Demo document title A (Mock, no file)\nDemo document title B (Mock, no file)",
+     "items": [
+      "Demo document title A (Mock, no file)",
+      "Demo document title B (Mock, no file)"
+     ],
+     "h": 57,
+     "lines": 2
+    }
+   ],
+   "fieldCount": 22,
+   "mockNotice": {
+    "text": "Mock Data — every value on this page is fictitious test data, not a product claim.",
+    "x": 448.5,
+    "y": 159,
+    "w": 1008,
+    "h": 24,
+    "r": 1456.5,
+    "b": 183,
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "color": "rgb(23, 38, 43)",
+    "background": "rgb(238,244,242)",
+    "ownBackground": "rgba(0, 0, 0, 0)",
+    "textAlign": "start",
+    "padding": "0px",
+    "border": "0px none",
+    "contrast": 13.98,
+    "visible": true,
+    "parent": "MAIN.page"
+   },
+   "demoNotice": {
+    "text": "V2 Demo — sample data only, not actual product information.",
+    "x": 0,
+    "y": 82,
+    "w": 1905,
+    "h": 37,
+    "r": 1905,
+    "b": 119,
+    "fontSize": "14px",
+    "fontWeight": "400",
+    "color": "rgb(107, 78, 0)",
+    "background": "rgb(255,246,219)",
+    "ownBackground": "rgb(255, 246, 219)",
+    "textAlign": "center",
+    "padding": "8px 16px",
+    "border": "0px none",
+    "contrast": 7.17,
+    "visible": true,
+    "parent": "BODY."
+   },
+   "mockOverlap": false,
+   "mockBeforeCards": true,
+   "links": [
+    "?lang=en",
+    "?lang=zh-TW"
+   ],
+   "imgs": 0,
+   "scripts": 0,
+   "svgs": 2,
+   "cookie": "",
+   "requests": [
+    "http://127.0.0.1:8001/FIA01/9875513-04158?lang=en",
+    "http://127.0.0.1:8001/static/css/label.css"
+   ],
+   "external": [],
+   "console": [],
+   "cookies": 0,
+   "screenshot": "p_04158_en_1920.png"
+  },
+  {
+   "name": "p_04158_zhTW_1920",
+   "url": "http://127.0.0.1:8001/FIA01/9875513-04158?lang=zh-TW",
+   "requestedWidth": 1920,
+   "httpStatus": 200,
+   "innerWidth": 1920,
+   "clientWidth": 1905,
+   "scrollWidth": 1905,
+   "docHeight": 1487,
+   "hScroll": false,
+   "mq600": true,
+   "mq960": true,
+   "lang": "zh-TW",
+   "title": "FIA01 9875513-04158 · ETICA",
+   "cards": 8,
+   "cardOrder": [
+    "identification",
+    "label",
+    "manufacturing",
+    "specifications",
+    "certification",
+    "safety",
+    "environmental",
+    "documents"
+   ],
+   "columns": 2,
+   "cardWidth": 496,
+   "overlap": [],
+   "outside": [],
+   "clipped": [],
+   "fieldOverlap": [],
+   "trunc": [],
+   "headerOverlap": false,
+   "cardFields": [
+    {
+     "key": "product_type",
+     "state": "value",
+     "text": "FIA01",
+     "items": [],
+     "h": 34,
+     "lines": 1
+    },
+    {
+     "key": "product_sn",
+     "state": "value",
+     "text": "9875513-04158",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "model",
+     "state": "value",
+     "text": "MOCK-MODEL-A1",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "part_number",
+     "state": "value",
+     "text": "MOCK-PN-0001",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "label_date",
+     "state": "value",
+     "text": "2026-11-30",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "label_version",
+     "state": "value",
+     "text": "1.0",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "last_updated",
+     "state": "value",
+     "text": "2026-11-30 10:00 (UTC+08:00)",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturing_place",
+     "state": "value",
+     "text": "Demo Place A (Mock)",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturing_date",
+     "state": "value",
+     "text": "2026-11-20",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturer",
+     "state": "value",
+     "text": "Demo Manufacturer Co. (Mock Data)",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "voltage",
+     "state": "value",
+     "text": "3.6 V",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "rated_capacity",
+     "state": "value",
+     "text": "2600 mAh",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "mass",
+     "state": "value",
+     "text": "45.50 g",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "chemistry",
+     "state": "value",
+     "text": "Demo Chemistry X (Mock)",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "ul_information",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "other_certifications",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "safety_precautions",
+     "state": "value",
+     "text": "Demo text 1 (Mock, not an instruction)\nDemo text 2 (Mock, not an instruction)",
+     "items": [
+      "Demo text 1 (Mock, not an instruction)",
+      "Demo text 2 (Mock, not an instruction)"
+     ],
+     "h": 57,
+     "lines": 2
+    },
+    {
+     "key": "extinguishing_agent",
+     "state": "value",
+     "text": "Demo value (Mock, not guidance)",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "hazardous_substances",
+     "state": "value",
+     "text": "Demo substance A (Mock)\nDemo substance B (Mock)",
+     "items": [
+      "Demo substance A (Mock)",
+      "Demo substance B (Mock)"
+     ],
+     "h": 57,
+     "lines": 2
+    },
+    {
+     "key": "disposal_recycling",
+     "state": "value",
+     "text": "Demo text only (Mock Data). This is not a disposal or recycling instruction.",
+     "items": [],
+     "h": 54,
+     "lines": 2
+    },
+    {
+     "key": "collection_symbols",
+     "state": "value",
+     "text": "DEMO-SYMBOL-A (Mock)",
+     "items": [
+      "DEMO-SYMBOL-A (Mock)"
+     ],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "documents",
+     "state": "value",
+     "text": "Demo document title A (Mock, no file)\nDemo document title B (Mock, no file)",
+     "items": [
+      "Demo document title A (Mock, no file)",
+      "Demo document title B (Mock, no file)"
+     ],
+     "h": 57,
+     "lines": 2
+    }
+   ],
+   "fieldCount": 22,
+   "mockNotice": {
+    "text": "Mock Data — 本頁所有內容皆為虛構的測試資料，不代表任何產品聲明。",
+    "x": 448.5,
+    "y": 159,
+    "w": 1008,
+    "h": 24,
+    "r": 1456.5,
+    "b": 183,
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "color": "rgb(23, 38, 43)",
+    "background": "rgb(238,244,242)",
+    "ownBackground": "rgba(0, 0, 0, 0)",
+    "textAlign": "start",
+    "padding": "0px",
+    "border": "0px none",
+    "contrast": 13.98,
+    "visible": true,
+    "parent": "MAIN.page"
+   },
+   "demoNotice": {
+    "text": "V2 Demo — 僅為示範資料，非正式產品資訊。",
+    "x": 0,
+    "y": 82,
+    "w": 1905,
+    "h": 37,
+    "r": 1905,
+    "b": 119,
+    "fontSize": "14px",
+    "fontWeight": "400",
+    "color": "rgb(107, 78, 0)",
+    "background": "rgb(255,246,219)",
+    "ownBackground": "rgb(255, 246, 219)",
+    "textAlign": "center",
+    "padding": "8px 16px",
+    "border": "0px none",
+    "contrast": 7.17,
+    "visible": true,
+    "parent": "BODY."
+   },
+   "mockOverlap": false,
+   "mockBeforeCards": true,
+   "links": [
+    "?lang=en",
+    "?lang=zh-TW"
+   ],
+   "imgs": 0,
+   "scripts": 0,
+   "svgs": 2,
+   "cookie": "",
+   "requests": [
+    "http://127.0.0.1:8001/FIA01/9875513-04158?lang=zh-TW",
+    "http://127.0.0.1:8001/static/css/label.css"
+   ],
+   "external": [],
+   "console": [],
+   "cookies": 0,
+   "screenshot": "p_04158_zhTW_1920.png"
+  },
+  {
+   "name": "p_04162_en_360",
+   "url": "http://127.0.0.1:8001/FIA01/9875513-04162?lang=en",
+   "requestedWidth": 360,
+   "httpStatus": 200,
+   "innerWidth": 360,
+   "clientWidth": 360,
+   "scrollWidth": 360,
+   "docHeight": 2973,
+   "hScroll": false,
+   "mq600": false,
+   "mq960": false,
+   "lang": "en",
+   "title": "FIA01 9875513-04162 · ETICA",
+   "cards": 8,
+   "cardOrder": [
+    "identification",
+    "label",
+    "manufacturing",
+    "specifications",
+    "certification",
+    "safety",
+    "environmental",
+    "documents"
+   ],
+   "columns": 1,
+   "cardWidth": 328,
+   "overlap": [],
+   "outside": [],
+   "clipped": [],
+   "fieldOverlap": [],
+   "trunc": [],
+   "headerOverlap": false,
+   "cardFields": [
+    {
+     "key": "product_type",
+     "state": "value",
+     "text": "FIA01",
+     "items": [],
+     "h": 34,
+     "lines": 1
+    },
+    {
+     "key": "product_sn",
+     "state": "value",
+     "text": "9875513-04162",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "model",
+     "state": "value",
+     "text": "MOCK-長型號-LONG-MODEL-NAME-0162",
+     "items": [],
+     "h": 51,
+     "lines": 2
+    },
+    {
+     "key": "part_number",
+     "state": "value",
+     "text": "MOCK-PN-0162.ABCDEFGHIJKLMNOPQRSTUV/REV-0001-LONG-PART-NUMBER",
+     "items": [],
+     "h": 102,
+     "lines": 4
+    },
+    {
+     "key": "label_date",
+     "state": "value",
+     "text": "2026-12-04",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "label_version",
+     "state": "value",
+     "text": "2.0-demo",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "last_updated",
+     "state": "value",
+     "text": "2026-12-04 08:30 (UTC+00:00)",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturing_place",
+     "state": "value",
+     "text": "示範地點 Demo Place（模擬）",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturing_date",
+     "state": "value",
+     "text": "2026-12-01",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturer",
+     "state": "value",
+     "text": "示範製造股份有限公司 Demo Manufacturing Ltd.（Mock Data，虛構）",
+     "items": [],
+     "h": 77,
+     "lines": 3
+    },
+    {
+     "key": "voltage",
+     "state": "value",
+     "text": "48 V",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "rated_capacity",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "mass",
+     "state": "value",
+     "text": "1.25 kg",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "chemistry",
+     "state": "value",
+     "text": "示範化學系統 Demo Chemistry（模擬）",
+     "items": [],
+     "h": 51,
+     "lines": 2
+    },
+    {
+     "key": "ul_information",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "other_certifications",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "safety_precautions",
+     "state": "value",
+     "text": "示範文字（Mock），非操作指引。Demo text only, not an instruction.",
+     "items": [
+      "示範文字（Mock），非操作指引。Demo text only, not an instruction."
+     ],
+     "h": 51,
+     "lines": 2
+    },
+    {
+     "key": "extinguishing_agent",
+     "state": "value",
+     "text": "示範值 Demo value（模擬，非建議）",
+     "items": [],
+     "h": 51,
+     "lines": 2
+    },
+    {
+     "key": "hazardous_substances",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "disposal_recycling",
+     "state": "value",
+     "text": "Demo long text (Mock Data) for layout testing only. This paragraph is not a disposal, recycling or handling instruction and does not describe any real product.\n示範長文字（模擬資料），僅用於測試版面換行與中英文混排，並非任何實際產品的廢棄、回收或處理說明。Demo sentence repeated to make the text longer: lorem ipsum style filler text without meaning, used to check wrapping on narrow phone screens and wide desktop screens. 示範用的補充文字，用來確認長段落在手機與桌面版的顯示是否完整且沒有被截斷。",
+     "items": [],
+     "h": 435,
+     "lines": 16
+    },
+    {
+     "key": "collection_symbols",
+     "state": "value",
+     "text": "DEMO-SYMBOL-B（模擬）\nDEMO-SYMBOL-C (Mock)",
+     "items": [
+      "DEMO-SYMBOL-B（模擬）",
+      "DEMO-SYMBOL-C (Mock)"
+     ],
+     "h": 57,
+     "lines": 2
+    },
+    {
+     "key": "documents",
+     "state": "value",
+     "text": "示範文件標題 Demo document（Mock，無檔案）",
+     "items": [
+      "示範文件標題 Demo document（Mock，無檔案）"
+     ],
+     "h": 51,
+     "lines": 2
+    }
+   ],
+   "fieldCount": 22,
+   "mockNotice": {
+    "text": "Mock Data — every value on this page is fictitious test data, not a product claim.",
+    "x": 16,
+    "y": 172,
+    "w": 328,
+    "h": 48,
+    "r": 344,
+    "b": 220,
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "color": "rgb(23, 38, 43)",
+    "background": "rgb(238,244,242)",
+    "ownBackground": "rgba(0, 0, 0, 0)",
+    "textAlign": "start",
+    "padding": "0px",
+    "border": "0px none",
+    "contrast": 13.98,
+    "visible": true,
+    "parent": "MAIN.page"
+   },
+   "demoNotice": {
+    "text": "V2 Demo — sample data only, not actual product information.",
+    "x": 0,
+    "y": 82,
+    "w": 360,
+    "h": 58,
+    "r": 360,
+    "b": 140,
+    "fontSize": "14px",
+    "fontWeight": "400",
+    "color": "rgb(107, 78, 0)",
+    "background": "rgb(255,246,219)",
+    "ownBackground": "rgb(255, 246, 219)",
+    "textAlign": "center",
+    "padding": "8px 16px",
+    "border": "0px none",
+    "contrast": 7.17,
+    "visible": true,
+    "parent": "BODY."
+   },
+   "mockOverlap": false,
+   "mockBeforeCards": true,
+   "links": [
+    "?lang=en",
+    "?lang=zh-TW"
+   ],
+   "imgs": 0,
+   "scripts": 0,
+   "svgs": 2,
+   "cookie": "",
+   "requests": [
+    "http://127.0.0.1:8001/FIA01/9875513-04162?lang=en",
+    "http://127.0.0.1:8001/static/css/label.css"
+   ],
+   "external": [],
+   "console": [],
+   "cookies": 0,
+   "screenshot": "p_04162_en_360.png"
+  },
+  {
+   "name": "p_04162_zhTW_360",
+   "url": "http://127.0.0.1:8001/FIA01/9875513-04162?lang=zh-TW",
+   "requestedWidth": 360,
+   "httpStatus": 200,
+   "innerWidth": 360,
+   "clientWidth": 360,
+   "scrollWidth": 360,
+   "docHeight": 2952,
+   "hScroll": false,
+   "mq600": false,
+   "mq960": false,
+   "lang": "zh-TW",
+   "title": "FIA01 9875513-04162 · ETICA",
+   "cards": 8,
+   "cardOrder": [
+    "identification",
+    "label",
+    "manufacturing",
+    "specifications",
+    "certification",
+    "safety",
+    "environmental",
+    "documents"
+   ],
+   "columns": 1,
+   "cardWidth": 328,
+   "overlap": [],
+   "outside": [],
+   "clipped": [],
+   "fieldOverlap": [],
+   "trunc": [],
+   "headerOverlap": false,
+   "cardFields": [
+    {
+     "key": "product_type",
+     "state": "value",
+     "text": "FIA01",
+     "items": [],
+     "h": 34,
+     "lines": 1
+    },
+    {
+     "key": "product_sn",
+     "state": "value",
+     "text": "9875513-04162",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "model",
+     "state": "value",
+     "text": "MOCK-長型號-LONG-MODEL-NAME-0162",
+     "items": [],
+     "h": 51,
+     "lines": 2
+    },
+    {
+     "key": "part_number",
+     "state": "value",
+     "text": "MOCK-PN-0162.ABCDEFGHIJKLMNOPQRSTUV/REV-0001-LONG-PART-NUMBER",
+     "items": [],
+     "h": 102,
+     "lines": 4
+    },
+    {
+     "key": "label_date",
+     "state": "value",
+     "text": "2026-12-04",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "label_version",
+     "state": "value",
+     "text": "2.0-demo",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "last_updated",
+     "state": "value",
+     "text": "2026-12-04 08:30 (UTC+00:00)",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturing_place",
+     "state": "value",
+     "text": "示範地點 Demo Place（模擬）",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturing_date",
+     "state": "value",
+     "text": "2026-12-01",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturer",
+     "state": "value",
+     "text": "示範製造股份有限公司 Demo Manufacturing Ltd.（Mock Data，虛構）",
+     "items": [],
+     "h": 77,
+     "lines": 3
+    },
+    {
+     "key": "voltage",
+     "state": "value",
+     "text": "48 V",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "rated_capacity",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "mass",
+     "state": "value",
+     "text": "1.25 kg",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "chemistry",
+     "state": "value",
+     "text": "示範化學系統 Demo Chemistry（模擬）",
+     "items": [],
+     "h": 51,
+     "lines": 2
+    },
+    {
+     "key": "ul_information",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "other_certifications",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "safety_precautions",
+     "state": "value",
+     "text": "示範文字（Mock），非操作指引。Demo text only, not an instruction.",
+     "items": [
+      "示範文字（Mock），非操作指引。Demo text only, not an instruction."
+     ],
+     "h": 51,
+     "lines": 2
+    },
+    {
+     "key": "extinguishing_agent",
+     "state": "value",
+     "text": "示範值 Demo value（模擬，非建議）",
+     "items": [],
+     "h": 51,
+     "lines": 2
+    },
+    {
+     "key": "hazardous_substances",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "disposal_recycling",
+     "state": "value",
+     "text": "Demo long text (Mock Data) for layout testing only. This paragraph is not a disposal, recycling or handling instruction and does not describe any real product.\n示範長文字（模擬資料），僅用於測試版面換行與中英文混排，並非任何實際產品的廢棄、回收或處理說明。Demo sentence repeated to make the text longer: lorem ipsum style filler text without meaning, used to check wrapping on narrow phone screens and wide desktop screens. 示範用的補充文字，用來確認長段落在手機與桌面版的顯示是否完整且沒有被截斷。",
+     "items": [],
+     "h": 435,
+     "lines": 16
+    },
+    {
+     "key": "collection_symbols",
+     "state": "value",
+     "text": "DEMO-SYMBOL-B（模擬）\nDEMO-SYMBOL-C (Mock)",
+     "items": [
+      "DEMO-SYMBOL-B（模擬）",
+      "DEMO-SYMBOL-C (Mock)"
+     ],
+     "h": 57,
+     "lines": 2
+    },
+    {
+     "key": "documents",
+     "state": "value",
+     "text": "示範文件標題 Demo document（Mock，無檔案）",
+     "items": [
+      "示範文件標題 Demo document（Mock，無檔案）"
+     ],
+     "h": 51,
+     "lines": 2
+    }
+   ],
+   "fieldCount": 22,
+   "mockNotice": {
+    "text": "Mock Data — 本頁所有內容皆為虛構的測試資料，不代表任何產品聲明。",
+    "x": 16,
+    "y": 151,
+    "w": 328,
+    "h": 48,
+    "r": 344,
+    "b": 199,
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "color": "rgb(23, 38, 43)",
+    "background": "rgb(238,244,242)",
+    "ownBackground": "rgba(0, 0, 0, 0)",
+    "textAlign": "start",
+    "padding": "0px",
+    "border": "0px none",
+    "contrast": 13.98,
+    "visible": true,
+    "parent": "MAIN.page"
+   },
+   "demoNotice": {
+    "text": "V2 Demo — 僅為示範資料，非正式產品資訊。",
+    "x": 0,
+    "y": 82,
+    "w": 360,
+    "h": 37,
+    "r": 360,
+    "b": 119,
+    "fontSize": "14px",
+    "fontWeight": "400",
+    "color": "rgb(107, 78, 0)",
+    "background": "rgb(255,246,219)",
+    "ownBackground": "rgb(255, 246, 219)",
+    "textAlign": "center",
+    "padding": "8px 16px",
+    "border": "0px none",
+    "contrast": 7.17,
+    "visible": true,
+    "parent": "BODY."
+   },
+   "mockOverlap": false,
+   "mockBeforeCards": true,
+   "links": [
+    "?lang=en",
+    "?lang=zh-TW"
+   ],
+   "imgs": 0,
+   "scripts": 0,
+   "svgs": 2,
+   "cookie": "",
+   "requests": [
+    "http://127.0.0.1:8001/FIA01/9875513-04162?lang=zh-TW",
+    "http://127.0.0.1:8001/static/css/label.css"
+   ],
+   "external": [],
+   "console": [],
+   "cookies": 0,
+   "screenshot": "p_04162_zhTW_360.png"
+  },
+  {
+   "name": "p_04162_en_1920",
+   "url": "http://127.0.0.1:8001/FIA01/9875513-04162?lang=en",
+   "requestedWidth": 1920,
+   "httpStatus": 200,
+   "innerWidth": 1920,
+   "clientWidth": 1905,
+   "scrollWidth": 1905,
+   "docHeight": 1724,
+   "hScroll": false,
+   "mq600": true,
+   "mq960": true,
+   "lang": "en",
+   "title": "FIA01 9875513-04162 · ETICA",
+   "cards": 8,
+   "cardOrder": [
+    "identification",
+    "label",
+    "manufacturing",
+    "specifications",
+    "certification",
+    "safety",
+    "environmental",
+    "documents"
+   ],
+   "columns": 2,
+   "cardWidth": 496,
+   "overlap": [],
+   "outside": [],
+   "clipped": [],
+   "fieldOverlap": [],
+   "trunc": [],
+   "headerOverlap": false,
+   "cardFields": [
+    {
+     "key": "product_type",
+     "state": "value",
+     "text": "FIA01",
+     "items": [],
+     "h": 34,
+     "lines": 1
+    },
+    {
+     "key": "product_sn",
+     "state": "value",
+     "text": "9875513-04162",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "model",
+     "state": "value",
+     "text": "MOCK-長型號-LONG-MODEL-NAME-0162",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "part_number",
+     "state": "value",
+     "text": "MOCK-PN-0162.ABCDEFGHIJKLMNOPQRSTUV/REV-0001-LONG-PART-NUMBER",
+     "items": [],
+     "h": 51,
+     "lines": 2
+    },
+    {
+     "key": "label_date",
+     "state": "value",
+     "text": "2026-12-04",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "label_version",
+     "state": "value",
+     "text": "2.0-demo",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "last_updated",
+     "state": "value",
+     "text": "2026-12-04 08:30 (UTC+00:00)",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturing_place",
+     "state": "value",
+     "text": "示範地點 Demo Place（模擬）",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturing_date",
+     "state": "value",
+     "text": "2026-12-01",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturer",
+     "state": "value",
+     "text": "示範製造股份有限公司 Demo Manufacturing Ltd.（Mock Data，虛構）",
+     "items": [],
+     "h": 51,
+     "lines": 2
+    },
+    {
+     "key": "voltage",
+     "state": "value",
+     "text": "48 V",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "rated_capacity",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "mass",
+     "state": "value",
+     "text": "1.25 kg",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "chemistry",
+     "state": "value",
+     "text": "示範化學系統 Demo Chemistry（模擬）",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "ul_information",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "other_certifications",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "safety_precautions",
+     "state": "value",
+     "text": "示範文字（Mock），非操作指引。Demo text only, not an instruction.",
+     "items": [
+      "示範文字（Mock），非操作指引。Demo text only, not an instruction."
+     ],
+     "h": 51,
+     "lines": 2
+    },
+    {
+     "key": "extinguishing_agent",
+     "state": "value",
+     "text": "示範值 Demo value（模擬，非建議）",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "hazardous_substances",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "disposal_recycling",
+     "state": "value",
+     "text": "Demo long text (Mock Data) for layout testing only. This paragraph is not a disposal, recycling or handling instruction and does not describe any real product.\n示範長文字（模擬資料），僅用於測試版面換行與中英文混排，並非任何實際產品的廢棄、回收或處理說明。Demo sentence repeated to make the text longer: lorem ipsum style filler text without meaning, used to check wrapping on narrow phone screens and wide desktop screens. 示範用的補充文字，用來確認長段落在手機與桌面版的顯示是否完整且沒有被截斷。",
+     "items": [],
+     "h": 272,
+     "lines": 10
+    },
+    {
+     "key": "collection_symbols",
+     "state": "value",
+     "text": "DEMO-SYMBOL-B（模擬）\nDEMO-SYMBOL-C (Mock)",
+     "items": [
+      "DEMO-SYMBOL-B（模擬）",
+      "DEMO-SYMBOL-C (Mock)"
+     ],
+     "h": 57,
+     "lines": 2
+    },
+    {
+     "key": "documents",
+     "state": "value",
+     "text": "示範文件標題 Demo document（Mock，無檔案）",
+     "items": [
+      "示範文件標題 Demo document（Mock，無檔案）"
+     ],
+     "h": 26,
+     "lines": 1
+    }
+   ],
+   "fieldCount": 22,
+   "mockNotice": {
+    "text": "Mock Data — every value on this page is fictitious test data, not a product claim.",
+    "x": 448.5,
+    "y": 159,
+    "w": 1008,
+    "h": 24,
+    "r": 1456.5,
+    "b": 183,
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "color": "rgb(23, 38, 43)",
+    "background": "rgb(238,244,242)",
+    "ownBackground": "rgba(0, 0, 0, 0)",
+    "textAlign": "start",
+    "padding": "0px",
+    "border": "0px none",
+    "contrast": 13.98,
+    "visible": true,
+    "parent": "MAIN.page"
+   },
+   "demoNotice": {
+    "text": "V2 Demo — sample data only, not actual product information.",
+    "x": 0,
+    "y": 82,
+    "w": 1905,
+    "h": 37,
+    "r": 1905,
+    "b": 119,
+    "fontSize": "14px",
+    "fontWeight": "400",
+    "color": "rgb(107, 78, 0)",
+    "background": "rgb(255,246,219)",
+    "ownBackground": "rgb(255, 246, 219)",
+    "textAlign": "center",
+    "padding": "8px 16px",
+    "border": "0px none",
+    "contrast": 7.17,
+    "visible": true,
+    "parent": "BODY."
+   },
+   "mockOverlap": false,
+   "mockBeforeCards": true,
+   "links": [
+    "?lang=en",
+    "?lang=zh-TW"
+   ],
+   "imgs": 0,
+   "scripts": 0,
+   "svgs": 2,
+   "cookie": "",
+   "requests": [
+    "http://127.0.0.1:8001/FIA01/9875513-04162?lang=en",
+    "http://127.0.0.1:8001/static/css/label.css"
+   ],
+   "external": [],
+   "console": [],
+   "cookies": 0,
+   "screenshot": "p_04162_en_1920.png"
+  },
+  {
+   "name": "p_04162_zhTW_1920",
+   "url": "http://127.0.0.1:8001/FIA01/9875513-04162?lang=zh-TW",
+   "requestedWidth": 1920,
+   "httpStatus": 200,
+   "innerWidth": 1920,
+   "clientWidth": 1905,
+   "scrollWidth": 1905,
+   "docHeight": 1724,
+   "hScroll": false,
+   "mq600": true,
+   "mq960": true,
+   "lang": "zh-TW",
+   "title": "FIA01 9875513-04162 · ETICA",
+   "cards": 8,
+   "cardOrder": [
+    "identification",
+    "label",
+    "manufacturing",
+    "specifications",
+    "certification",
+    "safety",
+    "environmental",
+    "documents"
+   ],
+   "columns": 2,
+   "cardWidth": 496,
+   "overlap": [],
+   "outside": [],
+   "clipped": [],
+   "fieldOverlap": [],
+   "trunc": [],
+   "headerOverlap": false,
+   "cardFields": [
+    {
+     "key": "product_type",
+     "state": "value",
+     "text": "FIA01",
+     "items": [],
+     "h": 34,
+     "lines": 1
+    },
+    {
+     "key": "product_sn",
+     "state": "value",
+     "text": "9875513-04162",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "model",
+     "state": "value",
+     "text": "MOCK-長型號-LONG-MODEL-NAME-0162",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "part_number",
+     "state": "value",
+     "text": "MOCK-PN-0162.ABCDEFGHIJKLMNOPQRSTUV/REV-0001-LONG-PART-NUMBER",
+     "items": [],
+     "h": 51,
+     "lines": 2
+    },
+    {
+     "key": "label_date",
+     "state": "value",
+     "text": "2026-12-04",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "label_version",
+     "state": "value",
+     "text": "2.0-demo",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "last_updated",
+     "state": "value",
+     "text": "2026-12-04 08:30 (UTC+00:00)",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturing_place",
+     "state": "value",
+     "text": "示範地點 Demo Place（模擬）",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturing_date",
+     "state": "value",
+     "text": "2026-12-01",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturer",
+     "state": "value",
+     "text": "示範製造股份有限公司 Demo Manufacturing Ltd.（Mock Data，虛構）",
+     "items": [],
+     "h": 51,
+     "lines": 2
+    },
+    {
+     "key": "voltage",
+     "state": "value",
+     "text": "48 V",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "rated_capacity",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "mass",
+     "state": "value",
+     "text": "1.25 kg",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "chemistry",
+     "state": "value",
+     "text": "示範化學系統 Demo Chemistry（模擬）",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "ul_information",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "other_certifications",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "safety_precautions",
+     "state": "value",
+     "text": "示範文字（Mock），非操作指引。Demo text only, not an instruction.",
+     "items": [
+      "示範文字（Mock），非操作指引。Demo text only, not an instruction."
+     ],
+     "h": 51,
+     "lines": 2
+    },
+    {
+     "key": "extinguishing_agent",
+     "state": "value",
+     "text": "示範值 Demo value（模擬，非建議）",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "hazardous_substances",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "disposal_recycling",
+     "state": "value",
+     "text": "Demo long text (Mock Data) for layout testing only. This paragraph is not a disposal, recycling or handling instruction and does not describe any real product.\n示範長文字（模擬資料），僅用於測試版面換行與中英文混排，並非任何實際產品的廢棄、回收或處理說明。Demo sentence repeated to make the text longer: lorem ipsum style filler text without meaning, used to check wrapping on narrow phone screens and wide desktop screens. 示範用的補充文字，用來確認長段落在手機與桌面版的顯示是否完整且沒有被截斷。",
+     "items": [],
+     "h": 272,
+     "lines": 10
+    },
+    {
+     "key": "collection_symbols",
+     "state": "value",
+     "text": "DEMO-SYMBOL-B（模擬）\nDEMO-SYMBOL-C (Mock)",
+     "items": [
+      "DEMO-SYMBOL-B（模擬）",
+      "DEMO-SYMBOL-C (Mock)"
+     ],
+     "h": 57,
+     "lines": 2
+    },
+    {
+     "key": "documents",
+     "state": "value",
+     "text": "示範文件標題 Demo document（Mock，無檔案）",
+     "items": [
+      "示範文件標題 Demo document（Mock，無檔案）"
+     ],
+     "h": 26,
+     "lines": 1
+    }
+   ],
+   "fieldCount": 22,
+   "mockNotice": {
+    "text": "Mock Data — 本頁所有內容皆為虛構的測試資料，不代表任何產品聲明。",
+    "x": 448.5,
+    "y": 159,
+    "w": 1008,
+    "h": 24,
+    "r": 1456.5,
+    "b": 183,
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "color": "rgb(23, 38, 43)",
+    "background": "rgb(238,244,242)",
+    "ownBackground": "rgba(0, 0, 0, 0)",
+    "textAlign": "start",
+    "padding": "0px",
+    "border": "0px none",
+    "contrast": 13.98,
+    "visible": true,
+    "parent": "MAIN.page"
+   },
+   "demoNotice": {
+    "text": "V2 Demo — 僅為示範資料，非正式產品資訊。",
+    "x": 0,
+    "y": 82,
+    "w": 1905,
+    "h": 37,
+    "r": 1905,
+    "b": 119,
+    "fontSize": "14px",
+    "fontWeight": "400",
+    "color": "rgb(107, 78, 0)",
+    "background": "rgb(255,246,219)",
+    "ownBackground": "rgb(255, 246, 219)",
+    "textAlign": "center",
+    "padding": "8px 16px",
+    "border": "0px none",
+    "contrast": 7.17,
+    "visible": true,
+    "parent": "BODY."
+   },
+   "mockOverlap": false,
+   "mockBeforeCards": true,
+   "links": [
+    "?lang=en",
+    "?lang=zh-TW"
+   ],
+   "imgs": 0,
+   "scripts": 0,
+   "svgs": 2,
+   "cookie": "",
+   "requests": [
+    "http://127.0.0.1:8001/FIA01/9875513-04162?lang=zh-TW",
+    "http://127.0.0.1:8001/static/css/label.css"
+   ],
+   "external": [],
+   "console": [],
+   "cookies": 0,
+   "screenshot": "p_04162_zhTW_1920.png"
+  },
+  {
+   "name": "lang_closed_04158_390",
+   "url": "http://127.0.0.1:8001/FIA01/9875513-04158",
+   "requestedWidth": 390,
+   "httpStatus": 200,
+   "innerWidth": 390,
+   "clientWidth": 390,
+   "scrollWidth": 390,
+   "docHeight": 2400,
+   "hScroll": false,
+   "mq600": false,
+   "mq960": false,
+   "lang": "en",
+   "title": "FIA01 9875513-04158 · ETICA",
+   "cards": 8,
+   "cardOrder": [
+    "identification",
+    "label",
+    "manufacturing",
+    "specifications",
+    "certification",
+    "safety",
+    "environmental",
+    "documents"
+   ],
+   "columns": 1,
+   "cardWidth": 358,
+   "overlap": [],
+   "outside": [],
+   "clipped": [],
+   "fieldOverlap": [],
+   "trunc": [],
+   "headerOverlap": false,
+   "cardFields": [
+    {
+     "key": "product_type",
+     "state": "value",
+     "text": "FIA01",
+     "items": [],
+     "h": 34,
+     "lines": 1
+    },
+    {
+     "key": "product_sn",
+     "state": "value",
+     "text": "9875513-04158",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "model",
+     "state": "value",
+     "text": "MOCK-MODEL-A1",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "part_number",
+     "state": "value",
+     "text": "MOCK-PN-0001",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "label_date",
+     "state": "value",
+     "text": "2026-11-30",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "label_version",
+     "state": "value",
+     "text": "1.0",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "last_updated",
+     "state": "value",
+     "text": "2026-11-30 10:00 (UTC+08:00)",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturing_place",
+     "state": "value",
+     "text": "Demo Place A (Mock)",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturing_date",
+     "state": "value",
+     "text": "2026-11-20",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturer",
+     "state": "value",
+     "text": "Demo Manufacturer Co. (Mock Data)",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "voltage",
+     "state": "value",
+     "text": "3.6 V",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "rated_capacity",
+     "state": "value",
+     "text": "2600 mAh",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "mass",
+     "state": "value",
+     "text": "45.50 g",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "chemistry",
+     "state": "value",
+     "text": "Demo Chemistry X (Mock)",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "ul_information",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "other_certifications",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "safety_precautions",
+     "state": "value",
+     "text": "Demo text 1 (Mock, not an instruction)\nDemo text 2 (Mock, not an instruction)",
+     "items": [
+      "Demo text 1 (Mock, not an instruction)",
+      "Demo text 2 (Mock, not an instruction)"
+     ],
+     "h": 57,
+     "lines": 2
+    },
+    {
+     "key": "extinguishing_agent",
+     "state": "value",
+     "text": "Demo value (Mock, not guidance)",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "hazardous_substances",
+     "state": "value",
+     "text": "Demo substance A (Mock)\nDemo substance B (Mock)",
+     "items": [
+      "Demo substance A (Mock)",
+      "Demo substance B (Mock)"
+     ],
+     "h": 57,
+     "lines": 2
+    },
+    {
+     "key": "disposal_recycling",
+     "state": "value",
+     "text": "Demo text only (Mock Data). This is not a disposal or recycling instruction.",
+     "items": [],
+     "h": 54,
+     "lines": 2
+    },
+    {
+     "key": "collection_symbols",
+     "state": "value",
+     "text": "DEMO-SYMBOL-A (Mock)",
+     "items": [
+      "DEMO-SYMBOL-A (Mock)"
+     ],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "documents",
+     "state": "value",
+     "text": "Demo document title A (Mock, no file)\nDemo document title B (Mock, no file)",
+     "items": [
+      "Demo document title A (Mock, no file)",
+      "Demo document title B (Mock, no file)"
+     ],
+     "h": 57,
+     "lines": 2
+    }
+   ],
+   "fieldCount": 22,
+   "mockNotice": {
+    "text": "Mock Data — every value on this page is fictitious test data, not a product claim.",
+    "x": 16,
+    "y": 172,
+    "w": 358,
+    "h": 48,
+    "r": 374,
+    "b": 220,
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "color": "rgb(23, 38, 43)",
+    "background": "rgb(238,244,242)",
+    "ownBackground": "rgba(0, 0, 0, 0)",
+    "textAlign": "start",
+    "padding": "0px",
+    "border": "0px none",
+    "contrast": 13.98,
+    "visible": true,
+    "parent": "MAIN.page"
+   },
+   "demoNotice": {
+    "text": "V2 Demo — sample data only, not actual product information.",
+    "x": 0,
+    "y": 82,
+    "w": 390,
+    "h": 58,
+    "r": 390,
+    "b": 140,
+    "fontSize": "14px",
+    "fontWeight": "400",
+    "color": "rgb(107, 78, 0)",
+    "background": "rgb(255,246,219)",
+    "ownBackground": "rgb(255, 246, 219)",
+    "textAlign": "center",
+    "padding": "8px 16px",
+    "border": "0px none",
+    "contrast": 7.17,
+    "visible": true,
+    "parent": "BODY."
+   },
+   "mockOverlap": false,
+   "mockBeforeCards": true,
+   "links": [
+    "?lang=en",
+    "?lang=zh-TW"
+   ],
+   "imgs": 0,
+   "scripts": 0,
+   "svgs": 2,
+   "cookie": "",
+   "requests": [
+    "http://127.0.0.1:8001/FIA01/9875513-04158",
+    "http://127.0.0.1:8001/static/css/label.css"
+   ],
+   "external": [],
+   "console": [],
+   "cookies": 0,
+   "screenshot": null
+  },
+  {
+   "name": "kbd_start",
+   "url": "http://127.0.0.1:8001/FIA01/9875513-04158?lang=zh-TW",
+   "requestedWidth": 390,
+   "httpStatus": 200,
+   "innerWidth": 390,
+   "clientWidth": 390,
+   "scrollWidth": 390,
+   "docHeight": 2379,
+   "hScroll": false,
+   "mq600": false,
+   "mq960": false,
+   "lang": "zh-TW",
+   "title": "FIA01 9875513-04158 · ETICA",
+   "cards": 8,
+   "cardOrder": [
+    "identification",
+    "label",
+    "manufacturing",
+    "specifications",
+    "certification",
+    "safety",
+    "environmental",
+    "documents"
+   ],
+   "columns": 1,
+   "cardWidth": 358,
+   "overlap": [],
+   "outside": [],
+   "clipped": [],
+   "fieldOverlap": [],
+   "trunc": [],
+   "headerOverlap": false,
+   "cardFields": [
+    {
+     "key": "product_type",
+     "state": "value",
+     "text": "FIA01",
+     "items": [],
+     "h": 34,
+     "lines": 1
+    },
+    {
+     "key": "product_sn",
+     "state": "value",
+     "text": "9875513-04158",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "model",
+     "state": "value",
+     "text": "MOCK-MODEL-A1",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "part_number",
+     "state": "value",
+     "text": "MOCK-PN-0001",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "label_date",
+     "state": "value",
+     "text": "2026-11-30",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "label_version",
+     "state": "value",
+     "text": "1.0",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "last_updated",
+     "state": "value",
+     "text": "2026-11-30 10:00 (UTC+08:00)",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturing_place",
+     "state": "value",
+     "text": "Demo Place A (Mock)",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturing_date",
+     "state": "value",
+     "text": "2026-11-20",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "manufacturer",
+     "state": "value",
+     "text": "Demo Manufacturer Co. (Mock Data)",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "voltage",
+     "state": "value",
+     "text": "3.6 V",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "rated_capacity",
+     "state": "value",
+     "text": "2600 mAh",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "mass",
+     "state": "value",
+     "text": "45.50 g",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "chemistry",
+     "state": "value",
+     "text": "Demo Chemistry X (Mock)",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "ul_information",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "other_certifications",
+     "state": "na",
+     "text": "N/A",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "safety_precautions",
+     "state": "value",
+     "text": "Demo text 1 (Mock, not an instruction)\nDemo text 2 (Mock, not an instruction)",
+     "items": [
+      "Demo text 1 (Mock, not an instruction)",
+      "Demo text 2 (Mock, not an instruction)"
+     ],
+     "h": 57,
+     "lines": 2
+    },
+    {
+     "key": "extinguishing_agent",
+     "state": "value",
+     "text": "Demo value (Mock, not guidance)",
+     "items": [],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "hazardous_substances",
+     "state": "value",
+     "text": "Demo substance A (Mock)\nDemo substance B (Mock)",
+     "items": [
+      "Demo substance A (Mock)",
+      "Demo substance B (Mock)"
+     ],
+     "h": 57,
+     "lines": 2
+    },
+    {
+     "key": "disposal_recycling",
+     "state": "value",
+     "text": "Demo text only (Mock Data). This is not a disposal or recycling instruction.",
+     "items": [],
+     "h": 54,
+     "lines": 2
+    },
+    {
+     "key": "collection_symbols",
+     "state": "value",
+     "text": "DEMO-SYMBOL-A (Mock)",
+     "items": [
+      "DEMO-SYMBOL-A (Mock)"
+     ],
+     "h": 26,
+     "lines": 1
+    },
+    {
+     "key": "documents",
+     "state": "value",
+     "text": "Demo document title A (Mock, no file)\nDemo document title B (Mock, no file)",
+     "items": [
+      "Demo document title A (Mock, no file)",
+      "Demo document title B (Mock, no file)"
+     ],
+     "h": 57,
+     "lines": 2
+    }
+   ],
+   "fieldCount": 22,
+   "mockNotice": {
+    "text": "Mock Data — 本頁所有內容皆為虛構的測試資料，不代表任何產品聲明。",
+    "x": 16,
+    "y": 151,
+    "w": 358,
+    "h": 48,
+    "r": 374,
+    "b": 199,
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "color": "rgb(23, 38, 43)",
+    "background": "rgb(238,244,242)",
+    "ownBackground": "rgba(0, 0, 0, 0)",
+    "textAlign": "start",
+    "padding": "0px",
+    "border": "0px none",
+    "contrast": 13.98,
+    "visible": true,
+    "parent": "MAIN.page"
+   },
+   "demoNotice": {
+    "text": "V2 Demo — 僅為示範資料，非正式產品資訊。",
+    "x": 0,
+    "y": 82,
+    "w": 390,
+    "h": 37,
+    "r": 390,
+    "b": 119,
+    "fontSize": "14px",
+    "fontWeight": "400",
+    "color": "rgb(107, 78, 0)",
+    "background": "rgb(255,246,219)",
+    "ownBackground": "rgb(255, 246, 219)",
+    "textAlign": "center",
+    "padding": "8px 16px",
+    "border": "0px none",
+    "contrast": 7.17,
+    "visible": true,
+    "parent": "BODY."
+   },
+   "mockOverlap": false,
+   "mockBeforeCards": true,
+   "links": [
+    "?lang=en",
+    "?lang=zh-TW"
+   ],
+   "imgs": 0,
+   "scripts": 0,
+   "svgs": 2,
+   "cookie": "",
+   "requests": [
+    "http://127.0.0.1:8001/FIA01/9875513-04158?lang=zh-TW",
+    "http://127.0.0.1:8001/static/css/label.css"
+   ],
+   "external": [],
+   "console": [],
+   "cookies": 0,
+   "screenshot": null
+  }
+ ],
+ "interactions": [
+  {
+   "test": "mouse open/close 9875513-04158 @390",
+   "before": false,
+   "afterOpen": true,
+   "afterClose": false,
+   "items": [
+    [
+     "English",
+     "?lang=en",
+     "true"
+    ],
+    [
+     "繁體中文",
+     "?lang=zh-TW",
+     null
+    ]
+   ],
+   "menuVisible": true,
+   "menuOverMock": {
+    "menuZ": "10",
+    "menuBottom": 164.5,
+    "mockTop": 172,
+    "topElementAtMenuCenter": true
+   },
+   "pass": true
+  },
+  {
+   "test": "mouse select zh-TW 9875513-04158 @390",
+   "location": "http://127.0.0.1:8001/FIA01/9875513-04158?lang=zh-TW",
+   "lang": "zh-TW",
+   "sn": "9875513-04158",
+   "mockText": "Mock Data — 本頁所有內容皆為虛構的測試資料，不代表任何產品聲明。",
+   "pass": true
+  },
+  {
+   "test": "keyboard 04158",
+   "tabPath": [
+    "SUMMARY|繁體中文"
+   ],
+   "summaryReached": true,
+   "enterOpens": true,
+   "firstItemAfterTab": "A|?lang=en",
+   "enterOnEnglish": "http://127.0.0.1:8001/FIA01/9875513-04158?lang=en",
+   "langAfter": "en",
+   "spaceOpens": true,
+   "spaceCloses": true,
+   "pass": true
+  },
+  {
+   "test": "JavaScript disabled: summary click opens menu (04158)",
+   "open": true,
+   "pass": true
+  }
+ ]
+}

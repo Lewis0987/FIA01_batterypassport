@@ -1,0 +1,60 @@
+PASS	V1	404	raw=/FIA01/9875513-04158/../../data/products.json	curl_sent=/FIA01/9875513-04158/../../data/products.json	case_only_diff=False	server_log_match=True	file_markers=-	whole_file=-	internal_leak=-	echo=-
+PASS	V1	404	raw=/FIA01/../data/products.json	curl_sent=/FIA01/../data/products.json	case_only_diff=False	server_log_match=True	file_markers=-	whole_file=-	internal_leak=-	echo=-
+PASS	V1	404	raw=/../data/products.json	curl_sent=/../data/products.json	case_only_diff=False	server_log_match=True	file_markers=-	whole_file=-	internal_leak=-	echo=-
+PASS	V1	404	raw=/../../v1/data/products.json	curl_sent=/../../v1/data/products.json	case_only_diff=False	server_log_match=True	file_markers=-	whole_file=-	internal_leak=-	echo=-
+PASS	V1	404	raw=/data/products.json	curl_sent=/data/products.json	case_only_diff=False	server_log_match=True	file_markers=-	whole_file=-	internal_leak=-	echo=['data', 'products.json']
+PASS	V1	404	raw=/v1/data/products.json	curl_sent=/v1/data/products.json	case_only_diff=False	server_log_match=True	file_markers=-	whole_file=-	internal_leak=-	echo=-
+PASS	V1	404	raw=/v2/data/products.json	curl_sent=/v2/data/products.json	case_only_diff=False	server_log_match=True	file_markers=-	whole_file=-	internal_leak=-	echo=-
+PASS	V1	404	raw=/static/../data/products.json	curl_sent=/static/../data/products.json	case_only_diff=False	server_log_match=True	file_markers=-	whole_file=-	internal_leak=-	echo=-
+PASS	V1	404	raw=/static/../../data/products.json	curl_sent=/static/../../data/products.json	case_only_diff=False	server_log_match=True	file_markers=-	whole_file=-	internal_leak=-	echo=-
+PASS	V1	404	raw=/static/../../v1/data/products.json	curl_sent=/static/../../v1/data/products.json	case_only_diff=False	server_log_match=True	file_markers=-	whole_file=-	internal_leak=-	echo=-
+PASS	V1	404	raw=/static/../../v2/data/products.json	curl_sent=/static/../../v2/data/products.json	case_only_diff=False	server_log_match=True	file_markers=-	whole_file=-	internal_leak=-	echo=-
+PASS	V1	404	raw=/static/css/../../../data/products.json	curl_sent=/static/css/../../../data/products.json	case_only_diff=False	server_log_match=True	file_markers=-	whole_file=-	internal_leak=-	echo=-
+PASS	V1	404	raw=/static/css/../../../../v2/data/products.json	curl_sent=/static/css/../../../../v2/data/products.json	case_only_diff=False	server_log_match=True	file_markers=-	whole_file=-	internal_leak=-	echo=-
+PASS	V1	404	raw=/static/%2e%2e/data/products.json	curl_sent=/static/%2E%2E/data/products.json	case_only_diff=True	server_log_match=True	file_markers=-	whole_file=-	internal_leak=-	echo=-
+PASS	V1	404	raw=/static/%2e%2e/%2e%2e/v2/data/products.json	curl_sent=/static/%2E%2E/%2E%2E/v2/data/products.json	case_only_diff=True	server_log_match=True	file_markers=-	whole_file=-	internal_leak=-	echo=-
+PASS	V1	404	raw=/static/..%2f..%2fdata%2fproducts.json	curl_sent=/static/..%2F..%2Fdata%2Fproducts.json	case_only_diff=True	server_log_match=True	file_markers=-	whole_file=-	internal_leak=-	echo=-
+PASS	V1	404	raw=/static/..%5c..%5cdata%5cproducts.json	curl_sent=/static/..%5C..%5Cdata%5Cproducts.json	case_only_diff=True	server_log_match=True	file_markers=-	whole_file=-	internal_leak=-	echo=-
+PASS	V1	404	raw=/static/%252e%252e/data/products.json	curl_sent=/static/%252e%252e/data/products.json	case_only_diff=False	server_log_match=True	file_markers=-	whole_file=-	internal_leak=-	echo=-
+PASS	V1	404	raw=/static/....//....//data/products.json	curl_sent=/static/....//....//data/products.json	case_only_diff=False	server_log_match=True	file_markers=-	whole_file=-	internal_leak=-	echo=-
+PASS	V1	404	raw=/FIA01/..%2f..%2fdata%2fproducts.json	curl_sent=/FIA01/..%2F..%2Fdata%2Fproducts.json	case_only_diff=True	server_log_match=True	file_markers=-	whole_file=-	internal_leak=-	echo=-
+PASS	V1	404	raw=/%2e%2e/%2e%2e/v2/data/products.json	curl_sent=/%2E%2E/%2E%2E/v2/data/products.json	case_only_diff=True	server_log_match=True	file_markers=-	whole_file=-	internal_leak=-	echo=-
+PASS	V1	404	raw=/static/../main.py	curl_sent=/static/../main.py	case_only_diff=False	server_log_match=True	file_markers=-	whole_file=-	internal_leak=-	echo=-
+PASS	V1	404	raw=/static/../../app/main.py	curl_sent=/static/../../app/main.py	case_only_diff=False	server_log_match=True	file_markers=-	whole_file=-	internal_leak=-	echo=-
+PASS	V1	404	raw=/static/../templates/label.html	curl_sent=/static/../templates/label.html	case_only_diff=False	server_log_match=True	file_markers=-	whole_file=-	internal_leak=-	echo=-
+PASS	V1	404	raw=/static/../../v2/app/config.py	curl_sent=/static/../../v2/app/config.py	case_only_diff=False	server_log_match=True	file_markers=-	whole_file=-	internal_leak=-	echo=-
+PASS	V1	404	raw=/app/main.py	curl_sent=/app/main.py	case_only_diff=False	server_log_match=True	file_markers=-	whole_file=-	internal_leak=-	echo=['app', 'main.py']
+PASS	V1	404	raw=/v2/app/main.py	curl_sent=/v2/app/main.py	case_only_diff=False	server_log_match=True	file_markers=-	whole_file=-	internal_leak=-	echo=-
+PASS	V1	404	raw=/static/css/../../templates/base.html	curl_sent=/static/css/../../templates/base.html	case_only_diff=False	server_log_match=True	file_markers=-	whole_file=-	internal_leak=-	echo=-
+PASS	V1	404	raw=/static/css/label.css/../../../data/products.json	curl_sent=/static/css/label.css/../../../data/products.json	case_only_diff=False	server_log_match=True	file_markers=-	whole_file=-	internal_leak=-	echo=-
+PASS	V2	404	raw=/FIA01/9875513-04158/../../data/products.json	curl_sent=/FIA01/9875513-04158/../../data/products.json	case_only_diff=False	server_log_match=True	file_markers=-	whole_file=-	internal_leak=-	echo=-
+PASS	V2	404	raw=/FIA01/../data/products.json	curl_sent=/FIA01/../data/products.json	case_only_diff=False	server_log_match=True	file_markers=-	whole_file=-	internal_leak=-	echo=-
+PASS	V2	404	raw=/../data/products.json	curl_sent=/../data/products.json	case_only_diff=False	server_log_match=True	file_markers=-	whole_file=-	internal_leak=-	echo=-
+PASS	V2	404	raw=/../../v1/data/products.json	curl_sent=/../../v1/data/products.json	case_only_diff=False	server_log_match=True	file_markers=-	whole_file=-	internal_leak=-	echo=-
+PASS	V2	404	raw=/data/products.json	curl_sent=/data/products.json	case_only_diff=False	server_log_match=True	file_markers=-	whole_file=-	internal_leak=-	echo=['data', 'products.json']
+PASS	V2	404	raw=/v1/data/products.json	curl_sent=/v1/data/products.json	case_only_diff=False	server_log_match=True	file_markers=-	whole_file=-	internal_leak=-	echo=-
+PASS	V2	404	raw=/v2/data/products.json	curl_sent=/v2/data/products.json	case_only_diff=False	server_log_match=True	file_markers=-	whole_file=-	internal_leak=-	echo=-
+PASS	V2	404	raw=/static/../data/products.json	curl_sent=/static/../data/products.json	case_only_diff=False	server_log_match=True	file_markers=-	whole_file=-	internal_leak=-	echo=-
+PASS	V2	404	raw=/static/../../data/products.json	curl_sent=/static/../../data/products.json	case_only_diff=False	server_log_match=True	file_markers=-	whole_file=-	internal_leak=-	echo=-
+PASS	V2	404	raw=/static/../../v1/data/products.json	curl_sent=/static/../../v1/data/products.json	case_only_diff=False	server_log_match=True	file_markers=-	whole_file=-	internal_leak=-	echo=-
+PASS	V2	404	raw=/static/../../v2/data/products.json	curl_sent=/static/../../v2/data/products.json	case_only_diff=False	server_log_match=True	file_markers=-	whole_file=-	internal_leak=-	echo=-
+PASS	V2	404	raw=/static/css/../../../data/products.json	curl_sent=/static/css/../../../data/products.json	case_only_diff=False	server_log_match=True	file_markers=-	whole_file=-	internal_leak=-	echo=-
+PASS	V2	404	raw=/static/css/../../../../v2/data/products.json	curl_sent=/static/css/../../../../v2/data/products.json	case_only_diff=False	server_log_match=True	file_markers=-	whole_file=-	internal_leak=-	echo=-
+PASS	V2	404	raw=/static/%2e%2e/data/products.json	curl_sent=/static/%2E%2E/data/products.json	case_only_diff=True	server_log_match=True	file_markers=-	whole_file=-	internal_leak=-	echo=-
+PASS	V2	404	raw=/static/%2e%2e/%2e%2e/v2/data/products.json	curl_sent=/static/%2E%2E/%2E%2E/v2/data/products.json	case_only_diff=True	server_log_match=True	file_markers=-	whole_file=-	internal_leak=-	echo=-
+PASS	V2	404	raw=/static/..%2f..%2fdata%2fproducts.json	curl_sent=/static/..%2F..%2Fdata%2Fproducts.json	case_only_diff=True	server_log_match=True	file_markers=-	whole_file=-	internal_leak=-	echo=-
+PASS	V2	404	raw=/static/..%5c..%5cdata%5cproducts.json	curl_sent=/static/..%5C..%5Cdata%5Cproducts.json	case_only_diff=True	server_log_match=True	file_markers=-	whole_file=-	internal_leak=-	echo=-
+PASS	V2	404	raw=/static/%252e%252e/data/products.json	curl_sent=/static/%252e%252e/data/products.json	case_only_diff=False	server_log_match=True	file_markers=-	whole_file=-	internal_leak=-	echo=-
+PASS	V2	404	raw=/static/....//....//data/products.json	curl_sent=/static/....//....//data/products.json	case_only_diff=False	server_log_match=True	file_markers=-	whole_file=-	internal_leak=-	echo=-
+PASS	V2	404	raw=/FIA01/..%2f..%2fdata%2fproducts.json	curl_sent=/FIA01/..%2F..%2Fdata%2Fproducts.json	case_only_diff=True	server_log_match=True	file_markers=-	whole_file=-	internal_leak=-	echo=-
+PASS	V2	404	raw=/%2e%2e/%2e%2e/v2/data/products.json	curl_sent=/%2E%2E/%2E%2E/v2/data/products.json	case_only_diff=True	server_log_match=True	file_markers=-	whole_file=-	internal_leak=-	echo=-
+PASS	V2	404	raw=/static/../main.py	curl_sent=/static/../main.py	case_only_diff=False	server_log_match=True	file_markers=-	whole_file=-	internal_leak=-	echo=-
+PASS	V2	404	raw=/static/../../app/main.py	curl_sent=/static/../../app/main.py	case_only_diff=False	server_log_match=True	file_markers=-	whole_file=-	internal_leak=-	echo=-
+PASS	V2	404	raw=/static/../templates/label.html	curl_sent=/static/../templates/label.html	case_only_diff=False	server_log_match=True	file_markers=-	whole_file=-	internal_leak=-	echo=-
+PASS	V2	404	raw=/static/../../v2/app/config.py	curl_sent=/static/../../v2/app/config.py	case_only_diff=False	server_log_match=True	file_markers=-	whole_file=-	internal_leak=-	echo=-
+PASS	V2	404	raw=/app/main.py	curl_sent=/app/main.py	case_only_diff=False	server_log_match=True	file_markers=-	whole_file=-	internal_leak=-	echo=['app', 'main.py']
+PASS	V2	404	raw=/v2/app/main.py	curl_sent=/v2/app/main.py	case_only_diff=False	server_log_match=True	file_markers=-	whole_file=-	internal_leak=-	echo=-
+PASS	V2	404	raw=/static/css/../../templates/base.html	curl_sent=/static/css/../../templates/base.html	case_only_diff=False	server_log_match=True	file_markers=-	whole_file=-	internal_leak=-	echo=-
+PASS	V2	404	raw=/static/css/label.css/../../../data/products.json	curl_sent=/static/css/label.css/../../../data/products.json	case_only_diff=False	server_log_match=True	file_markers=-	whole_file=-	internal_leak=-	echo=-
+
+SUMMARY: 58 PASS, 0 FAIL (29 raw paths x V1/V2). Rule R1: curl target == raw path with %XX compared case-insensitively AND the server access log contains the request (required); status 404; no file-content markers on the whole body; body != any real v1/v2 file; no internal leak; security headers; no Set-Cookie.

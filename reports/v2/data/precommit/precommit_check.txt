@@ -1,0 +1,86 @@
+== 1. 待提交檔案（reports/ 以外）
+OK   修改 9 個 = 預期清單  ['v2/app/i18n.py', 'v2/app/models.py', 'v2/app/presentation.py', 'v2/app/static/css/label.css', 'v2/app/templates/base.html', 'v2/app/templates/label.html', 'v2/data/products.json', 'v2/tests/test_ui_v2.py', 'v2/tests/test_version_isolation.py']
+OK   新增 2 個 = 預期清單  ['v2/docs/DATA_FORMAT.md', 'v2/tests/test_mock_data.py']
+OK   沒有其他狀態（刪除/改名/staged）  []
+status	size	CR	git正規化後bytes相同	sha256	path
+M	4843	0	True	03d1d1c2571528fb353f732dde8f3c7dc40cc68acc7a9fc0c85d4f4bb8ba8be7	v2/app/i18n.py
+M	9189	0	True	237a6969dcdbd07c16d5ceb5388d27702cfa57196ed3e9006972086a8c63ccb9	v2/app/models.py
+M	5247	0	True	0d4f35be128660255afa6fb63ac55c09d1d9bcf948e10285d47bdd4cd09baff5	v2/app/presentation.py
+M	5126	0	True	211d42f195789404ea41ae086934f483bcd159c7e57c7faf9cbf9a9796ef79cd	v2/app/static/css/label.css
+M	1405	0	True	e148cd36083eafdae6695bb6aa152546b96716ba1ae8ab14029f3bff01d37b57	v2/app/templates/base.html
+M	1383	0	True	00dbff1d46d44dd42e21e50d6bb8944d972a666e026e2c592527ae23e1430964	v2/app/templates/label.html
+M	5062	0	True	c3dcf2a49bc7d0c23faeebf6be22a32486a1b2679d97476561ab56335fc568b3	v2/data/products.json
+A	8784	0	True	ceb08286b702e21a56d93cd13b84ee6500c70f163ed9ffb42ce5a4998af55b4c	v2/docs/DATA_FORMAT.md
+A	21917	0	True	90a791749b5bb96526e9917242aeca14ecf9a277d726b0d5cd625536c88277b0	v2/tests/test_mock_data.py
+M	17758	0	True	401ec603e25df81e2cb1e1275037ed65c3adf38cd21edb9d169d9e1b8589f07a	v2/tests/test_ui_v2.py
+M	9383	0	True	7c6c97be4ec204fcb10b7bd28567c5f16e311cce0ab5d8ee4ed18dfb0a521a21	v2/tests/test_version_isolation.py
+OK   11 個檔案都沒有 CR，Git 正規化不會改變 bytes
+== 2. 與 571 PASS 驗收基準（refinement/post_state.json）比對
+OK   10 個程式／測試／JSON 檔與 571 PASS 時的 SHA256 完全相同
+OK   v2/ 全部檔案相較基準只有 DATA_FORMAT.md 改變  ['v2/docs/DATA_FORMAT.md']
+== 3. V1 與受保護檔案
+OK   V1 18 個檔案 SHA256 與基準相同
+OK   V1 在 Git 中沒有任何變更
+OK   受保護檔案 18 個中，只有本次授權的 DATA_FORMAT.md 改變  ['v2/docs/DATA_FORMAT.md']
+OK   V2 Mock JSON 固定基準 c3dcf2a4… 不變  c3dcf2a49bc7d0c23faeebf6be22a32486a1b2679d97476561ab56335fc568b3
+OK   V1 JSON a18b5f53… 不變
+OK   QR 輸出 14 個檔案不變
+== 4. Git 狀態
+OK   HEAD = 5f88987
+OK   Branch = feature/v2-demo
+OK   Index 沒有 staged 內容
+OK   Index 檔 SHA256 與基準相同  8696431ab7207f6d
+OK   沒有 index.lock
+OK   HEAD 上沒有 Tag
+    tags: v1.0-demo
+OK   分支清單不變
+OK   Git config 不變（與 v2r_check 相同算法：sha256(config --local --list)）
+== 5. 驗收證據
+-- reports/v2/data/development: 54 files, 311779 bytes, ext={'.patch': 1, '.txt': 8, '.json': 1, '.bin': 42, '.tsv': 1, '.md': 1}
+   .bin 42 個（含 CRLF 的 0 個）；含 CR 的檔案 0 個；含 CR 的文字檔 0 個 []
+OK      reports/v2/data/development: Git 正規化不會改變任何檔案 bytes  []
+   敏感資訊掃描: {'email:+@pytest.mark.parametrize': 1, 'email:pass@pp.etica.tw': 4, 'email:user@pp.etica.tw': 4, 'user_home_path': 3, 'username_water': 3, 'secret_word': 3, 'private_ip': 3}  {'email:+@pytest.mark.parametrize': 'reports/v2/data/development/git_diff.patch', 'email:pass@pp.etica.tw': 'reports/v2/data/development/pytest_all.txt', 'email:user@pp.etica.tw': 'reports/v2/data/development/pytest_all.txt', 'user_home_path': 'reports/v2/data/development/pytest_all.txt', 'username_water': 'reports/v2/data/development/pytest_all.txt', 'secret_word': 'reports/v2/data/development/pytest_all.txt', 'private_ip': 'reports/v2/data/development/pytest_all.txt'}
+-- reports/v2/data/browser_verification: 352 files, 15117389 bytes, ext={'.json': 22, '.txt': 22, '.bin': 175, '.png': 126, '.svg': 5, '.tsv': 1, '.md': 1}
+   .bin 175 個（含 CRLF 的 68 個）；含 CR 的檔案 200 個；含 CR 的文字檔 6 個 ['reports/v2/data/browser_verification/qr/FIA01_9875513-04158.svg', 'reports/v2/data/browser_verification/qr/FIA01_9875513-04159.svg', 'reports/v2/data/browser_verification/qr/FIA01_9875513-04160.svg', 'reports/v2/data/browser_verification/qr/FIA01_9875513-04161.svg', 'reports/v2/data/browser_verification/qr/FIA01_9875513-04162.svg']
+NG      reports/v2/data/browser_verification: Git 正規化不會改變任何檔案 bytes  ['reports/v2/data/browser_verification/qr/FIA01_9875513-04158.svg', 'reports/v2/data/browser_verification/qr/FIA01_9875513-04159.svg', 'reports/v2/data/browser_verification/qr/FIA01_9875513-04160.svg', 'reports/v2/data/browser_verification/qr/FIA01_9875513-04161.svg', 'reports/v2/data/browser_verification/qr/FIA01_9875513-04162.svg', 'reports/v2/data/browser_verification/snapshot_v1/manifest.tsv']
+   敏感資訊掃描: {'user_home_path': 3, 'username_water': 3}  {'user_home_path': 'reports/v2/data/browser_verification/cdp_results_qr_svg_render.json', 'username_water': 'reports/v2/data/browser_verification/cdp_results_qr_svg_render.json'}
+-- reports/v2/data/refinement: 612 files, 37598628 bytes, ext={'.txt': 28, '.py': 9, '.css': 1, '.html': 2, '.json': 10, '.patch': 1, '.bin': 302, '.md': 1, '.png': 256, '.tsv': 1, '.mjs': 1}
+   .bin 302 個（含 CRLF 的 132 個）；含 CR 的檔案 393 個；含 CR 的文字檔 5 個 ['reports/v2/data/refinement/pip_check.txt', 'reports/v2/data/refinement/pytest_all.txt', 'reports/v2/data/refinement/pytest_v1.txt', 'reports/v2/data/refinement/pytest_v2.txt', 'reports/v2/data/refinement/snapshot_v1/manifest.tsv']
+NG      reports/v2/data/refinement: Git 正規化不會改變任何檔案 bytes  ['reports/v2/data/refinement/pip_check.txt', 'reports/v2/data/refinement/pytest_all.txt', 'reports/v2/data/refinement/pytest_v1.txt', 'reports/v2/data/refinement/pytest_v2.txt', 'reports/v2/data/refinement/snapshot_v1/manifest.tsv']
+   敏感資訊掃描: {'secret_word': 5, 'email:+@pytest.mark.parametrize': 4, 'email:pass@pp.etica.tw': 4, 'email:user@pp.etica.tw': 4, 'user_home_path': 3, 'username_water': 3, 'private_ip': 3}  {'secret_word': 'reports/v2/data/refinement/before_files/v2/tests/test_ui_v2.py', 'email:+@pytest.mark.parametrize': 'reports/v2/data/refinement/code_diff.patch', 'email:pass@pp.etica.tw': 'reports/v2/data/refinement/pytest_all.txt', 'email:user@pp.etica.tw': 'reports/v2/data/refinement/pytest_all.txt', 'user_home_path': 'reports/v2/data/refinement/pytest_all.txt', 'username_water': 'reports/v2/data/refinement/pytest_all.txt', 'private_ip': 'reports/v2/data/refinement/pytest_all.txt'}
+-- reports/v2/ui/final_post_commit: 53 files, 240885 bytes, ext={'.txt': 9, '.md': 1, '.bin': 42, '.tsv': 1}
+   .bin 42 個（含 CRLF 的 0 個）；含 CR 的檔案 0 個；含 CR 的文字檔 0 個 []
+OK      reports/v2/ui/final_post_commit: Git 正規化不會改變任何檔案 bytes  []
+   敏感資訊掃描: {'email:pass@pp.etica.tw': 4, 'email:user@pp.etica.tw': 4, 'user_home_path': 3, 'username_water': 3, 'secret_word': 3, 'private_ip': 3}  {'email:pass@pp.etica.tw': 'reports/v2/ui/final_post_commit/pytest_all.txt', 'email:user@pp.etica.tw': 'reports/v2/ui/final_post_commit/pytest_all.txt', 'user_home_path': 'reports/v2/ui/final_post_commit/pytest_all.txt', 'username_water': 'reports/v2/ui/final_post_commit/pytest_all.txt', 'secret_word': 'reports/v2/ui/final_post_commit/pytest_all.txt', 'private_ip': 'reports/v2/ui/final_post_commit/pytest_all.txt'}
+-- reports/v2/data/precommit: 5 files, 35326 bytes, ext={'.md': 1, '.patch': 1, '.txt': 2, '.py': 1}
+   .bin 0 個（含 CRLF 的 0 個）；含 CR 的檔案 2 個；含 CR 的文字檔 2 個 ['reports/v2/data/precommit/pytest_doc_attempt1_wrong_python.txt', 'reports/v2/data/precommit/pytest_doc_mock_data.txt']
+NG      reports/v2/data/precommit: Git 正規化不會改變任何檔案 bytes  ['reports/v2/data/precommit/pytest_doc_attempt1_wrong_python.txt', 'reports/v2/data/precommit/pytest_doc_mock_data.txt']
+   敏感資訊掃描: {'user_home_path': 3, 'username_water': 2, 'secret_word': 1}  {'user_home_path': 'reports/v2/data/precommit/pytest_doc_attempt1_wrong_python.txt', 'username_water': 'reports/v2/data/precommit/pytest_doc_attempt1_wrong_python.txt', 'secret_word': 'reports/v2/data/precommit/tools/v2pc_check.py'}
+OK   refinement 收尾時記錄的既有證據 1336 個檔案全部未變  []
+OK   refinement/SHA256SUMS.txt 逐檔驗證  0 mismatch
+== 6. 驗收腳本保存
+OK   refinement/tools/v2b_expect.py = 實際執行版本
+OK   refinement/tools/v2r_analyze.py = 實際執行版本
+OK   refinement/tools/v2r_cdp.mjs = 實際執行版本
+OK   refinement/tools/v2r_check.py = 實際執行版本
+OK   refinement/tools/v2r_compare.py = 實際執行版本
+OK   refinement/tools/v2r_expect.json = 實際執行版本
+OK   refinement/tools/v2r_http.py = 實際執行版本
+OK   refinement/tools/v2r_negative.py = 實際執行版本
+OK   refinement/tools/v2r_tr_paths.json = 實際執行版本
+    未保存於 reports/	v2b_cdp.mjs	[]
+    未保存於 reports/	v2b_http.py	[]
+    未保存於 reports/	v2b_http_supp.py	[]
+    未保存於 reports/	v2b_qr_update.py	[]
+    未保存於 reports/	v2b_rwd_analyze.py	[]
+    未保存於 reports/	v2b_tr_recheck.py	[]
+    未保存於 reports/	v2b_tr_final.py	[]
+    未保存於 reports/	v2b_compare.py	[]
+    未保存於 reports/	v2b_bv_check.py	[]
+    未保存於 reports/	v2b_cleanup_check.py	[]
+    未保存於 reports/	make_mock.py	[]
+== 7. 程序與 Port
+OK   沒有 uvicorn／CDP 瀏覽器／驗收腳本殘留程序
+OK   Port 8000/8001/9341–9344 沒有使用中的連線  []
+
+SUMMARY: 35 OK / 3 NG

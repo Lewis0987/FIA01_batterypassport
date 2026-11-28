@@ -1,0 +1,138 @@
+PASS	QR	default-BASE_URL png for 04158 == existing output/qr file (generator and URL unchanged)	sha=4538d474f3818901 existing=4538d474f3818901
+PASS	QR	default-BASE_URL svg for 04158 == existing output/qr file (generator and URL unchanged)	sha=adf1260d564b8969 existing=adf1260d564b8969
+PASS	QR	9875513-04158 PNG decode	['http://127.0.0.1:8001/FIA01/9875513-04158']
+PASS	QR	9875513-04158 SVG decode (segno path parser -> image)	['http://127.0.0.1:8001/FIA01/9875513-04158']
+PASS	QR	9875513-04158 SVG decode (rendered by Chrome, screenshot)	['http://127.0.0.1:8001/FIA01/9875513-04158']
+PASS	QR	9875513-04158 URL == BASE + /<product_type>/<product_sn> (unchanged rule)	
+PASS	QR	9875513-04159 PNG decode	['http://127.0.0.1:8001/FIA01/9875513-04159']
+PASS	QR	9875513-04159 SVG decode (segno path parser -> image)	['http://127.0.0.1:8001/FIA01/9875513-04159']
+PASS	QR	9875513-04159 SVG decode (rendered by Chrome, screenshot)	['http://127.0.0.1:8001/FIA01/9875513-04159']
+PASS	QR	9875513-04159 URL == BASE + /<product_type>/<product_sn> (unchanged rule)	
+PASS	QR	9875513-04160 PNG decode	['http://127.0.0.1:8001/FIA01/9875513-04160']
+PASS	QR	9875513-04160 SVG decode (segno path parser -> image)	['http://127.0.0.1:8001/FIA01/9875513-04160']
+PASS	QR	9875513-04160 SVG decode (rendered by Chrome, screenshot)	['http://127.0.0.1:8001/FIA01/9875513-04160']
+PASS	QR	9875513-04160 URL == BASE + /<product_type>/<product_sn> (unchanged rule)	
+PASS	QR	9875513-04161 PNG decode	['http://127.0.0.1:8001/FIA01/9875513-04161']
+PASS	QR	9875513-04161 SVG decode (segno path parser -> image)	['http://127.0.0.1:8001/FIA01/9875513-04161']
+PASS	QR	9875513-04161 SVG decode (rendered by Chrome, screenshot)	['http://127.0.0.1:8001/FIA01/9875513-04161']
+PASS	QR	9875513-04161 URL == BASE + /<product_type>/<product_sn> (unchanged rule)	
+PASS	QR	9875513-04162 PNG decode	['http://127.0.0.1:8001/FIA01/9875513-04162']
+PASS	QR	9875513-04162 SVG decode (segno path parser -> image)	['http://127.0.0.1:8001/FIA01/9875513-04162']
+PASS	QR	9875513-04162 SVG decode (rendered by Chrome, screenshot)	['http://127.0.0.1:8001/FIA01/9875513-04162']
+PASS	QR	9875513-04162 URL == BASE + /<product_type>/<product_sn> (unchanged rule)	
+PASS	FIXTURE	step0 fixture == v2/data/products.json bytes	
+PASS	QR-OPEN	9875513-04158 decoded URL -> 200, same product, all 22 fields == data	status=200 bad=[]
+PASS	QR-OPEN	9875513-04159 decoded URL -> 200, same product, all 22 fields == data	status=200 bad=[]
+PASS	QR-OPEN	9875513-04160 decoded URL -> 200, same product, all 22 fields == data	status=200 bad=[]
+PASS	QR-OPEN	9875513-04161 decoded URL -> 200, same product, all 22 fields == data	status=200 bad=[]
+PASS	QR-OPEN	9875513-04162 decoded URL -> 200, same product, all 22 fields == data	status=200 bad=[]
+PASS	QR-OPEN	9875513-04158 decoded URL opened in Chrome 390px	status=200 cards=8 fields=22
+PASS	QR-OPEN	9875513-04159 decoded URL opened in Chrome 390px	status=200 cards=8 fields=22
+PASS	QR-OPEN	9875513-04160 decoded URL opened in Chrome 390px	status=200 cards=8 fields=22
+PASS	QR-OPEN	9875513-04161 decoded URL opened in Chrome 390px	status=200 cards=8 fields=22
+PASS	QR-OPEN	9875513-04162 decoded URL opened in Chrome 390px	status=200 cards=8 fields=22
+PASS	UPDATE	9875513-04158 same URL shows updated fixture data (no restart)	bad=[]
+PASS	UPDATE	9875513-04159 same URL shows updated fixture data (no restart)	bad=[]
+PASS	UPDATE	9875513-04160 same URL shows updated fixture data (no restart)	bad=[]
+PASS	UPDATE	9875513-04161 same URL shows updated fixture data (no restart)	bad=[]
+PASS	UPDATE	9875513-04162 same URL shows updated fixture data (no restart)	bad=[]
+PASS	UPDATE	04158 model now MOCK-MODEL-A1-UPDATED	
+PASS	UPDATE	04159 label_version now 1.2	
+PASS	UPDATE	04160 voltage now 3.7 V	
+PASS	UPDATE	QR PNG/SVG files unchanged (not regenerated)	
+PASS	UPDATE	decoded URL still the same after update	
+PASS	UPDATE	browser shows updated 04158 model	
+PASS	503	c1_invalid_json_syntax: 9875513-04158 en -> 503, no old/partial data, no leak	status=503 data_strings=[] leak=[]
+PASS	503	c1_invalid_json_syntax: 9875513-04158 zh-TW -> 503, no old/partial data, no leak	status=503 data_strings=[] leak=[]
+PASS	503	c1_invalid_json_syntax: 9875513-04159 en -> 503, no old/partial data, no leak	status=503 data_strings=[] leak=[]
+PASS	503	c1_invalid_json_syntax: 9875513-04159 zh-TW -> 503, no old/partial data, no leak	status=503 data_strings=[] leak=[]
+PASS	503	c1_invalid_json_syntax: 9875513-04160 en -> 503, no old/partial data, no leak	status=503 data_strings=[] leak=[]
+PASS	503	c1_invalid_json_syntax: 9875513-04160 zh-TW -> 503, no old/partial data, no leak	status=503 data_strings=[] leak=[]
+PASS	503	c1_invalid_json_syntax: 9875513-04161 en -> 503, no old/partial data, no leak	status=503 data_strings=[] leak=[]
+PASS	503	c1_invalid_json_syntax: 9875513-04161 zh-TW -> 503, no old/partial data, no leak	status=503 data_strings=[] leak=[]
+PASS	503	c1_invalid_json_syntax: 9875513-04162 en -> 503, no old/partial data, no leak	status=503 data_strings=[] leak=[]
+PASS	503	c1_invalid_json_syntax: 9875513-04162 zh-TW -> 503, no old/partial data, no leak	status=503 data_strings=[] leak=[]
+PASS	503	c1_invalid_json_syntax: unknown S/N also 503 (whole file rejected before lookup)	status=503
+PASS	ISOLATION	c1_invalid_json_syntax: V1 9875513-04158 still 200 with V1 data	status=200
+PASS	ISOLATION	c1_invalid_json_syntax: V1 9875513-04159 still 200 with V1 data	status=200
+PASS	ISOLATION	c1_invalid_json_syntax: V1 9875513-04160 still 200 with V1 data	status=200
+PASS	ISOLATION	c1_invalid_json_syntax: V1 9875513-04161 still 200 with V1 data	status=200
+PASS	ISOLATION	c1_invalid_json_syntax: V1 9875513-04162 still 200 with V1 data	status=200
+PASS	RECOVER	after c1_invalid_json_syntax: fixture fixed -> same URLs 200 with correct data (no restart)	
+PASS	503	c2_blank_text_validation: 9875513-04158 en -> 503, no old/partial data, no leak	status=503 data_strings=[] leak=[]
+PASS	503	c2_blank_text_validation: 9875513-04158 zh-TW -> 503, no old/partial data, no leak	status=503 data_strings=[] leak=[]
+PASS	503	c2_blank_text_validation: 9875513-04159 en -> 503, no old/partial data, no leak	status=503 data_strings=[] leak=[]
+PASS	503	c2_blank_text_validation: 9875513-04159 zh-TW -> 503, no old/partial data, no leak	status=503 data_strings=[] leak=[]
+PASS	503	c2_blank_text_validation: 9875513-04160 en -> 503, no old/partial data, no leak	status=503 data_strings=[] leak=[]
+PASS	503	c2_blank_text_validation: 9875513-04160 zh-TW -> 503, no old/partial data, no leak	status=503 data_strings=[] leak=[]
+PASS	503	c2_blank_text_validation: 9875513-04161 en -> 503, no old/partial data, no leak	status=503 data_strings=[] leak=[]
+PASS	503	c2_blank_text_validation: 9875513-04161 zh-TW -> 503, no old/partial data, no leak	status=503 data_strings=[] leak=[]
+PASS	503	c2_blank_text_validation: 9875513-04162 en -> 503, no old/partial data, no leak	status=503 data_strings=[] leak=[]
+PASS	503	c2_blank_text_validation: 9875513-04162 zh-TW -> 503, no old/partial data, no leak	status=503 data_strings=[] leak=[]
+PASS	503	c2_blank_text_validation: unknown S/N also 503 (whole file rejected before lookup)	status=503
+PASS	ISOLATION	c2_blank_text_validation: V1 9875513-04158 still 200 with V1 data	status=200
+PASS	ISOLATION	c2_blank_text_validation: V1 9875513-04159 still 200 with V1 data	status=200
+PASS	ISOLATION	c2_blank_text_validation: V1 9875513-04160 still 200 with V1 data	status=200
+PASS	ISOLATION	c2_blank_text_validation: V1 9875513-04161 still 200 with V1 data	status=200
+PASS	ISOLATION	c2_blank_text_validation: V1 9875513-04162 still 200 with V1 data	status=200
+PASS	503	browser v2_503_04158_en_390: status 503, no data fields	status=503
+PASS	503	browser v2_503_04158_zhTW_390: status 503, no data fields	status=503
+PASS	503	browser v2_503_04162_en_1280: status 503, no data fields	status=503
+PASS	503	browser v1_during_v2_503_04158_390: V1 200	status=200
+PASS	RECOVER	after c2_blank_text_validation: fixture fixed -> same URLs 200 with correct data (no restart)	
+PASS	503	c3_unknown_key: 9875513-04158 en -> 503, no old/partial data, no leak	status=503 data_strings=[] leak=[]
+PASS	503	c3_unknown_key: 9875513-04158 zh-TW -> 503, no old/partial data, no leak	status=503 data_strings=[] leak=[]
+PASS	503	c3_unknown_key: 9875513-04159 en -> 503, no old/partial data, no leak	status=503 data_strings=[] leak=[]
+PASS	503	c3_unknown_key: 9875513-04159 zh-TW -> 503, no old/partial data, no leak	status=503 data_strings=[] leak=[]
+PASS	503	c3_unknown_key: 9875513-04160 en -> 503, no old/partial data, no leak	status=503 data_strings=[] leak=[]
+PASS	503	c3_unknown_key: 9875513-04160 zh-TW -> 503, no old/partial data, no leak	status=503 data_strings=[] leak=[]
+PASS	503	c3_unknown_key: 9875513-04161 en -> 503, no old/partial data, no leak	status=503 data_strings=[] leak=[]
+PASS	503	c3_unknown_key: 9875513-04161 zh-TW -> 503, no old/partial data, no leak	status=503 data_strings=[] leak=[]
+PASS	503	c3_unknown_key: 9875513-04162 en -> 503, no old/partial data, no leak	status=503 data_strings=[] leak=[]
+PASS	503	c3_unknown_key: 9875513-04162 zh-TW -> 503, no old/partial data, no leak	status=503 data_strings=[] leak=[]
+PASS	503	c3_unknown_key: unknown S/N also 503 (whole file rejected before lookup)	status=503
+PASS	ISOLATION	c3_unknown_key: V1 9875513-04158 still 200 with V1 data	status=200
+PASS	ISOLATION	c3_unknown_key: V1 9875513-04159 still 200 with V1 data	status=200
+PASS	ISOLATION	c3_unknown_key: V1 9875513-04160 still 200 with V1 data	status=200
+PASS	ISOLATION	c3_unknown_key: V1 9875513-04161 still 200 with V1 data	status=200
+PASS	ISOLATION	c3_unknown_key: V1 9875513-04162 still 200 with V1 data	status=200
+PASS	RECOVER	after c3_unknown_key: fixture fixed -> same URLs 200 with correct data (no restart)	
+PASS	503	c4_duplicate_identity: 9875513-04158 en -> 503, no old/partial data, no leak	status=503 data_strings=[] leak=[]
+PASS	503	c4_duplicate_identity: 9875513-04158 zh-TW -> 503, no old/partial data, no leak	status=503 data_strings=[] leak=[]
+PASS	503	c4_duplicate_identity: 9875513-04159 en -> 503, no old/partial data, no leak	status=503 data_strings=[] leak=[]
+PASS	503	c4_duplicate_identity: 9875513-04159 zh-TW -> 503, no old/partial data, no leak	status=503 data_strings=[] leak=[]
+PASS	503	c4_duplicate_identity: 9875513-04160 en -> 503, no old/partial data, no leak	status=503 data_strings=[] leak=[]
+PASS	503	c4_duplicate_identity: 9875513-04160 zh-TW -> 503, no old/partial data, no leak	status=503 data_strings=[] leak=[]
+PASS	503	c4_duplicate_identity: 9875513-04161 en -> 503, no old/partial data, no leak	status=503 data_strings=[] leak=[]
+PASS	503	c4_duplicate_identity: 9875513-04161 zh-TW -> 503, no old/partial data, no leak	status=503 data_strings=[] leak=[]
+PASS	503	c4_duplicate_identity: 9875513-04162 en -> 503, no old/partial data, no leak	status=503 data_strings=[] leak=[]
+PASS	503	c4_duplicate_identity: 9875513-04162 zh-TW -> 503, no old/partial data, no leak	status=503 data_strings=[] leak=[]
+PASS	503	c4_duplicate_identity: unknown S/N also 503 (whole file rejected before lookup)	status=503
+PASS	ISOLATION	c4_duplicate_identity: V1 9875513-04158 still 200 with V1 data	status=200
+PASS	ISOLATION	c4_duplicate_identity: V1 9875513-04159 still 200 with V1 data	status=200
+PASS	ISOLATION	c4_duplicate_identity: V1 9875513-04160 still 200 with V1 data	status=200
+PASS	ISOLATION	c4_duplicate_identity: V1 9875513-04161 still 200 with V1 data	status=200
+PASS	ISOLATION	c4_duplicate_identity: V1 9875513-04162 still 200 with V1 data	status=200
+PASS	RECOVER	after c4_duplicate_identity: fixture fixed -> same URLs 200 with correct data (no restart)	
+PASS	503	c5_duplicate_json_key: 9875513-04158 en -> 503, no old/partial data, no leak	status=503 data_strings=[] leak=[]
+PASS	503	c5_duplicate_json_key: 9875513-04158 zh-TW -> 503, no old/partial data, no leak	status=503 data_strings=[] leak=[]
+PASS	503	c5_duplicate_json_key: 9875513-04159 en -> 503, no old/partial data, no leak	status=503 data_strings=[] leak=[]
+PASS	503	c5_duplicate_json_key: 9875513-04159 zh-TW -> 503, no old/partial data, no leak	status=503 data_strings=[] leak=[]
+PASS	503	c5_duplicate_json_key: 9875513-04160 en -> 503, no old/partial data, no leak	status=503 data_strings=[] leak=[]
+PASS	503	c5_duplicate_json_key: 9875513-04160 zh-TW -> 503, no old/partial data, no leak	status=503 data_strings=[] leak=[]
+PASS	503	c5_duplicate_json_key: 9875513-04161 en -> 503, no old/partial data, no leak	status=503 data_strings=[] leak=[]
+PASS	503	c5_duplicate_json_key: 9875513-04161 zh-TW -> 503, no old/partial data, no leak	status=503 data_strings=[] leak=[]
+PASS	503	c5_duplicate_json_key: 9875513-04162 en -> 503, no old/partial data, no leak	status=503 data_strings=[] leak=[]
+PASS	503	c5_duplicate_json_key: 9875513-04162 zh-TW -> 503, no old/partial data, no leak	status=503 data_strings=[] leak=[]
+PASS	503	c5_duplicate_json_key: unknown S/N also 503 (whole file rejected before lookup)	status=503
+PASS	ISOLATION	c5_duplicate_json_key: V1 9875513-04158 still 200 with V1 data	status=200
+PASS	ISOLATION	c5_duplicate_json_key: V1 9875513-04159 still 200 with V1 data	status=200
+PASS	ISOLATION	c5_duplicate_json_key: V1 9875513-04160 still 200 with V1 data	status=200
+PASS	ISOLATION	c5_duplicate_json_key: V1 9875513-04161 still 200 with V1 data	status=200
+PASS	ISOLATION	c5_duplicate_json_key: V1 9875513-04162 still 200 with V1 data	status=200
+PASS	RECOVER	after c5_duplicate_json_key: fixture fixed -> same URLs 200 with correct data (no restart)	
+PASS	RECOVER	fixture back to normal Mock Data -> all 5 x 2 lang 200 == data	
+PASS	RECOVER	browser: recovered 04158 shows original model MOCK-MODEL-A1	
+PASS	PROTECT	v2/data/products.json, v1 JSON, gen_qr.py, output/qr unchanged during the run	
+
+SUMMARY: 136 PASS, 0 FAIL

@@ -1,0 +1,549 @@
++++ new file: v2/tests/test_mock_data.py
+"""V2-B data layer tests: 28-key JSON model, legacy compatibility, five Mock Data scenarios,
+validation rules, fail-closed behaviour, same-URL updates and QR URLs.
+
+Error and update cases use temporary fixture files only; the real Mock Data file is read only.
+"""
+
+import html as htmlmod
+import json
+import re
+from pathlib import Path
+
+import pytest
+from fastapi.testclient import TestClient
+from pydantic import ValidationError
+
+from tools import gen_qr
+from v2.app import presentation
+from v2.app.main import create_app
+from v2.app.models import LIST_LIMITS, TEXT_LIMITS, Label
+from v2.app.repository import DataUnavailableError, JsonLabelRepository
+from v2.tests.conftest import DEMO_DATA_FILE, make_record, write_json
+
+ROOT = Path(__file__).resolve().parents[2]
+V1_DATA_FILE = ROOT / "v1" / "data" / "products.json"
+DOC_FILE = ROOT / "v2" / "docs" / "DATA_FORMAT.md"
+MOCK = {r["product_sn"]: r for r in json.loads(DEMO_DATA_FILE.read_text(encoding="utf-8"))}
+V1 = {r["product_sn"]: r for r in json.loads(V1_DATA_FILE.read_text(encoding="utf-8"))}
+
+LEGACY_KEYS = ["product_sn", "product_type", "label_date", "voltage", "voltage_unit",
+               "ul_status", "ul_number", "ul_info"]
+NEW_KEYS = ["model", "part_number", "label_version", "last_updated", "manufacturing_place",
+            "manufacturing_date", "manufacturer", "rated_capacity", "rated_capacity_unit", "mass",
+            "mass_unit", "chemistry", "other_certifications", "safety_precautions", "extinguishing_agent",
+            "hazardous_substances", "disposal_recycling", "collection_symbols", "documents"]
+# UI field -> JSON key(s). UL is shown from ul_status (always N/A in V2).
+FIELD_TO_KEYS = {f: (f,) for f in presentation.FIELD_KEYS}
+FIELD_TO_KEYS.update({
+    "voltage": ("voltage", "voltage_unit"),
+    "rated_capacity": ("rated_capacity", "rated_capacity_unit"),
+    "mass": ("mass", "mass_unit"),
+    "ul_information": ("ul_status", "ul_number", "ul_info"),
+})
+LIST_FIELDS = list(LIST_LIMITS)
+MOCK_MARKERS = ("Demo", "DEMO", "Mock", "MOCK", "示範", "模擬")
+# Free text whose value must be visibly fictitious (label_version, dates, units, numbers excluded).
+LABELLED_TEXT_KEYS = ["model", "part_number", "manufacturing_place", "manufacturer", "chemistry",
+                      "extinguishing_agent", "disposal_recycling"] + LIST_FIELDS
+
+
+def page(client, sn, lang="en"):
+    return client.get(f"/FIA01/{sn}?lang={lang}").text
+
+
+def cell(html, name):
+    m = re.search(rf'data-state="([a-z]+)" data-field="{name}">(.*?)</dd>', html, re.S)
+    assert m, f"field {name} not found"
+    return m.group(1), m.group(2)
+
+
+def items(inner):
+    return [htmlmod.unescape(x) for x in re.findall(r"<li>(.*?)</li>", inner, re.S)]
+
+
+def expected(rec, field):
+    """(state, text or list) the page must show for one UI field of one JSON record."""
+    if field == "ul_information":
+        return ("na", "N/A")
+    keys = FIELD_TO_KEYS[field]
+    value = rec.get(keys[0])
+    if value is None:
+        return ("na", "N/A")
+    if isinstance(value, list):
+        return ("none", "NONE") if value == [] else ("value", value)
+    if len(keys) == 2:
+        return ("value", f"{value} {rec[keys[1]]}")
+    if field == "last_updated":
+        return ("value", presentation.format_last_updated(Label(**rec).last_updated))
+    return ("value", value)
+
+
+def shown(html, field):
+    state, inner = cell(html, field)
+    return (state, items(inner)) if "<ul" in inner else (state, htmlmod.unescape(inner))
+
+
+@pytest.fixture
+def tmp_client(tmp_path):
+    """Client on a temporary copy of the Mock Data (safe to modify)."""
+    path = tmp_path / "mock.json"
+    path.write_text(DEMO_DATA_FILE.read_text(encoding="utf-8"), encoding="utf-8")
+    with TestClient(create_app(data_file=path)) as c:
+        yield c, path
+
+
+def write_records(path, records):
+    path.write_text(json.dumps(records, ensure_ascii=False), encoding="utf-8")
+
+
+# ---------------------------------------------------------------- A. model / file structure
+def test_model_has_28_json_keys():
+    keys = list(Label.model_fields)
+    assert len(keys) == 28
+    assert keys[:8] == LEGACY_KEYS and keys[8:27] == NEW_KEYS and keys[27] == "is_mock_data"
+
+
+def test_every_ui_field_maps_to_json_keys():
+    assert len(presentation.FIELD_KEYS) == 22
+    mapped = {k for keys in FIELD_TO_KEYS.values() for k in keys}
+    assert mapped == set(LEGACY_KEYS) | set(NEW_KEYS)  # 27 data keys; is_mock_data is not a UI field
+    assert set(presentation.label_values(Label(**make_record()))) == set(presentation.FIELD_KEYS)
+
+
+def test_legacy_v1_file_loads_with_v2_model():
+    labels = JsonLabelRepository(V1_DATA_FILE).load_all()  # read only
+    assert len(labels) == 5
+    for label in labels.values():
+        assert all(getattr(label, k) is None for k in NEW_KEYS) and label.is_mock_data is False
+        states = [f.state for c in presentation.build_cards(label) for f in c.fields]
+        assert states.count("value") == 4 and states.count("na") == 18
+
+
+def test_mock_file_keeps_identity_dates_voltages_and_ul():
+    assert list(MOCK) == list(V1)  # same five products, same order
+    for sn, rec in MOCK.items():
+        assert {k: rec[k] for k in LEGACY_KEYS} == V1[sn]
+
+
+def test_04160_is_exact_legacy_record():
+    rec = MOCK["9875513-04160"]
+    assert list(rec) == LEGACY_KEYS and rec == V1["9875513-04160"]
+
+
+def test_mock_flag_per_record():
+    assert {sn: r.get("is_mock_data") for sn, r in MOCK.items()} == {
+        "9875513-04158": True, "9875513-04159": True, "9875513-04160": None,
+        "9875513-04161": True, "9875513-04162": True}
+
+
+def test_mock_texts_are_visibly_fictitious():
+    for sn, rec in MOCK.items():
+        for key in LABELLED_TEXT_KEYS:
+            values = rec.get(key) or []
+            for text in values if isinstance(values, list) else [values]:
+                assert any(m in text for m in MOCK_MARKERS), (sn, key, text)
+
+
+def test_mock_data_has_no_real_claims_or_links():
+    text = DEMO_DATA_FILE.read_text(encoding="utf-8")
+    for bad in ("http", "www.", "://", ".pdf", "IEC", "UN 38", "UL ", "E000", "®", "™", "certified",
+                "Certified", "compliant", "Compliant", "approved", "Approved", "符合", "認證通過",
+                "已認證", "Li-ion", "lithium", "Lithium", "Pending", "Verification"):
+        assert bad not in text, bad
+    assert all(r["ul_status"] == "not_provided" and r["ul_number"] is None for r in MOCK.values())
+
+
+# ---------------------------------------------------------------- B. five scenarios on the page
+@pytest.mark.parametrize("sn", list(MOCK))
+@pytest.mark.parametrize("lang", ["en", "zh-TW"])
+def test_every_field_matches_json(demo_client, sn, lang):
+    html = page(demo_client, sn, lang)
+    for field in presentation.FIELD_KEYS:
+        assert shown(html, field) == expected(MOCK[sn], field), (sn, field)
+
+
+def test_04158_most_fields_filled(demo_client):
+    html = page(demo_client, "9875513-04158")
+    states = [cell(html, f)[0] for f in presentation.FIELD_KEYS]
+    assert states.count("value") == 20 and states.count("na") == 2  # UL + other_certifications
+    assert cell(html, "manufacturer") == ("value", "Demo Manufacturer Co. (Mock Data)")
+
+
+def test_04159_partial_fields(demo_client):
+    html = page(demo_client, "9875513-04159")
+    filled = {f for f in presentation.FIELD_KEYS if cell(html, f)[0] == "value"}
+    assert filled == {"product_type", "product_sn", "model", "label_date", "label_version",
+                      "manufacturer", "voltage", "rated_capacity"}
+    assert cell(html, "rated_capacity") == ("value", "2.5 Ah")
+
+
+@pytest.mark.parametrize("lang", ["en", "zh-TW"])
+def test_04160_legacy_page_keeps_demo_notice_and_18_na(demo_client, lang):
+    html = page(demo_client, "9875513-04160", lang)
+    assert [cell(html, f)[0] for f in presentation.FIELD_KEYS].count("na") == 18
+    assert 'class="demo-notice"' in html and "V2 Demo" in html  # still clearly a Demo page
+    assert 'data-mock="true"' not in html  # legacy record carries no mock flag
+
+
+def test_04161_null_empty_list_and_zero(demo_client):
+    html = page(demo_client, "9875513-04161")
+    for f in ("other_certifications", "hazardous_substances", "collection_symbols", "documents"):
+        assert cell(html, f) == ("none", "NONE"), f
+    assert cell(html, "label_version") == ("value", "0")  # valid zero, not N/A
+    for f in ("model", "part_number", "last_updated", "manufacturer", "rated_capacity", "mass",
+              "safety_precautions", "disposal_recycling"):
+        assert cell(html, f) == ("na", "N/A"), f
+
+
+def test_04162_long_text_and_mixed_language(demo_client):
+    rec = MOCK["9875513-04162"]
+    html = page(demo_client, "9875513-04162", "zh-TW")
+    assert len(rec["disposal_recycling"]) > 400
+    assert shown(html, "disposal_recycling") == ("value", rec["disposal_recycling"])  # complete, not cut
+    assert "\n" in cell(html, "disposal_recycling")[1]  # line break kept (CSS white-space: pre-line)
+    assert cell(html, "manufacturer")[1].startswith("示範製造股份有限公司")
+    assert cell(html, "part_number") == ("value", rec["part_number"])
+
+
+@pytest.mark.parametrize("sn", list(MOCK))
+def test_mock_notice_only_on_mock_records(demo_client, sn):
+    for lang, text in (("en", "Mock Data — every value"), ("zh-TW", "Mock Data — 本頁所有內容")):
+        html = page(demo_client, sn, lang)
+        assert ("V2 Demo" in html) and ('class="demo-notice"' in html)  # page-wide notice everywhere
+        assert (text in html) == bool(MOCK[sn].get("is_mock_data"))
+
+
+def test_last_updated_display_shows_offset():
+    assert presentation.format_last_updated(Label(**make_record(
+        last_updated="2026-11-30T10:00:00+08:00")).last_updated) == "2026-11-30 10:00 (UTC+08:00)"
+    assert presentation.format_last_updated(Label(**make_record(
+        last_updated="2026-01-02T23:59:59-05:30")).last_updated) == "2026-01-02 23:59 (UTC-05:30)"
+    assert presentation.format_last_updated(None) is None
+
+
+def test_value_and_unit_keep_original_precision(demo_client):
+    assert cell(page(demo_client, "9875513-04158"), "mass") == ("value", "45.50 g")
+    assert cell(page(demo_client, "9875513-04158"), "rated_capacity") == ("value", "2600 mAh")
+    assert cell(page(demo_client, "9875513-04162"), "mass") == ("value", "1.25 kg")
+
+
+def test_list_items_in_order_as_plain_text(demo_client):
+    html = page(demo_client, "9875513-04158")
+    state, inner = cell(html, "safety_precautions")
+    assert state == "value" and items(inner) == MOCK["9875513-04158"]["safety_precautions"]
+    assert "<a" not in inner and "href" not in inner
+
+
+def test_data_values_are_html_escaped(tmp_client):
+    client, path = tmp_client
+    recs = json.loads(path.read_text(encoding="utf-8"))
+    recs[0].update(manufacturer="Demo <script>alert(1)</script> (Mock)", hazardous_substances=["Demo <b>x</b>"])
+    write_records(path, recs)
+    html = page(client, "9875513-04158")
+    assert "<script>alert(1)" not in html and "&lt;script&gt;alert(1)&lt;/script&gt;" in html
+    assert "<b>x</b>" not in html and "&lt;b&gt;x&lt;/b&gt;" in html
+
+
+# ---------------------------------------------------------------- C. validation rules
+INVALID = {
+    "model_blank": {"model": ""},
+    "model_whitespace": {"model": "   "},
+    "model_too_long": {"model": "M" * (TEXT_LIMITS["model"] + 1)},
+    "model_line_break": {"model": "Demo\nModel"},
+    "model_control_char": {"model": "Demo\x07"},
+    "model_number_type": {"model": 123},
+    "part_number_space": {"part_number": "MOCK PN"},
+    "part_number_non_ascii": {"part_number": "料號-1"},
+    "label_version_too_long": {"label_version": "v" * 17},
+    "label_version_number_type": {"label_version": 0},
+    "last_updated_no_offset": {"last_updated": "2026-11-30T10:00:00"},
+    "last_updated_z_suffix": {"last_updated": "2026-11-30T10:00:00Z"},
+    "last_updated_date_only": {"last_updated": "2026-11-30"},
+    "last_updated_bad_hour": {"last_updated": "2026-11-30T25:00:00+08:00"},
+    "manufacturing_date_slash": {"manufacturing_date": "2026/11/20"},
+    "manufacturing_date_not_calendar": {"manufacturing_date": "2026-02-30"},
+    "capacity_without_unit": {"rated_capacity": "2600"},
+    "unit_without_capacity": {"rated_capacity_unit": "mAh"},
+    "capacity_unknown_unit": {"rated_capacity": "10", "rated_capacity_unit": "Wh"},
+    "capacity_zero": {"rated_capacity": "0", "rated_capacity_unit": "mAh"},
+    "capacity_number_type": {"rated_capacity": 2600, "rated_capacity_unit": "mAh"},
+    "mass_negative": {"mass": "-1", "mass_unit": "g"},
+    "mass_exponent": {"mass": "1e3", "mass_unit": "g"},
+    "mass_comma": {"mass": "45,5", "mass_unit": "g"},
+    "mass_unknown_unit": {"mass": "5", "mass_unit": "mg"},
+    "list_given_as_string": {"other_certifications": "Demo cert (Mock)"},
+    "list_item_number": {"hazardous_substances": [1]},
+    "list_nested": {"collection_symbols": [["DEMO"]]},
+    "list_item_blank": {"safety_precautions": [" "]},
+    "list_duplicate_items": {"hazardous_substances": ["Demo A", "Demo A"]},
+    "documents_too_many": {"documents": [f"Demo doc {i}" for i in range(LIST_LIMITS["documents"][0] + 1)]},
+    "symbols_too_many": {"collection_symbols": [f"DEMO-{i}" for i in range(LIST_LIMITS["collection_symbols"][0] + 1)]},
+    "hazardous_too_many": {"hazardous_substances": [f"Demo {i}" for i in range(LIST_LIMITS["hazardous_substances"][0] + 1)]},
+    "documents_url": {"documents": ["https://example.invalid/demo"]},
+    "documents_www": {"documents": ["www.example.invalid"]},
+    "documents_scheme": {"documents": ["file://demo"]},
+    "documents_pdf_name": {"documents": ["Demo manual.pdf"]},
+    "safety_item_too_long": {"safety_precautions": ["s" * 201]},
+    "disposal_too_long": {"disposal_recycling": "d" * 501},
+    "manufacturer_too_long": {"manufacturer": "m" * 201},
+    "is_mock_string": {"is_mock_data": "true"},
+    "is_mock_number": {"is_mock_data": 1},
+    "is_mock_null": {"is_mock_data": None},
+    "unknown_key_typo": {"manufaturer": "Demo (Mock)"},
+}
+
+
+@pytest.mark.parametrize("extra", INVALID.values(), ids=INVALID.keys())
+def test_invalid_v2b_value_rejected(extra):
+    with pytest.raises(ValidationError):
+        Label(**make_record(**extra))
+
+
+VALID = {
+    "omitted_new_keys": {},
+    "explicit_nulls": dict.fromkeys(NEW_KEYS),
+    "empty_lists": {k: [] for k in LIST_FIELDS},
+    "label_version_zero": {"label_version": "0"},
+    "model_at_limit": {"model": "M" * TEXT_LIMITS["model"]},
+    "disposal_at_limit_multiline": {"disposal_recycling": "Demo\n" + "d" * (TEXT_LIMITS["disposal_recycling"] - 5)},
+    "documents_at_limit": {"documents": [f"Demo doc {i}" for i in range(LIST_LIMITS["documents"][0])]},
+    "symbols_at_limit": {"collection_symbols": [f"DEMO-{i}" for i in range(LIST_LIMITS["collection_symbols"][0])]},
+    "chinese_text": {"manufacturer": "示範製造（模擬）", "chemistry": "示範化學（模擬）"},
+    "negative_offset": {"last_updated": "2026-01-02T23:59:59-05:30"},
+    "small_decimal_capacity": {"rated_capacity": "0.001", "rated_capacity_unit": "Ah"},
+    "mass_in_kg": {"mass": "1000", "mass_unit": "kg"},
+    "mock_flag_false": {"is_mock_data": False},
+}
+
+
+@pytest.mark.parametrize("extra", VALID.values(), ids=VALID.keys())
+def test_valid_v2b_value_accepted(extra):
+    label = Label(**make_record(**extra))
+    for key, value in extra.items():
+        if key not in ("last_updated", "manufacturing_date"):
+            assert getattr(label, key) == value
+
+
+def test_documented_limits_match_model():
+    doc = DOC_FILE.read_text(encoding="utf-8")
+    for key, (max_items, max_len) in LIST_LIMITS.items():
+        assert re.search(rf"\| `{key}` \|[^\n]*最多 {max_items} 項[^\n]*每項 1～{max_len} 字", doc), key
+    for key, max_len in TEXT_LIMITS.items():
+        assert re.search(rf"\| `{key}` \|[^\n]*1～{max_len} 字", doc), key
+
+
+# ---------------------------------------------------------------- D. fail-closed, updates, identity
+def test_one_bad_record_rejects_whole_file_then_recovers(tmp_client):
+    client, path = tmp_client
+    good = path.read_text(encoding="utf-8")
+    recs = json.loads(good)
+    recs[3]["rated_capacity"] = "100"  # unit missing in one record only
+    write_records(path, recs)
+    for sn in MOCK:
+        r = client.get(f"/FIA01/{sn}")
+        assert r.status_code == 503 and "data-field" not in r.text and "Demo Manufacturer" not in r.text
+    path.write_text(good, encoding="utf-8")
+    assert all(client.get(f"/FIA01/{sn}").status_code == 200 for sn in MOCK)
+
+
+def test_same_url_shows_updated_mock_data(tmp_client):
+    client, path = tmp_client
+    url = "/FIA01/9875513-04159"
+    assert cell(client.get(url).text, "mass") == ("na", "N/A")
+    recs = json.loads(path.read_text(encoding="utf-8"))
+    recs[1].update(mass="12.5", mass_unit="g", manufacturer="Demo Manufacturer Updated (Mock)")
+    write_records(path, recs)
+    html = client.get(url).text
+    assert cell(html, "mass") == ("value", "12.5 g")
+    assert cell(html, "manufacturer") == ("value", "Demo Manufacturer Updated (Mock)")
+
+
+def test_unknown_key_in_file_gives_503_without_leak(tmp_client):
+    client, path = tmp_client
+    recs = json.loads(path.read_text(encoding="utf-8"))
+    recs[0]["manufaturer"] = "Demo typo (Mock)"
+    write_records(path, recs)
+    r = client.get("/FIA01/9875513-04158")
+    assert r.status_code == 503
+    for leak in ("manufaturer", "Demo typo", "record #", "products", "Traceback"):
+        assert leak not in r.text
+
+
+def test_duplicate_identity_rejected_with_new_fields(tmp_path):
+    p = write_json(tmp_path / "dup.json", [make_record(model="Demo A (Mock)"), make_record(model="Demo B (Mock)")])
+    with pytest.raises(DataUnavailableError, match="duplicate key"):
+        JsonLabelRepository(p).load_all()
+
+
+def test_duplicate_json_key_in_new_field_rejected(tmp_path):
+    p = tmp_path / "dupkey.json"
+    body = json.dumps(make_record())[:-1] + ', "model": "Demo A", "model": "Demo B"}'
+    p.write_text(f"[{body}]", encoding="utf-8")
+    with pytest.raises(DataUnavailableError, match="duplicate JSON key 'model'"):
+        JsonLabelRepository(p).load_all()
+
+
+def test_startup_refused_on_invalid_mock_file(tmp_path):
+    p = write_json(tmp_path / "bad.json", [make_record(mass="5")])  # mass without unit
+    with pytest.raises(RuntimeError, match="startup aborted"):
+        with TestClient(create_app(data_file=p)):
+            pass
+
+
+# ---------------------------------------------------------------- E. QR URL unchanged
+def test_qr_urls_unchanged_and_resolve(demo_client):
+    for sn, rec in MOCK.items():
+        url = gen_qr.build_product_url("http://localhost:8001", rec["product_type"], sn)
+        assert url == f"http://localhost:8001/FIA01/{sn}"
+        assert demo_client.get(url.removeprefix("http://localhost:8001")).status_code == 200
++++ new file: v2/docs/DATA_FORMAT.md
+# FIA01 V2 資料格式說明（V2-B Mock Data）
+
+- 適用範圍：V2 Demo（`v2/data/products.json`，或環境變數 `FIA01_V2_DATA_FILE` 指定的檔案）
+- V1 使用自己的資料檔與規則，不受本文件影響。
+- 本文件的所有規則都是 **Demo 規則**，不是正式產品規格。資料檔中的內容都是 **Mock Data（虛構的測試資料）**。
+
+## 1. 檔案結構
+
+- UTF-8 編碼，可以有 BOM。頂層必須是 **JSON 陣列**，陣列中的每個物件是一筆產品。
+- 每次查詢都會重新讀取並驗證**整個檔案**：
+  - 只要有任何一筆資料無效，整個 V2 資料檔都會被拒絕。這時所有產品頁都回應 HTTP 503，不會顯示舊資料或部分資料。
+  - 修正資料檔後，不需要重新啟動 Server 就會恢復正常。
+- 啟動 Server 時如果資料檔無效，Server 會拒絕啟動。
+- 不允許的情況：
+  - 同一筆資料中出現重複的 JSON key
+  - 重複的 `(product_type, product_sn)` 組合
+  - 未定義的 key（例如拼錯的 `manufaturer`）
+  - JSON 常數 `NaN`、`Infinity`
+- 型別一律嚴格比對：
+  - 數值要寫成字串，例如 `"2600"`，不能寫成 `2600`。
+  - 布林值只接受 `true`／`false`。
+
+## 2. Key 總覽（共 28 個）
+
+| 分類 | 數量 | Key |
+|---|---|---|
+| 舊格式（V1 相容，**必填**） | 8 | `product_sn`、`product_type`、`label_date`、`voltage`、`voltage_unit`、`ul_status`、`ul_number`、`ul_info` |
+| V2-B 資料（**選填**，可以省略或寫 `null`） | 19 | `model`、`part_number`、`label_version`、`last_updated`、`manufacturing_place`、`manufacturing_date`、`manufacturer`、`rated_capacity`、`rated_capacity_unit`、`mass`、`mass_unit`、`chemistry`、`other_certifications`、`safety_precautions`、`extinguishing_agent`、`hazardous_substances`、`disposal_recycling`、`collection_symbols`、`documents` |
+| Mock 標記（選填） | 1 | `is_mock_data`（預設 `false`） |
+
+只有 8 個舊格式 key 的資料仍然有效，新增的欄位在畫面上會顯示 N/A。
+
+## 3. 欄位定義（畫面 8 張卡片、22 個欄位）
+
+### 3.1 文字與數值欄位
+
+| 畫面欄位 | JSON key | 型別 | 必填 | 規則 |
+|---|---|---|---|---|
+| Product Type | `product_type` | 字串 | 必填 | `A-Z a-z 0-9 -`，1～64 字 |
+| Product S/N | `product_sn` | 字串 | 必填 | 同上 |
+| Model | `model` | 字串或 null | 選填 | 1～64 字 |
+| Part Number | `part_number` | 字串或 null | 選填 | `A-Z a-z 0-9 . _ / -`，1～64 字 |
+| Label Date | `label_date` | 字串 | 必填 | `yyyy-mm-dd`，必須是有效日期 |
+| Label Version | `label_version` | 字串或 null | 選填 | 1～16 字；`"0"` 是有效值，畫面顯示 `0`，不顯示 N/A |
+| Last Updated | `last_updated` | 字串或 null | 選填 | `yyyy-mm-ddTHH:MM:SS±HH:MM`，**必須帶 UTC 時差**（不接受 `Z` 或不帶時區的時間）。畫面顯示原時差，例如 `2026-11-30 10:00 (UTC+08:00)`，不做時區換算 |
+| Manufacturing Place | `manufacturing_place` | 字串或 null | 選填 | 1～100 字 |
+| Manufacturing Date | `manufacturing_date` | 字串或 null | 選填 | `yyyy-mm-dd`，必須是有效日期。目前**不檢查**與 Label Date 的先後順序 |
+| Manufacturer | `manufacturer` | 字串或 null | 選填 | 1～200 字 |
+| Voltage | `voltage` + `voltage_unit` | 字串 + `"V"` | 必填 | 正的十進位數字字串（大於 0），保留原始精度（`"3.60"` 顯示 `3.60 V`） |
+| Rated Capacity | `rated_capacity` + `rated_capacity_unit` | 字串或 null + `"mAh"`／`"Ah"`／null | 選填 | 數值規則同 Voltage；**數值和單位必須同時提供，或同時為 null** |
+| Mass | `mass` + `mass_unit` | 字串或 null + `"g"`／`"kg"`／null | 選填 | 同上 |
+| Chemistry | `chemistry` | 字串或 null | 選填 | 1～64 字 |
+| UL Information | `ul_status`／`ul_number`／`ul_info` | 舊格式 | 必填 | `ul_status` 只能是 `"not_provided"`，`ul_number` 和 `ul_info` 必須是 null。畫面**一律顯示 N/A** |
+| Extinguishing Agent | `extinguishing_agent` | 字串或 null | 選填 | 1～100 字 |
+| Disposal & Recycling | `disposal_recycling` | 字串或 null | 選填 | 1～500 字；**唯一允許換行（`\n`）的欄位** |
+
+### 3.2 清單欄位
+
+| 畫面欄位 | JSON key | 型別 | 必填 | 規則 |
+|---|---|---|---|---|
+| Other Certifications | `other_certifications` | 字串陣列或 null | 選填 | 最多 10 項，每項 1～120 字 |
+| Safety Precautions | `safety_precautions` | 字串陣列或 null | 選填 | 最多 10 項，每項 1～200 字 |
+| Hazardous Substances | `hazardous_substances` | 字串陣列或 null | 選填 | 最多 20 項，每項 1～64 字 |
+| Collection Symbols | `collection_symbols` | 字串陣列或 null | 選填 | 最多 10 項，每項 1～64 字；只填文字代碼，不放圖片 |
+| Documents | `documents` | 字串陣列或 null | 選填 | 最多 10 項，每項 1～120 字；只填**文件標題**，不可以包含網址或檔名（`://`、`http:`、`www.`、`.pdf` 等），畫面不會產生連結 |
+
+清單共通規則：
+
+- 每一項都必須是字串，不能是數字、布林值或巢狀陣列。
+- 同一個清單中不可以有重複的項目。
+- 允許空陣列 `[]`。
+
+### 3.3 Mock 標記
+
+| JSON key | 型別 | 說明 |
+|---|---|---|
+| `is_mock_data` | `true`／`false`，可以省略 | 設為 `true` 時，頁面會加上「Mock Data」提示。**所有 V2 頁面都固定會顯示「V2 Demo」提示**，不論這個值是什麼，或是否有提供 |
+
+## 4. 共通文字規則
+
+- **不接受空白字串。** 沒有資料時請寫 `null` 或省略該 key，不要寫 `""`。
+- 不可以有控制字元。除了 `disposal_recycling` 之外，也不可以換行。
+- 字數上限以字元數計算，中文一個字算 1 字。
+- 畫面上所有的值都會經過 HTML escape，資料中的 `<script>` 只會顯示為純文字。
+
+## 5. 畫面顯示規則
+
+| JSON 值 | 畫面顯示 | 意義（Demo 階段） |
+|---|---|---|
+| 省略或 `null` | **N/A** | 未提供、未確認 |
+| `[]`（空陣列） | **NONE** | 這筆 Mock 資料列出的項目為空。**不代表**已確認真實產品沒有這類項目（例如有害物質或認證） |
+| 有值 | 顯示原值 | 數值加單位顯示為 `值 單位`；清單逐項顯示為純文字 |
+| `"0"` | `0` | 有效的零值，不會被當成 N/A |
+
+## 6. Mock Data 內容規範
+
+- 所有新增的文字值都必須清楚標示為虛構資料，也就是含有 `Demo`、`Mock`、`MOCK`、`示範` 或 `模擬` 字樣。
+- **禁止**使用以下內容：
+  - 真實的認證編號、標準編號、法規標誌
+  - 真實的安全操作指引或廢棄回收指引
+  - 真實的公司名稱或地址
+  - 真實的化學系統名稱
+- UL 一律為 `not_provided`。
+
+## 7. 目前的 5 筆 Mock 情境
+
+| S/N | 情境 |
+|---|---|
+| 9875513-04158 | 大多數欄位有假資料（20 個欄位有值，UL 和 Other Certifications 為 N/A） |
+| 9875513-04159 | 只有部分欄位有資料（其餘 key 省略） |
+| 9875513-04160 | 原始舊格式（只有 8 個 key，內容與 V1 完全相同） |
+| 9875513-04161 | 明確寫出 `null`、空清單（顯示 NONE），以及有效零值 `label_version: "0"` |
+| 9875513-04162 | 長文字（含換行）、中英文混合、長料號 |
+
+產品類別、序號、標籤日期、電壓和 UL 欄位都和 V1 相同，所以 QR Code 產生的 URL 也不變（`/<product_type>/<product_sn>`）。
+
+## 8. 範例
+
+```json
+{
+    "product_sn": "9875513-04158",
+    "product_type": "FIA01",
+    "label_date": "2026-11-30",
+    "voltage": "3.6",
+    "voltage_unit": "V",
+    "ul_status": "not_provided",
+    "ul_number": null,
+    "ul_info": null,
+    "is_mock_data": true,
+    "model": "MOCK-MODEL-A1",
+    "rated_capacity": "2600",
+    "rated_capacity_unit": "mAh",
+    "hazardous_substances": [],
+    "documents": ["Demo document title A (Mock, no file)"]
+}
+```
+
+## 9. 常見錯誤
+
+| 錯誤寫法 | 原因 |
+|---|---|
+| `"rated_capacity": "2600"`，但沒有單位 | 數值和單位必須成對 |
+| `"mass": 45.5` | 數值必須寫成字串 `"45.5"` |
+| `"model": ""` | 不接受空白字串，請改成 `null` |
+| `"last_updated": "2026-11-30T10:00:00"` | 缺少 UTC 時差 |
+| `"documents": ["manual.pdf"]` | 只能填文件標題，不可以是檔名或網址 |
+| `"manufaturer": "..."` | 未定義的 key（拼字錯誤），整個檔案會被拒絕 |
+
+資料檔被拒絕時，頁面只會顯示「Label data temporarily unavailable」（503），詳細的錯誤原因只會出現在 Server 主控台。

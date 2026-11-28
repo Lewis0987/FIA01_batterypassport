@@ -1,0 +1,196 @@
+[
+ {
+  "dir": "reports/v2/data/development",
+  "files": 54,
+  "bytes": 311779,
+  "ext": {
+   ".patch": 1,
+   ".txt": 8,
+   ".json": 1,
+   ".bin": 42,
+   ".tsv": 1,
+   ".md": 1
+  },
+  "bin": 42,
+  "bin_with_crlf": 0,
+  "text_with_cr": [],
+  "files_with_cr": 0,
+  "git_norm_would_change": [],
+  "sensitive": {
+   "email:+@pytest.mark.parametrize": 1,
+   "email:pass@pp.etica.tw": 4,
+   "email:user@pp.etica.tw": 4,
+   "user_home_path": 3,
+   "username_water": 3,
+   "secret_word": 3,
+   "private_ip": 3
+  },
+  "sensitive_example": {
+   "email:+@pytest.mark.parametrize": "reports/v2/data/development/git_diff.patch",
+   "email:pass@pp.etica.tw": "reports/v2/data/development/pytest_all.txt",
+   "email:user@pp.etica.tw": "reports/v2/data/development/pytest_all.txt",
+   "user_home_path": "reports/v2/data/development/pytest_all.txt",
+   "username_water": "reports/v2/data/development/pytest_all.txt",
+   "secret_word": "reports/v2/data/development/pytest_all.txt",
+   "private_ip": "reports/v2/data/development/pytest_all.txt"
+  }
+ },
+ {
+  "dir": "reports/v2/data/browser_verification",
+  "files": 352,
+  "bytes": 15117389,
+  "ext": {
+   ".json": 22,
+   ".txt": 22,
+   ".bin": 175,
+   ".png": 126,
+   ".svg": 5,
+   ".tsv": 1,
+   ".md": 1
+  },
+  "bin": 175,
+  "bin_with_crlf": 68,
+  "text_with_cr": [
+   "reports/v2/data/browser_verification/qr/FIA01_9875513-04158.svg",
+   "reports/v2/data/browser_verification/qr/FIA01_9875513-04159.svg",
+   "reports/v2/data/browser_verification/qr/FIA01_9875513-04160.svg",
+   "reports/v2/data/browser_verification/qr/FIA01_9875513-04161.svg",
+   "reports/v2/data/browser_verification/qr/FIA01_9875513-04162.svg",
+   "reports/v2/data/browser_verification/snapshot_v1/manifest.tsv"
+  ],
+  "files_with_cr": 200,
+  "git_norm_would_change": [
+   "reports/v2/data/browser_verification/qr/FIA01_9875513-04158.svg",
+   "reports/v2/data/browser_verification/qr/FIA01_9875513-04159.svg",
+   "reports/v2/data/browser_verification/qr/FIA01_9875513-04160.svg",
+   "reports/v2/data/browser_verification/qr/FIA01_9875513-04161.svg",
+   "reports/v2/data/browser_verification/qr/FIA01_9875513-04162.svg",
+   "reports/v2/data/browser_verification/snapshot_v1/manifest.tsv"
+  ],
+  "sensitive": {
+   "user_home_path": 3,
+   "username_water": 3
+  },
+  "sensitive_example": {
+   "user_home_path": "reports/v2/data/browser_verification/cdp_results_qr_svg_render.json",
+   "username_water": "reports/v2/data/browser_verification/cdp_results_qr_svg_render.json"
+  }
+ },
+ {
+  "dir": "reports/v2/data/refinement",
+  "files": 612,
+  "bytes": 37598628,
+  "ext": {
+   ".txt": 28,
+   ".py": 9,
+   ".css": 1,
+   ".html": 2,
+   ".json": 10,
+   ".patch": 1,
+   ".bin": 302,
+   ".md": 1,
+   ".png": 256,
+   ".tsv": 1,
+   ".mjs": 1
+  },
+  "bin": 302,
+  "bin_with_crlf": 132,
+  "text_with_cr": [
+   "reports/v2/data/refinement/pip_check.txt",
+   "reports/v2/data/refinement/pytest_all.txt",
+   "reports/v2/data/refinement/pytest_v1.txt",
+   "reports/v2/data/refinement/pytest_v2.txt",
+   "reports/v2/data/refinement/snapshot_v1/manifest.tsv"
+  ],
+  "files_with_cr": 393,
+  "git_norm_would_change": [
+   "reports/v2/data/refinement/pip_check.txt",
+   "reports/v2/data/refinement/pytest_all.txt",
+   "reports/v2/data/refinement/pytest_v1.txt",
+   "reports/v2/data/refinement/pytest_v2.txt",
+   "reports/v2/data/refinement/snapshot_v1/manifest.tsv"
+  ],
+  "sensitive": {
+   "secret_word": 5,
+   "email:+@pytest.mark.parametrize": 4,
+   "email:pass@pp.etica.tw": 4,
+   "email:user@pp.etica.tw": 4,
+   "user_home_path": 3,
+   "username_water": 3,
+   "private_ip": 3
+  },
+  "sensitive_example": {
+   "secret_word": "reports/v2/data/refinement/before_files/v2/tests/test_ui_v2.py",
+   "email:+@pytest.mark.parametrize": "reports/v2/data/refinement/code_diff.patch",
+   "email:pass@pp.etica.tw": "reports/v2/data/refinement/pytest_all.txt",
+   "email:user@pp.etica.tw": "reports/v2/data/refinement/pytest_all.txt",
+   "user_home_path": "reports/v2/data/refinement/pytest_all.txt",
+   "username_water": "reports/v2/data/refinement/pytest_all.txt",
+   "private_ip": "reports/v2/data/refinement/pytest_all.txt"
+  }
+ },
+ {
+  "dir": "reports/v2/ui/final_post_commit",
+  "files": 53,
+  "bytes": 240885,
+  "ext": {
+   ".txt": 9,
+   ".md": 1,
+   ".bin": 42,
+   ".tsv": 1
+  },
+  "bin": 42,
+  "bin_with_crlf": 0,
+  "text_with_cr": [],
+  "files_with_cr": 0,
+  "git_norm_would_change": [],
+  "sensitive": {
+   "email:pass@pp.etica.tw": 4,
+   "email:user@pp.etica.tw": 4,
+   "user_home_path": 3,
+   "username_water": 3,
+   "secret_word": 3,
+   "private_ip": 3
+  },
+  "sensitive_example": {
+   "email:pass@pp.etica.tw": "reports/v2/ui/final_post_commit/pytest_all.txt",
+   "email:user@pp.etica.tw": "reports/v2/ui/final_post_commit/pytest_all.txt",
+   "user_home_path": "reports/v2/ui/final_post_commit/pytest_all.txt",
+   "username_water": "reports/v2/ui/final_post_commit/pytest_all.txt",
+   "secret_word": "reports/v2/ui/final_post_commit/pytest_all.txt",
+   "private_ip": "reports/v2/ui/final_post_commit/pytest_all.txt"
+  }
+ },
+ {
+  "dir": "reports/v2/data/precommit",
+  "files": 5,
+  "bytes": 35326,
+  "ext": {
+   ".md": 1,
+   ".patch": 1,
+   ".txt": 2,
+   ".py": 1
+  },
+  "bin": 0,
+  "bin_with_crlf": 0,
+  "text_with_cr": [
+   "reports/v2/data/precommit/pytest_doc_attempt1_wrong_python.txt",
+   "reports/v2/data/precommit/pytest_doc_mock_data.txt"
+  ],
+  "files_with_cr": 2,
+  "git_norm_would_change": [
+   "reports/v2/data/precommit/pytest_doc_attempt1_wrong_python.txt",
+   "reports/v2/data/precommit/pytest_doc_mock_data.txt"
+  ],
+  "sensitive": {
+   "user_home_path": 3,
+   "username_water": 2,
+   "secret_word": 1
+  },
+  "sensitive_example": {
+   "user_home_path": "reports/v2/data/precommit/pytest_doc_attempt1_wrong_python.txt",
+   "username_water": "reports/v2/data/precommit/pytest_doc_attempt1_wrong_python.txt",
+   "secret_word": "reports/v2/data/precommit/tools/v2pc_check.py"
+  }
+ }
+]

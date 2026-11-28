@@ -1,0 +1,41 @@
+$ gen_qr.py --type FIA01 --sn 9875513-04158 --base-url http://127.0.0.1:8001 --out <scratchpad>/qr_v2  (rc=0)
+URL : http://127.0.0.1:8001/FIA01/9875513-04158
+PNG : <scratchpad>\qr_v2\FIA01_9875513-04158.png
+SVG : <scratchpad>\qr_v2\FIA01_9875513-04158.svg
+QR  : version 3, ECC M, quiet zone 4 modules
+NOTE: V1 Demo QR code - do not print on real products.
+
+$ gen_qr.py --type FIA01 --sn 9875513-04159 --base-url http://127.0.0.1:8001 --out <scratchpad>/qr_v2  (rc=0)
+URL : http://127.0.0.1:8001/FIA01/9875513-04159
+PNG : <scratchpad>\qr_v2\FIA01_9875513-04159.png
+SVG : <scratchpad>\qr_v2\FIA01_9875513-04159.svg
+QR  : version 3, ECC M, quiet zone 4 modules
+NOTE: V1 Demo QR code - do not print on real products.
+
+$ gen_qr.py --type FIA01 --sn 9875513-04160 --base-url http://127.0.0.1:8001 --out <scratchpad>/qr_v2  (rc=0)
+URL : http://127.0.0.1:8001/FIA01/9875513-04160
+PNG : <scratchpad>\qr_v2\FIA01_9875513-04160.png
+SVG : <scratchpad>\qr_v2\FIA01_9875513-04160.svg
+QR  : version 3, ECC M, quiet zone 4 modules
+NOTE: V1 Demo QR code - do not print on real products.
+
+$ gen_qr.py --type FIA01 --sn 9875513-04161 --base-url http://127.0.0.1:8001 --out <scratchpad>/qr_v2  (rc=0)
+URL : http://127.0.0.1:8001/FIA01/9875513-04161
+PNG : <scratchpad>\qr_v2\FIA01_9875513-04161.png
+SVG : <scratchpad>\qr_v2\FIA01_9875513-04161.svg
+QR  : version 3, ECC M, quiet zone 4 modules
+NOTE: V1 Demo QR code - do not print on real products.
+
+$ gen_qr.py --type FIA01 --sn 9875513-04162 --base-url http://127.0.0.1:8001 --out <scratchpad>/qr_v2  (rc=0)
+URL : http://127.0.0.1:8001/FIA01/9875513-04162
+PNG : <scratchpad>\qr_v2\FIA01_9875513-04162.png
+SVG : <scratchpad>\qr_v2\FIA01_9875513-04162.svg
+QR  : version 3, ECC M, quiet zone 4 modules
+NOTE: V1 Demo QR code - do not print on real products.
+
+$ gen_qr.py --type FIA01 --sn 9875513-04158 --out <scratchpad>/qr_default  (default BASE_URL, rc=0)
+URL : http://localhost:8000/FIA01/9875513-04158
+PNG : <scratchpad>\qr_default\FIA01_9875513-04158.png
+SVG : <scratchpad>\qr_default\FIA01_9875513-04158.svg
+QR  : version 3, ECC M, quiet zone 4 modules
+NOTE: V1 Demo QR code - do not print on real products.

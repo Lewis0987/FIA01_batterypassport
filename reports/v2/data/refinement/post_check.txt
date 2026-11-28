@@ -1,0 +1,25 @@
+OK	v1_all: identical before/after (18 files)	changed=[]
+OK	must_keep: identical before/after (18 files)	changed=[]
+OK	qr_output: identical before/after (14 files)	changed=[]
+OK	evidence: identical before/after (1336 files)	changed=[]
+OK	v2: only authorized files changed	changed=['v2/app/i18n.py', 'v2/app/static/css/label.css', 'v2/app/templates/base.html', 'v2/app/templates/label.html', 'v2/tests/test_mock_data.py']
+OK	git branch unchanged	'feature/v2-demo'
+OK	git head unchanged	'5f88987acb77380af792a8d5eef90944d6c19762'
+OK	git cached unchanged	''
+OK	git tags unchanged	''
+OK	git branches unchanged	'develop\n* feature/v2-demo\n  main'
+OK	git config_sha unchanged	'e3f78ae54db8cf8d1f3a072a7ad53003aad122c8a216b663097725a301ec5ddf'
+OK	git index_sha256 unchanged	'8696431ab7207f6dc0e7d380723e3848ca60b8dfd3f6d9e91283d121c44e3218'
+OK	git index_lock_exists unchanged	False
+OK	git diff --cached empty	
+OK	v1/data/products.json == a18b5f53...	
+OK	v2/data/products.json == c3dcf2a4... (fixed V2-B baseline)	
+OK	tools/gen_qr.py == 590953e4... (R3)	
+
+## changed files (before -> after SHA256)
+3dc6640f0e4e9ae46b1dd7beb0237dee6a871892e31c045938bc72345c0607c3 -> 03d1d1c2571528fb353f732dde8f3c7dc40cc68acc7a9fc0c85d4f4bb8ba8be7 *v2/app/i18n.py
+c30b6c508607696cded00d0efe65d58705cbcc1255611c57e6ea1063c14f1122 -> 211d42f195789404ea41ae086934f483bcd159c7e57c7faf9cbf9a9796ef79cd *v2/app/static/css/label.css
+4ff8fdf1d998866f68b651f7cb96ff3c72a4306bc5695cc3cce7100b37ac8336 -> e148cd36083eafdae6695bb6aa152546b96716ba1ae8ab14029f3bff01d37b57 *v2/app/templates/base.html
+a2ca5790dccb3bd8bb2654d3cec950ffafe31b2c180fc51c49c5530ee81c3ccd -> 00dbff1d46d44dd42e21e50d6bb8944d972a666e026e2c592527ae23e1430964 *v2/app/templates/label.html
+3f23c704f08207693350701f8d35b482e24b353a1e3ea87595a0c9942ad73496 -> 90a791749b5bb96526e9917242aeca14ecf9a277d726b0d5cd625536c88277b0 *v2/tests/test_mock_data.py
+code_diff.patch sha256: 656c9ebc0400309bb61d0192d2c260ba4ead709d3547e671b81487bb5f534202

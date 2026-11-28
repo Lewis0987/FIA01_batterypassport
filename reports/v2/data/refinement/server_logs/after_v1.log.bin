@@ -1,0 +1,165 @@
+INFO:     Started server process [58156]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:60033 - "GET /FIA01/9875513-04158 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63861 - "GET /FIA01/9875513-04158 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63861 - "GET /static/css/label.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63861 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63861 - "GET /FIA01/9875513-04159 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63861 - "GET /static/css/label.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63861 - "GET /FIA01/9875513-04160 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63861 - "GET /static/css/label.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63861 - "GET /FIA01/9875513-04161 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63861 - "GET /static/css/label.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63861 - "GET /FIA01/9875513-04162 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63861 - "GET /static/css/label.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50323 - "GET /FIA01/9875513-04158 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50323 - "GET /FIA01/9875513-04158?lang=en HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50323 - "GET /FIA01/9875513-04158?lang=zh-TW HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50323 - "GET /FIA01/9875513-04159 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50323 - "GET /FIA01/9875513-04159?lang=en HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50323 - "GET /FIA01/9875513-04159?lang=zh-TW HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50323 - "GET /FIA01/9875513-04160 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50323 - "GET /FIA01/9875513-04160?lang=en HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50323 - "GET /FIA01/9875513-04160?lang=zh-TW HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50323 - "GET /FIA01/9875513-04161 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50323 - "GET /FIA01/9875513-04161?lang=en HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50323 - "GET /FIA01/9875513-04161?lang=zh-TW HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50323 - "GET /FIA01/9875513-04162 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50323 - "GET /FIA01/9875513-04162?lang=en HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50323 - "GET /FIA01/9875513-04162?lang=zh-TW HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50323 - "GET /FIA01/9875513-04158?lang=fr HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50323 - "GET /static/css/label.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50323 - "GET /FIA01/0000000-00000 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50323 - "GET /FIA99/9875513-04158 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50323 - "GET /data/products.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50323 - "GET /docs HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50323 - "GET /openapi.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50323 - "GET /redoc HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50323 - "POST /FIA01/9875513-04158 HTTP/1.1" 405 Method Not Allowed
+INFO:     127.0.0.1:50323 - "PUT /FIA01/9875513-04158 HTTP/1.1" 405 Method Not Allowed
+INFO:     127.0.0.1:50323 - "DELETE /FIA01/9875513-04158 HTTP/1.1" 405 Method Not Allowed
+INFO:     127.0.0.1:50323 - "GET /FIA01/0000000-00000?lang=zh-TW HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50325 - "GET /FIA01/9875513-04158 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50325 - "GET /FIA01/9875513-04158?lang=en HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50325 - "GET /FIA01/9875513-04158?lang=zh-TW HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50325 - "GET /FIA01/9875513-04159 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50325 - "GET /FIA01/9875513-04159?lang=en HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50325 - "GET /FIA01/9875513-04159?lang=zh-TW HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50325 - "GET /FIA01/9875513-04160 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50325 - "GET /FIA01/9875513-04160?lang=en HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50325 - "GET /FIA01/9875513-04160?lang=zh-TW HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50325 - "GET /FIA01/9875513-04161 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50325 - "GET /FIA01/9875513-04161?lang=en HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50325 - "GET /FIA01/9875513-04161?lang=zh-TW HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50325 - "GET /FIA01/9875513-04162 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50325 - "GET /FIA01/9875513-04162?lang=en HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50325 - "GET /FIA01/9875513-04162?lang=zh-TW HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50326 - "GET /FIA01/9875513-04158/../../data/products.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50327 - "GET /FIA01/../data/products.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50328 - "GET /../data/products.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50329 - "GET /../../v1/data/products.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50330 - "GET /data/products.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50332 - "GET /v1/data/products.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50333 - "GET /v2/data/products.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50334 - "GET /static/../data/products.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50335 - "GET /static/../../data/products.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50336 - "GET /static/../../v1/data/products.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52390 - "GET /static/../../v2/data/products.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57151 - "GET /static/css/../../../data/products.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57152 - "GET /static/css/../../../../v2/data/products.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57153 - "GET /static/../data/products.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57154 - "GET /static/../../v2/data/products.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57155 - "GET /static/../../data/products.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57156 - "GET /static/..%5C..%5Cdata%5Cproducts.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57157 - "GET /static/%252e%252e/data/products.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57158 - "GET /static/....//....//data/products.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57159 - "GET /FIA01/../../data/products.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57160 - "GET /../../v2/data/products.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57161 - "GET /static/../main.py HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57162 - "GET /static/../../app/main.py HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57163 - "GET /static/../templates/label.html HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57165 - "GET /static/../../v2/app/config.py HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57166 - "GET /app/main.py HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57167 - "GET /v2/app/main.py HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57168 - "GET /static/css/../../templates/base.html HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57169 - "GET /static/css/label.css/../../../data/products.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57205 - "GET /FIA01/9875513-04158 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56536 - "GET /data/products.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54810 - "GET /FIA01/9875513-04158 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54810 - "GET /FIA01/9875513-04158?lang=en HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54810 - "GET /FIA01/9875513-04158?lang=zh-TW HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54810 - "GET /FIA01/9875513-04159 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54810 - "GET /FIA01/9875513-04159?lang=en HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54810 - "GET /FIA01/9875513-04159?lang=zh-TW HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54810 - "GET /FIA01/9875513-04160 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54810 - "GET /FIA01/9875513-04160?lang=en HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54810 - "GET /FIA01/9875513-04160?lang=zh-TW HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54810 - "GET /FIA01/9875513-04161 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54810 - "GET /FIA01/9875513-04161?lang=en HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54810 - "GET /FIA01/9875513-04161?lang=zh-TW HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54810 - "GET /FIA01/9875513-04162 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54810 - "GET /FIA01/9875513-04162?lang=en HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54810 - "GET /FIA01/9875513-04162?lang=zh-TW HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54810 - "GET /FIA01/9875513-04158?lang=fr HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54810 - "GET /static/css/label.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54810 - "GET /FIA01/0000000-00000 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54810 - "GET /FIA99/9875513-04158 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54810 - "GET /data/products.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54810 - "GET /docs HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54810 - "GET /openapi.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54810 - "GET /redoc HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54810 - "POST /FIA01/9875513-04158 HTTP/1.1" 405 Method Not Allowed
+INFO:     127.0.0.1:54810 - "PUT /FIA01/9875513-04158 HTTP/1.1" 405 Method Not Allowed
+INFO:     127.0.0.1:54810 - "DELETE /FIA01/9875513-04158 HTTP/1.1" 405 Method Not Allowed
+INFO:     127.0.0.1:54810 - "GET /FIA01/0000000-00000?lang=zh-TW HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60587 - "GET /FIA01/9875513-04158 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60587 - "GET /FIA01/9875513-04158?lang=en HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60587 - "GET /FIA01/9875513-04158?lang=zh-TW HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60587 - "GET /FIA01/9875513-04159 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60587 - "GET /FIA01/9875513-04159?lang=en HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60587 - "GET /FIA01/9875513-04159?lang=zh-TW HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60587 - "GET /FIA01/9875513-04160 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60587 - "GET /FIA01/9875513-04160?lang=en HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60587 - "GET /FIA01/9875513-04160?lang=zh-TW HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60587 - "GET /FIA01/9875513-04161 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60587 - "GET /FIA01/9875513-04161?lang=en HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60587 - "GET /FIA01/9875513-04161?lang=zh-TW HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60587 - "GET /FIA01/9875513-04162 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60587 - "GET /FIA01/9875513-04162?lang=en HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60587 - "GET /FIA01/9875513-04162?lang=zh-TW HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60588 - "GET /FIA01/9875513-04158/../../data/products.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60589 - "GET /FIA01/../data/products.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60590 - "GET /../data/products.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60591 - "GET /../../v1/data/products.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60592 - "GET /data/products.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60593 - "GET /v1/data/products.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60594 - "GET /v2/data/products.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60595 - "GET /static/../data/products.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60596 - "GET /static/../../data/products.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60597 - "GET /static/../../v1/data/products.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60598 - "GET /static/../../v2/data/products.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60599 - "GET /static/css/../../../data/products.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60600 - "GET /static/css/../../../../v2/data/products.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60601 - "GET /static/../data/products.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60602 - "GET /static/../../v2/data/products.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60603 - "GET /static/../../data/products.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60604 - "GET /static/..%5C..%5Cdata%5Cproducts.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60605 - "GET /static/%252e%252e/data/products.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60606 - "GET /static/....//....//data/products.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60607 - "GET /FIA01/../../data/products.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60608 - "GET /../../v2/data/products.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60609 - "GET /static/../main.py HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60610 - "GET /static/../../app/main.py HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60611 - "GET /static/../templates/label.html HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60612 - "GET /static/../../v2/app/config.py HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60613 - "GET /app/main.py HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60614 - "GET /v2/app/main.py HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60615 - "GET /static/css/../../templates/base.html HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60616 - "GET /static/css/label.css/../../../data/products.json HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60651 - "GET /FIA01/9875513-04158 HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [58156]

@@ -1,0 +1,3 @@
+[2026-11-28T13:32:49] CMD (cwd=D:\lewis_ProJ\FIA01): D:\lewis_ProJ\FIA01\.venv\Scripts\python.exe -m uvicorn v2.app.main:app --host 127.0.0.1 --port 8001
+[2026-11-28T13:32:49] SERVER_PID=39048
+[2026-11-28T13:36:56] STOPPED gracefully (CTRL_BREAK) rc=3

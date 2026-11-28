@@ -1,0 +1,129 @@
+/* FIA01 V1 Demo - mobile first, single column card. No external fonts or CDN. */
+
+:root {
+  --bg: #f2f4f7;
+  --card: #ffffff;
+  --text: #1a1d21;
+  --muted: #5f6b7a;
+  --line: #dde2e8;
+  --accent: #0b5cad;
+  --notice-bg: #fff6db;
+  --notice-text: #6b4e00;
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans TC",
+    "PingFang TC", "Microsoft JhengHei", sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.card {
+  max-width: 480px;
+  margin: 0 auto;
+  background: var(--card);
+  min-height: 100vh;
+}
+
+.card-header,
+.ident,
+.field,
+.card-footer {
+  padding: 16px;
+  border-bottom: 1px solid var(--line);
+}
+
+.brand-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.brand {
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+}
+
+.brand.small { font-size: 1rem; }
+
+.subtitle { color: var(--muted); }
+
+.lang { white-space: nowrap; color: var(--muted); }
+.lang a { color: var(--accent); text-decoration: none; padding: 4px; }
+.lang a[aria-current="true"] { font-weight: 700; text-decoration: underline; }
+
+.demo-notice {
+  margin: 0;
+  padding: 8px 16px;
+  background: var(--notice-bg);
+  color: var(--notice-text);
+  font-size: 0.875rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.ident dl,
+dl.ident { margin: 0; }
+
+.ident-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 2px 0;
+}
+
+.ident dt { color: var(--muted); }
+.ident dd { margin: 0; font-weight: 600; overflow-wrap: anywhere; text-align: right; }
+
+.field h2 {
+  margin: 0 0 4px;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+}
+
+.field .value {
+  margin: 0;
+  font-size: 1.75rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+
+.field .value-muted {
+  font-size: 1.125rem;
+  font-weight: 500;
+  color: var(--muted);
+}
+
+.error p { margin: 4px 0 0; }
+.error .ident { padding: 12px 0 0; border: 0; }
+
+.card-footer {
+  border-bottom: 0;
+  color: var(--muted);
+  font-size: 0.875rem;
+  text-align: center;
+}
+
+/* Tablet / desktop: centered card with some breathing room. */
+@media (min-width: 600px) {
+  body { padding: 32px 16px; }
+  .card {
+    min-height: 0;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    overflow: hidden;
+  }
+}

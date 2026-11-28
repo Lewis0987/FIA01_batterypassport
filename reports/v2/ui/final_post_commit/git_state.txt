@@ -1,0 +1,69 @@
+## refs
+feature/v2-demo
+refs/heads/develop 11bcc2f25fa99d38dcef913c46e7920640854228
+refs/heads/feature/v2-demo 5f88987acb77380af792a8d5eef90944d6c19762
+refs/heads/main 11bcc2f25fa99d38dcef913c46e7920640854228
+refs/tags/v1.0-demo 54d68788585d7550c8d061f8a32e3e34241dc60b
+11bcc2f25fa99d38dcef913c46e7920640854228
+## HEAD / parent
+5f88987acb77380af792a8d5eef90944d6c19762 parent=c93a3e21a73eb4ea405df23dd34b37ec03d16745 date=Sat Nov 28 11:08:12 2026 +0800 V2-A Demo_電子產品標籤UI設計及RWD驗收完成
+## index
+8696431ab7207f6dc0e7d380723e3848ca60b8dfd3f6d9e91283d121c44e3218 *.git/index
+ls: cannot access '.git/index.lock': No such file or directory
+## diff --cached
+## diff (tracked working vs index)
+clean
+## status
+?? reports/v2/ui/final_post_commit/committed_evidence_eol_normalized.txt
+?? reports/v2/ui/final_post_commit/git_state.txt
+?? reports/v2/ui/final_post_commit/pip_check.txt
+?? reports/v2/ui/final_post_commit/pytest_all.txt
+?? reports/v2/ui/final_post_commit/pytest_v1.txt
+?? reports/v2/ui/final_post_commit/pytest_v2.txt
+?? reports/v2/ui/final_post_commit/snapshot_v1/bodies/css.bin
+?? reports/v2/ui/final_post_commit/snapshot_v1/bodies/e404_combo.bin
+?? reports/v2/ui/final_post_commit/snapshot_v1/bodies/e404_data.bin
+?? reports/v2/ui/final_post_commit/snapshot_v1/bodies/e404_docs.bin
+?? reports/v2/ui/final_post_commit/snapshot_v1/bodies/e404_invalid_chars.bin
+?? reports/v2/ui/final_post_commit/snapshot_v1/bodies/e404_openapi.bin
+?? reports/v2/ui/final_post_commit/snapshot_v1/bodies/e404_path.bin
+?? reports/v2/ui/final_post_commit/snapshot_v1/bodies/e404_redoc.bin
+?? reports/v2/ui/final_post_commit/snapshot_v1/bodies/e404_root.bin
+?? reports/v2/ui/final_post_commit/snapshot_v1/bodies/e404_traversal.bin
+?? reports/v2/ui/final_post_commit/snapshot_v1/bodies/e404_unknown_sn.bin
+?? reports/v2/ui/final_post_commit/snapshot_v1/bodies/e404_unknown_sn_zhTW.bin
+?? reports/v2/ui/final_post_commit/snapshot_v1/bodies/e404_unknown_type.bin
+?? reports/v2/ui/final_post_commit/snapshot_v1/bodies/e405_delete.bin
+?? reports/v2/ui/final_post_commit/snapshot_v1/bodies/e405_post.bin
+?? reports/v2/ui/final_post_commit/snapshot_v1/bodies/e405_put_zhTW.bin
+?? reports/v2/ui/final_post_commit/snapshot_v1/bodies/e500_en.bin
+?? reports/v2/ui/final_post_commit/snapshot_v1/bodies/e500_zhTW.bin
+?? reports/v2/ui/final_post_commit/snapshot_v1/bodies/e503_en.bin
+?? reports/v2/ui/final_post_commit/snapshot_v1/bodies/e503_zhTW.bin
+?? reports/v2/ui/final_post_commit/snapshot_v1/bodies/label_9875513-04158_default.bin
+?? reports/v2/ui/final_post_commit/snapshot_v1/bodies/label_9875513-04158_en.bin
+?? reports/v2/ui/final_post_commit/snapshot_v1/bodies/label_9875513-04158_invalid.bin
+?? reports/v2/ui/final_post_commit/snapshot_v1/bodies/label_9875513-04158_zhTW.bin
+?? reports/v2/ui/final_post_commit/snapshot_v1/bodies/label_9875513-04159_default.bin
+?? reports/v2/ui/final_post_commit/snapshot_v1/bodies/label_9875513-04159_en.bin
+?? reports/v2/ui/final_post_commit/snapshot_v1/bodies/label_9875513-04159_invalid.bin
+?? reports/v2/ui/final_post_commit/snapshot_v1/bodies/label_9875513-04159_zhTW.bin
+?? reports/v2/ui/final_post_commit/snapshot_v1/bodies/label_9875513-04160_default.bin
+?? reports/v2/ui/final_post_commit/snapshot_v1/bodies/label_9875513-04160_en.bin
+?? reports/v2/ui/final_post_commit/snapshot_v1/bodies/label_9875513-04160_invalid.bin
+?? reports/v2/ui/final_post_commit/snapshot_v1/bodies/label_9875513-04160_zhTW.bin
+?? reports/v2/ui/final_post_commit/snapshot_v1/bodies/label_9875513-04161_default.bin
+?? reports/v2/ui/final_post_commit/snapshot_v1/bodies/label_9875513-04161_en.bin
+?? reports/v2/ui/final_post_commit/snapshot_v1/bodies/label_9875513-04161_invalid.bin
+?? reports/v2/ui/final_post_commit/snapshot_v1/bodies/label_9875513-04161_zhTW.bin
+?? reports/v2/ui/final_post_commit/snapshot_v1/bodies/label_9875513-04162_default.bin
+?? reports/v2/ui/final_post_commit/snapshot_v1/bodies/label_9875513-04162_en.bin
+?? reports/v2/ui/final_post_commit/snapshot_v1/bodies/label_9875513-04162_invalid.bin
+?? reports/v2/ui/final_post_commit/snapshot_v1/bodies/label_9875513-04162_zhTW.bin
+?? reports/v2/ui/final_post_commit/snapshot_v1/bodies/static_redirect.bin
+?? reports/v2/ui/final_post_commit/snapshot_v1/bodies/static_slash.bin
+?? reports/v2/ui/final_post_commit/snapshot_v1/manifest.tsv
+?? reports/v2/ui/final_post_commit/v1_snapshot_compare.txt
+?? reports/v2/ui/final_post_commit/verify_checks.txt
+## listening ports
+8000/8001/9222-9224: no LISTENING

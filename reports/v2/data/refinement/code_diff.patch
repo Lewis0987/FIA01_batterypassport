@@ -1,0 +1,131 @@
+--- a/v2/app/i18n.py
++++ b/v2/app/i18n.py
+@@ -10,7 +10,7 @@
+         "subtitle": "Digital Product Label",
+         "footer": "Digital Product Label System",
+         "demo_notice": "V2 Demo — sample data only, not actual product information.",
+-        "mock_notice": "Mock Data — every value on this page is fictitious test data, not a product claim.",
++        "mock_notice": "Mock Data — For demonstration purposes only.",
+         "lang_switch": "Language",
+         "na": "N/A",
+         "none": "NONE",
+@@ -62,7 +62,7 @@
+         "subtitle": "電子產品標籤",
+         "footer": "電子產品標籤系統",
+         "demo_notice": "V2 Demo — 僅為示範資料，非正式產品資訊。",
+-        "mock_notice": "Mock Data — 本頁所有內容皆為虛構的測試資料，不代表任何產品聲明。",
++        "mock_notice": "模擬資料 — 僅供功能展示使用。",
+         "lang_switch": "語言",
+         "na": "N/A",
+         "none": "NONE",
+--- a/v2/app/static/css/label.css
++++ b/v2/app/static/css/label.css
+@@ -125,6 +125,9 @@
+   text-align: center;
+ }
+ 
++/* V2-B: Mock Data notice = second line of the Demo banner (same banner style) */
++.demo-notice .mock-notice { display: block; }
++
+ /* Page */
+ .page { padding-top: 16px; padding-bottom: 16px; }
+ 
+--- a/v2/app/templates/base.html
++++ b/v2/app/templates/base.html
+@@ -25,7 +25,7 @@
+     </div>
+   </header>
+ 
+-  <p class="demo-notice">{{ t.demo_notice }}</p>
++  <p class="demo-notice">{{ t.demo_notice }}{% block demo_notice_extra %}{% endblock %}</p>
+ 
+   <main class="page">
+     {% block content %}{% endblock %}
+--- a/v2/app/templates/label.html
++++ b/v2/app/templates/label.html
+@@ -1,9 +1,7 @@
+ {% extends "base.html" %}
+ {% block title %}{{ label.product_type }} {{ label.product_sn }}{% endblock %}
++{% block demo_notice_extra %}{% if label.is_mock_data %}<span class="mock-notice" data-mock="true">{{ t.mock_notice }}</span>{% endif %}{% endblock %}
+ {% block content %}
+-{%- if label.is_mock_data %}
+-<p class="mock-notice" data-mock="true">{{ t.mock_notice }}</p>
+-{%- endif %}
+ <div class="cards">
+   {%- for card in cards %}
+   <section class="info-card" data-card="{{ card.key }}" aria-labelledby="card-{{ card.key }}">
+--- a/v2/tests/test_mock_data.py
++++ b/v2/tests/test_mock_data.py
+@@ -207,10 +207,70 @@
+ 
+ @pytest.mark.parametrize("sn", list(MOCK))
+ def test_mock_notice_only_on_mock_records(demo_client, sn):
+-    for lang, text in (("en", "Mock Data — every value"), ("zh-TW", "Mock Data — 本頁所有內容")):
++    for lang in ("en", "zh-TW"):
+         html = page(demo_client, sn, lang)
+         assert ("V2 Demo" in html) and ('class="demo-notice"' in html)  # page-wide notice everywhere
+-        assert (text in html) == bool(MOCK[sn].get("is_mock_data"))
++        assert (MOCK_NOTICE[lang] in html) == bool(MOCK[sn].get("is_mock_data"))
++
++
++# ---------------------------------------------------------------- Mock notice = 2nd line of the Demo banner
++MOCK_NOTICE = {"en": "Mock Data — For demonstration purposes only.", "zh-TW": "模擬資料 — 僅供功能展示使用。"}
++DEMO_NOTICE = {"en": "V2 Demo — sample data only, not actual product information.",
++               "zh-TW": "V2 Demo — 僅為示範資料，非正式產品資訊。"}
++OLD_MOCK_NOTICE = ("every value on this page is fictitious", "本頁所有內容皆為虛構的測試資料")
++BANNER_RE = re.compile(r'<p class="demo-notice">.*?</p>', re.S)
++
++
++def banners(html):
++    return BANNER_RE.findall(html)
++
++
++@pytest.mark.parametrize("lang", ["en", "zh-TW"])
++@pytest.mark.parametrize("sn", [sn for sn, r in MOCK.items() if r.get("is_mock_data")])
++def test_mock_notice_is_second_line_of_demo_banner(demo_client, sn, lang):
++    html = page(demo_client, sn, lang)
++    assert banners(html) == [f'<p class="demo-notice">{DEMO_NOTICE[lang]}'
++                             f'<span class="mock-notice" data-mock="true">{MOCK_NOTICE[lang]}</span></p>']
++    assert html.count(MOCK_NOTICE[lang]) == 1 and html.count("mock-notice") == 1 and html.count("data-mock") == 1
++    assert MOCK_NOTICE[lang] not in html.split("<main", 1)[1]  # not repeated in the page body
++    assert len(re.findall(r'data-card="', html)) == 8 and len(re.findall(r'data-field="', html)) == 22
++
++
++@pytest.mark.parametrize("lang", ["en", "zh-TW"])
++def test_legacy_04160_demo_banner_stays_single_line(demo_client, lang):
++    html = page(demo_client, "9875513-04160", lang)
++    assert banners(html) == [f'<p class="demo-notice">{DEMO_NOTICE[lang]}</p>']  # same markup as before V2-B
++    assert "mock-notice" not in html and "data-mock" not in html and MOCK_NOTICE[lang] not in html
++
++
++@pytest.mark.parametrize("lang", ["en", "zh-TW"])
++def test_error_pages_demo_banner_single_line_without_mock(tmp_client, lang):
++    c, path = tmp_client
++    pages = [c.get(f"/FIA01/0000000-00000?lang={lang}")]
++    path.write_text("{ broken", encoding="utf-8")
++    pages.append(c.get(f"/FIA01/9875513-04158?lang={lang}"))
++    assert [r.status_code for r in pages] == [404, 503]
++    for r in pages:
++        assert banners(r.text) == [f'<p class="demo-notice">{DEMO_NOTICE[lang]}</p>']
++        assert "mock-notice" not in r.text and MOCK_NOTICE[lang] not in r.text
++
++
++def test_old_mock_notice_text_removed(demo_client):
++    for sn in MOCK:
++        for lang in ("en", "zh-TW"):
++            html = page(demo_client, sn, lang)
++            assert not any(old in html for old in OLD_MOCK_NOTICE)
++            assert '<p class="mock-notice"' not in html
++
++
++def test_mock_notice_css_keeps_banner_style(demo_client):
++    css = demo_client.get("/static/css/label.css").text
++    assert ".demo-notice .mock-notice { display: block; }" in css  # own line, inherits the banner style
++    assert css.count(".mock-notice") == 1  # no separate colours / sizes for the Mock line
++    banner = re.search(r"\.demo-notice \{(.*?)\}", css, re.S).group(1)
++    for decl in ("background: var(--notice-bg);", "color: var(--notice-text);", "font-size: 0.875rem;",
++                 "text-align: center;", "padding: 8px 16px;"):
++        assert decl in banner
+ 
+ 
+ def test_last_updated_display_shows_offset():

@@ -1,0 +1,18 @@
+# FIA01 line-ending rules (A0-FIX). Scoped to paths that must keep the LF baseline.
+# Historical evidence (reports/phase1c, reports/phase1d) and requirements-lock.txt are intentionally not covered.
+.gitattributes text eol=lf
+
+v1/** text=auto eol=lf
+v2/** text=auto eol=lf
+tools/** text=auto eol=lf
+
+README.md text eol=lf
+pytest.ini text eol=lf
+
+reports/v2/** text=auto eol=lf
+
+*.png -text !eol
+*.jpg -text !eol
+*.jpeg -text !eol
+*.bin -text !eol
+*.zip -text !eol

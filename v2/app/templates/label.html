@@ -1,5 +1,6 @@
 {% extends "base.html" %}
 {% block title %}{{ label.product_type }} {{ label.product_sn }}{% endblock %}
+{% block demo_notice_extra %}{% if label.is_mock_data %}<span class="mock-notice" data-mock="true">{{ t.mock_notice }}</span>{% endif %}{% endblock %}
 {% block content %}
 <div class="cards">
   {%- for card in cards %}

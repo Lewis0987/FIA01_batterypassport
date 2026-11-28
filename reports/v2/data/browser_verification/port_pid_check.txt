@@ -1,0 +1,46 @@
+2026-11-28T13:37:53
+## netstat lines for 8000/8001 (servers) and 9231-9233 (CDP)
+  TCP    127.0.0.1:9233         127.0.0.1:50805        TIME_WAIT       0
+  TCP    127.0.0.1:9233         127.0.0.1:55285        TIME_WAIT       0
+  TCP    127.0.0.1:9233         127.0.0.1:58512        TIME_WAIT       0
+  TCP    127.0.0.1:9233         127.0.0.1:58513        TIME_WAIT       0
+  TCP    127.0.0.1:9233         127.0.0.1:58791        TIME_WAIT       0
+  TCP    127.0.0.1:9233         127.0.0.1:60716        TIME_WAIT       0
+  TCP    127.0.0.1:9233         127.0.0.1:60799        TIME_WAIT       0
+  TCP    127.0.0.1:9233         127.0.0.1:61079        TIME_WAIT       0
+  TCP    127.0.0.1:9233         127.0.0.1:61080        TIME_WAIT       0
+  TCP    127.0.0.1:9233         127.0.0.1:62630        TIME_WAIT       0
+  TCP    127.0.0.1:49666        127.0.0.1:8001         TIME_WAIT       0
+  TCP    127.0.0.1:49667        127.0.0.1:8000         TIME_WAIT       0
+  TCP    127.0.0.1:50060        127.0.0.1:8001         TIME_WAIT       0
+  TCP    127.0.0.1:50174        127.0.0.1:8001         TIME_WAIT       0
+  TCP    127.0.0.1:50175        127.0.0.1:8000         TIME_WAIT       0
+  TCP    127.0.0.1:50176        127.0.0.1:8001         TIME_WAIT       0
+  TCP    127.0.0.1:50177        127.0.0.1:8001         TIME_WAIT       0
+  TCP    127.0.0.1:50178        127.0.0.1:8000         TIME_WAIT       0
+  TCP    127.0.0.1:50179        127.0.0.1:8001         TIME_WAIT       0
+  TCP    127.0.0.1:50180        127.0.0.1:8000         TIME_WAIT       0
+  TCP    127.0.0.1:50327        127.0.0.1:8001         TIME_WAIT       0
+  TCP    127.0.0.1:50723        127.0.0.1:8000         TIME_WAIT       0
+  TCP    127.0.0.1:51200        127.0.0.1:8001         TIME_WAIT       0
+  TCP    127.0.0.1:51201        127.0.0.1:8001         TIME_WAIT       0
+  TCP    127.0.0.1:51202        127.0.0.1:8000         TIME_WAIT       0
+  TCP    127.0.0.1:51203        127.0.0.1:8001         TIME_WAIT       0
+  TCP    127.0.0.1:51204        127.0.0.1:8001         TIME_WAIT       0
+  TCP    127.0.0.1:51205        127.0.0.1:8000         TIME_WAIT       0
+  TCP    127.0.0.1:51206        127.0.0.1:8001         TIME_WAIT       0
+  TCP    127.0.0.1:51207        127.0.0.1:8001         TIME_WAIT       0
+  TCP    127.0.0.1:51208        127.0.0.1:8000         TIME_WAIT       0
+  TCP    127.0.0.1:51209        127.0.0.1:8001         TIME_WAIT       0
+  TCP    127.0.0.1:51210        127.0.0.1:8001         TIME_WAIT       0
+  TCP    127.0.0.1:55782        127.0.0.1:8001         TIME_WAIT       0
+  TCP    127.0.0.1:58252        127.0.0.1:8001         TIME_WAIT       0
+  TCP    127.0.0.1:58478        127.0.0.1:8001         TIME_WAIT       0
+  TCP    127.0.0.1:62165        127.0.0.1:8001         TIME_WAIT       0
+  TCP    127.0.0.1:63289        127.0.0.1:8001         TIME_WAIT       0
+  TCP    127.0.0.1:64859        127.0.0.1:8001         TIME_WAIT       0
+  TCP    127.0.0.1:65202        127.0.0.1:8001         TIME_WAIT       0
+LISTENING/ESTABLISHED: 0 -> ports released (only TIME_WAIT)
+## chrome/msedge/node/python processes whose command line refers to this verification (profiles, uvicorn, srvctl2, CDP ports)
+none
+RESULT: PASS

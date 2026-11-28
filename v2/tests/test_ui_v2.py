@@ -19,7 +19,16 @@ from v2.app.repository import JsonLabelRepository
 from v2.tests.conftest import DEMO_DATA_FILE, fixture_records, make_record, write_json
 
 URL = "/FIA01/9875513-04158"
+# V2-B: 04158 now carries Mock Data; 04160 stays in the legacy 8-key format (all new fields N/A).
+LEGACY_URL = "/FIA01/9875513-04160"
 DEMO_RECORDS = json.loads(DEMO_DATA_FILE.read_text(encoding="utf-8"))
+# JSON key(s) behind each UI field (value + unit pairs map to one field; UL is always N/A).
+FIELD_SOURCE = {
+    "rated_capacity": ("rated_capacity", "rated_capacity_unit"),
+    "mass": ("mass", "mass_unit"),
+    "voltage": ("voltage", "voltage_unit"),
+    "ul_information": (),
+}
 
 CARD_ORDER = ["identification", "label", "manufacturing", "specifications",
               "certification", "safety", "environmental", "documents"]
@@ -65,6 +74,10 @@ def demo_label():
     return JsonLabelRepository(DEMO_DATA_FILE).get("FIA01", "9875513-04158")
 
 
+def legacy_html(client, lang="en"):
+    return client.get(f"{LEGACY_URL}?lang={lang}").text
+
+
 @pytest.fixture
 def with_overrides(monkeypatch):
     """Presentation fixture: inject display values without touching the data file or model."""
@@ -91,15 +104,15 @@ def test_card_fields_in_order(demo_client):
 # 3. fields without data show N/A
 @pytest.mark.parametrize("lang", ["en", "zh-TW"])
 def test_unprovided_fields_show_na(demo_client, lang):
-    html = demo_client.get(f"{URL}?lang={lang}").text
+    html = demo_client.get(f"{LEGACY_URL}?lang={lang}").text  # V2-B: legacy-format record
     for name in NA_FIELDS:
         assert cell(html, name) == ("na", "N/A"), name
-    assert "NONE" not in html  # no list is confirmed empty in V2-A data
+    assert "NONE" not in html  # a legacy record has no empty lists
 
 
 # 4. every card is shown even when all of its fields are empty
 def test_empty_cards_still_shown(demo_client):
-    html = demo_client.get(URL).text
+    html = demo_client.get(LEGACY_URL).text  # V2-B: legacy-format record
     for key in ("manufacturing", "safety", "environmental", "documents", "certification"):
         block = card_html(html, key)
         assert 'data-state="value"' not in block and 'data-state="na"' in block
@@ -119,7 +132,7 @@ def test_existing_data_shown(demo_client, rec):
 # 6. NONE (confirmed empty list) differs from N/A (missing) - presentation fixture
 def test_none_versus_na_fixture(demo_client, with_overrides):
     with_overrides(documents=[], other_certifications=[], model=None)
-    html = demo_client.get(URL).text
+    html = demo_client.get(LEGACY_URL).text  # V2-B: legacy record, so untouched fields stay N/A
     assert cell(html, "documents") == ("none", "NONE")
     assert cell(html, "other_certifications") == ("none", "NONE")
     assert cell(html, "model") == ("na", "N/A")
@@ -162,9 +175,25 @@ def test_list_values_are_plain_text(demo_client, with_overrides):
 
 # 8. the real view model never invents data
 def test_view_model_has_only_real_data():
-    cards = presentation.build_cards(demo_label())
+    # Original test ID kept. V2-B: 04158 (most fields filled) shows exactly what its JSON provides.
+    _assert_view_model_matches_json(next(r for r in DEMO_RECORDS if r["product_sn"] == "9875513-04158"))
+
+
+@pytest.mark.parametrize("rec", DEMO_RECORDS, ids=[r["product_sn"] for r in DEMO_RECORDS])
+def test_view_model_matches_json_for_every_record(rec):
+    _assert_view_model_matches_json(rec)
+
+
+def _assert_view_model_matches_json(rec):
+    # V2-B: a field shows a value only when the data file provides one; nothing is invented.
+    label = JsonLabelRepository(DEMO_DATA_FILE).get(rec["product_type"], rec["product_sn"])
+    cards = presentation.build_cards(label)
     states = {f.key: f.state for c in cards for f in c.fields}
-    assert {k for k, s in states.items() if s == "value"} == DATA_FIELDS
+    provided = {f for f in ALL_FIELDS
+                if f != "ul_information" and rec.get(FIELD_SOURCE.get(f, (f,))[0]) not in (None, [])}
+    assert {k for k, s in states.items() if s == "value"} == provided
+    assert {k for k, s in states.items() if s == "none"} == {f for f in ALL_FIELDS if rec.get(f) == []}
+    assert DATA_FIELDS <= provided and states["ul_information"] == "na"
     assert [c.key for c in cards] == CARD_ORDER
 
 
@@ -232,7 +261,12 @@ def test_no_fake_marks_or_document_links(demo_client, lang):
     for bad in ("download", ".pdf", "<button", "®", "™", "Listed", "Certified", "certified",
                 "Compliant", "已認證", "符合", "<img"):
         assert bad not in html
-    assert cell(html, "documents") == ("na", "N/A")
+    # V2-B: 04158 lists Mock document titles; they must be plain text items, never links.
+    state, inner = cell(html, "documents")
+    titles = next(r for r in DEMO_RECORDS if r["product_sn"] == "9875513-04158")["documents"]
+    assert state == "value" and re.findall(r"<li>([^<]*)</li>", inner) == titles
+    assert "<a" not in inner and "href" not in inner and "http" not in inner
+    assert cell(legacy_html(demo_client, lang), "documents") == ("na", "N/A")
     assert cell(card_html(html, "certification"), "other_certifications") == ("na", "N/A")
 
 

@@ -1,0 +1,150 @@
+============================= test session starts =============================
+platform win32 -- Python 3.14.7, pytest-9.2.0, pluggy-1.7.0
+rootdir: D:\lewis_ProJ\FIA01
+configfile: pytest.ini
+plugins: anyio-4.16.0
+collected 112 items
+
+v2\tests\test_mock_data.py ............................................. [ 40%]
+...................................................................      [100%]
+
+============================== warnings summary ===============================
+.venv\Lib\site-packages\fastapi\testclient.py:1
+  D:\lewis_ProJ\FIA01\.venv\Lib\site-packages\fastapi\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=================================== PASSES ====================================
+__________ test_error_pages_demo_banner_single_line_without_mock[en] __________
+------------------------------ Captured log call ------------------------------
+ERROR    fia01.v2:main.py:103 FIA01 label data unavailable: invalid JSON in C:\Users\Water\AppData\Local\Temp\claude\86ed9f054fff3252\ae1231ea-b226-4ae6-81cd-467bb90071df\scratchpad\pt_doc3\test_error_pages_demo_banner_s0\mock.json: Expecting property name enclosed in double quotes: line 1 column 3 (char 2)
+________ test_error_pages_demo_banner_single_line_without_mock[zh-TW] _________
+------------------------------ Captured log call ------------------------------
+ERROR    fia01.v2:main.py:103 FIA01 label data unavailable: invalid JSON in C:\Users\Water\AppData\Local\Temp\claude\86ed9f054fff3252\ae1231ea-b226-4ae6-81cd-467bb90071df\scratchpad\pt_doc3\test_error_pages_demo_banner_s1\mock.json: Expecting property name enclosed in double quotes: line 1 column 3 (char 2)
+____________ test_one_bad_record_rejects_whole_file_then_recovers _____________
+------------------------------ Captured log call ------------------------------
+ERROR    fia01.v2:main.py:103 FIA01 label data unavailable: record #3 ('FIA01', '9875513-04161') is invalid: record: Value error, rated_capacity and rated_capacity_unit must both be given or both be null
+ERROR    fia01.v2:main.py:103 FIA01 label data unavailable: record #3 ('FIA01', '9875513-04161') is invalid: record: Value error, rated_capacity and rated_capacity_unit must both be given or both be null
+ERROR    fia01.v2:main.py:103 FIA01 label data unavailable: record #3 ('FIA01', '9875513-04161') is invalid: record: Value error, rated_capacity and rated_capacity_unit must both be given or both be null
+ERROR    fia01.v2:main.py:103 FIA01 label data unavailable: record #3 ('FIA01', '9875513-04161') is invalid: record: Value error, rated_capacity and rated_capacity_unit must both be given or both be null
+ERROR    fia01.v2:main.py:103 FIA01 label data unavailable: record #3 ('FIA01', '9875513-04161') is invalid: record: Value error, rated_capacity and rated_capacity_unit must both be given or both be null
+_______________ test_unknown_key_in_file_gives_503_without_leak _______________
+------------------------------ Captured log call ------------------------------
+ERROR    fia01.v2:main.py:103 FIA01 label data unavailable: record #0 ('FIA01', '9875513-04158') is invalid: manufaturer: Extra inputs are not permitted
+__________________ test_startup_refused_on_invalid_mock_file __________________
+------------------------------ Captured log call ------------------------------
+ERROR    fia01.v2:main.py:50 FIA01 startup aborted: record #0 ('FIA01', '9875513-04158') is invalid: record: Value error, mass and mass_unit must both be given or both be null
+=========================== short test summary info ===========================
+PASSED v2/tests/test_mock_data.py::test_model_has_28_json_keys
+PASSED v2/tests/test_mock_data.py::test_every_ui_field_maps_to_json_keys
+PASSED v2/tests/test_mock_data.py::test_legacy_v1_file_loads_with_v2_model
+PASSED v2/tests/test_mock_data.py::test_mock_file_keeps_identity_dates_voltages_and_ul
+PASSED v2/tests/test_mock_data.py::test_04160_is_exact_legacy_record
+PASSED v2/tests/test_mock_data.py::test_mock_flag_per_record
+PASSED v2/tests/test_mock_data.py::test_mock_texts_are_visibly_fictitious
+PASSED v2/tests/test_mock_data.py::test_mock_data_has_no_real_claims_or_links
+PASSED v2/tests/test_mock_data.py::test_every_field_matches_json[en-9875513-04158]
+PASSED v2/tests/test_mock_data.py::test_every_field_matches_json[en-9875513-04159]
+PASSED v2/tests/test_mock_data.py::test_every_field_matches_json[en-9875513-04160]
+PASSED v2/tests/test_mock_data.py::test_every_field_matches_json[en-9875513-04161]
+PASSED v2/tests/test_mock_data.py::test_every_field_matches_json[en-9875513-04162]
+PASSED v2/tests/test_mock_data.py::test_every_field_matches_json[zh-TW-9875513-04158]
+PASSED v2/tests/test_mock_data.py::test_every_field_matches_json[zh-TW-9875513-04159]
+PASSED v2/tests/test_mock_data.py::test_every_field_matches_json[zh-TW-9875513-04160]
+PASSED v2/tests/test_mock_data.py::test_every_field_matches_json[zh-TW-9875513-04161]
+PASSED v2/tests/test_mock_data.py::test_every_field_matches_json[zh-TW-9875513-04162]
+PASSED v2/tests/test_mock_data.py::test_04158_most_fields_filled
+PASSED v2/tests/test_mock_data.py::test_04159_partial_fields
+PASSED v2/tests/test_mock_data.py::test_04160_legacy_page_keeps_demo_notice_and_18_na[en]
+PASSED v2/tests/test_mock_data.py::test_04160_legacy_page_keeps_demo_notice_and_18_na[zh-TW]
+PASSED v2/tests/test_mock_data.py::test_04161_null_empty_list_and_zero
+PASSED v2/tests/test_mock_data.py::test_04162_long_text_and_mixed_language
+PASSED v2/tests/test_mock_data.py::test_mock_notice_only_on_mock_records[9875513-04158]
+PASSED v2/tests/test_mock_data.py::test_mock_notice_only_on_mock_records[9875513-04159]
+PASSED v2/tests/test_mock_data.py::test_mock_notice_only_on_mock_records[9875513-04160]
+PASSED v2/tests/test_mock_data.py::test_mock_notice_only_on_mock_records[9875513-04161]
+PASSED v2/tests/test_mock_data.py::test_mock_notice_only_on_mock_records[9875513-04162]
+PASSED v2/tests/test_mock_data.py::test_mock_notice_is_second_line_of_demo_banner[9875513-04158-en]
+PASSED v2/tests/test_mock_data.py::test_mock_notice_is_second_line_of_demo_banner[9875513-04158-zh-TW]
+PASSED v2/tests/test_mock_data.py::test_mock_notice_is_second_line_of_demo_banner[9875513-04159-en]
+PASSED v2/tests/test_mock_data.py::test_mock_notice_is_second_line_of_demo_banner[9875513-04159-zh-TW]
+PASSED v2/tests/test_mock_data.py::test_mock_notice_is_second_line_of_demo_banner[9875513-04161-en]
+PASSED v2/tests/test_mock_data.py::test_mock_notice_is_second_line_of_demo_banner[9875513-04161-zh-TW]
+PASSED v2/tests/test_mock_data.py::test_mock_notice_is_second_line_of_demo_banner[9875513-04162-en]
+PASSED v2/tests/test_mock_data.py::test_mock_notice_is_second_line_of_demo_banner[9875513-04162-zh-TW]
+PASSED v2/tests/test_mock_data.py::test_legacy_04160_demo_banner_stays_single_line[en]
+PASSED v2/tests/test_mock_data.py::test_legacy_04160_demo_banner_stays_single_line[zh-TW]
+PASSED v2/tests/test_mock_data.py::test_error_pages_demo_banner_single_line_without_mock[en]
+PASSED v2/tests/test_mock_data.py::test_error_pages_demo_banner_single_line_without_mock[zh-TW]
+PASSED v2/tests/test_mock_data.py::test_old_mock_notice_text_removed
+PASSED v2/tests/test_mock_data.py::test_mock_notice_css_keeps_banner_style
+PASSED v2/tests/test_mock_data.py::test_last_updated_display_shows_offset
+PASSED v2/tests/test_mock_data.py::test_value_and_unit_keep_original_precision
+PASSED v2/tests/test_mock_data.py::test_list_items_in_order_as_plain_text
+PASSED v2/tests/test_mock_data.py::test_data_values_are_html_escaped
+PASSED v2/tests/test_mock_data.py::test_invalid_v2b_value_rejected[model_blank]
+PASSED v2/tests/test_mock_data.py::test_invalid_v2b_value_rejected[model_whitespace]
+PASSED v2/tests/test_mock_data.py::test_invalid_v2b_value_rejected[model_too_long]
+PASSED v2/tests/test_mock_data.py::test_invalid_v2b_value_rejected[model_line_break]
+PASSED v2/tests/test_mock_data.py::test_invalid_v2b_value_rejected[model_control_char]
+PASSED v2/tests/test_mock_data.py::test_invalid_v2b_value_rejected[model_number_type]
+PASSED v2/tests/test_mock_data.py::test_invalid_v2b_value_rejected[part_number_space]
+PASSED v2/tests/test_mock_data.py::test_invalid_v2b_value_rejected[part_number_non_ascii]
+PASSED v2/tests/test_mock_data.py::test_invalid_v2b_value_rejected[label_version_too_long]
+PASSED v2/tests/test_mock_data.py::test_invalid_v2b_value_rejected[label_version_number_type]
+PASSED v2/tests/test_mock_data.py::test_invalid_v2b_value_rejected[last_updated_no_offset]
+PASSED v2/tests/test_mock_data.py::test_invalid_v2b_value_rejected[last_updated_z_suffix]
+PASSED v2/tests/test_mock_data.py::test_invalid_v2b_value_rejected[last_updated_date_only]
+PASSED v2/tests/test_mock_data.py::test_invalid_v2b_value_rejected[last_updated_bad_hour]
+PASSED v2/tests/test_mock_data.py::test_invalid_v2b_value_rejected[manufacturing_date_slash]
+PASSED v2/tests/test_mock_data.py::test_invalid_v2b_value_rejected[manufacturing_date_not_calendar]
+PASSED v2/tests/test_mock_data.py::test_invalid_v2b_value_rejected[capacity_without_unit]
+PASSED v2/tests/test_mock_data.py::test_invalid_v2b_value_rejected[unit_without_capacity]
+PASSED v2/tests/test_mock_data.py::test_invalid_v2b_value_rejected[capacity_unknown_unit]
+PASSED v2/tests/test_mock_data.py::test_invalid_v2b_value_rejected[capacity_zero]
+PASSED v2/tests/test_mock_data.py::test_invalid_v2b_value_rejected[capacity_number_type]
+PASSED v2/tests/test_mock_data.py::test_invalid_v2b_value_rejected[mass_negative]
+PASSED v2/tests/test_mock_data.py::test_invalid_v2b_value_rejected[mass_exponent]
+PASSED v2/tests/test_mock_data.py::test_invalid_v2b_value_rejected[mass_comma]
+PASSED v2/tests/test_mock_data.py::test_invalid_v2b_value_rejected[mass_unknown_unit]
+PASSED v2/tests/test_mock_data.py::test_invalid_v2b_value_rejected[list_given_as_string]
+PASSED v2/tests/test_mock_data.py::test_invalid_v2b_value_rejected[list_item_number]
+PASSED v2/tests/test_mock_data.py::test_invalid_v2b_value_rejected[list_nested]
+PASSED v2/tests/test_mock_data.py::test_invalid_v2b_value_rejected[list_item_blank]
+PASSED v2/tests/test_mock_data.py::test_invalid_v2b_value_rejected[list_duplicate_items]
+PASSED v2/tests/test_mock_data.py::test_invalid_v2b_value_rejected[documents_too_many]
+PASSED v2/tests/test_mock_data.py::test_invalid_v2b_value_rejected[symbols_too_many]
+PASSED v2/tests/test_mock_data.py::test_invalid_v2b_value_rejected[hazardous_too_many]
+PASSED v2/tests/test_mock_data.py::test_invalid_v2b_value_rejected[documents_url]
+PASSED v2/tests/test_mock_data.py::test_invalid_v2b_value_rejected[documents_www]
+PASSED v2/tests/test_mock_data.py::test_invalid_v2b_value_rejected[documents_scheme]
+PASSED v2/tests/test_mock_data.py::test_invalid_v2b_value_rejected[documents_pdf_name]
+PASSED v2/tests/test_mock_data.py::test_invalid_v2b_value_rejected[safety_item_too_long]
+PASSED v2/tests/test_mock_data.py::test_invalid_v2b_value_rejected[disposal_too_long]
+PASSED v2/tests/test_mock_data.py::test_invalid_v2b_value_rejected[manufacturer_too_long]
+PASSED v2/tests/test_mock_data.py::test_invalid_v2b_value_rejected[is_mock_string]
+PASSED v2/tests/test_mock_data.py::test_invalid_v2b_value_rejected[is_mock_number]
+PASSED v2/tests/test_mock_data.py::test_invalid_v2b_value_rejected[is_mock_null]
+PASSED v2/tests/test_mock_data.py::test_invalid_v2b_value_rejected[unknown_key_typo]
+PASSED v2/tests/test_mock_data.py::test_valid_v2b_value_accepted[omitted_new_keys]
+PASSED v2/tests/test_mock_data.py::test_valid_v2b_value_accepted[explicit_nulls]
+PASSED v2/tests/test_mock_data.py::test_valid_v2b_value_accepted[empty_lists]
+PASSED v2/tests/test_mock_data.py::test_valid_v2b_value_accepted[label_version_zero]
+PASSED v2/tests/test_mock_data.py::test_valid_v2b_value_accepted[model_at_limit]
+PASSED v2/tests/test_mock_data.py::test_valid_v2b_value_accepted[disposal_at_limit_multiline]
+PASSED v2/tests/test_mock_data.py::test_valid_v2b_value_accepted[documents_at_limit]
+PASSED v2/tests/test_mock_data.py::test_valid_v2b_value_accepted[symbols_at_limit]
+PASSED v2/tests/test_mock_data.py::test_valid_v2b_value_accepted[chinese_text]
+PASSED v2/tests/test_mock_data.py::test_valid_v2b_value_accepted[negative_offset]
+PASSED v2/tests/test_mock_data.py::test_valid_v2b_value_accepted[small_decimal_capacity]
+PASSED v2/tests/test_mock_data.py::test_valid_v2b_value_accepted[mass_in_kg]
+PASSED v2/tests/test_mock_data.py::test_valid_v2b_value_accepted[mock_flag_false]
+PASSED v2/tests/test_mock_data.py::test_documented_limits_match_model
+PASSED v2/tests/test_mock_data.py::test_one_bad_record_rejects_whole_file_then_recovers
+PASSED v2/tests/test_mock_data.py::test_same_url_shows_updated_mock_data
+PASSED v2/tests/test_mock_data.py::test_unknown_key_in_file_gives_503_without_leak
+PASSED v2/tests/test_mock_data.py::test_duplicate_identity_rejected_with_new_fields
+PASSED v2/tests/test_mock_data.py::test_duplicate_json_key_in_new_field_rejected
+PASSED v2/tests/test_mock_data.py::test_startup_refused_on_invalid_mock_file
+PASSED v2/tests/test_mock_data.py::test_qr_urls_unchanged_and_resolve
+======================= 112 passed, 1 warning in 0.87s ========================

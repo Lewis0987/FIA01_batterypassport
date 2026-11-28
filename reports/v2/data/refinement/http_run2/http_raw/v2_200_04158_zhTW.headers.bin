@@ -1,0 +1,10 @@
+HTTP/1.1 200 OK
+date: Sat, 28 Nov 2026 09:05:54 GMT
+server: uvicorn
+cache-control: no-store
+x-robots-tag: noindex, nofollow
+x-content-type-options: nosniff
+referrer-policy: no-referrer
+content-length: 7398
+content-type: text/html; charset=utf-8
+

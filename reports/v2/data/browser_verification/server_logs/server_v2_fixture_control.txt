@@ -1,0 +1,4 @@
+[2026-11-28T13:37:01] FIA01_V2_DATA_FILE=C:/Users/Water/AppData/Local/Temp/claude/86ed9f054fff3252/ae1231ea-b226-4ae6-81cd-467bb90071df/scratchpad/v2b_bv/fixture/products_fixture.json
+[2026-11-28T13:37:01] CMD (cwd=D:\lewis_ProJ\FIA01): D:\lewis_ProJ\FIA01\.venv\Scripts\python.exe -m uvicorn v2.app.main:app --host 127.0.0.1 --port 8001
+[2026-11-28T13:37:01] SERVER_PID=58876
+[2026-11-28T13:37:24] STOPPED gracefully (CTRL_BREAK) rc=3

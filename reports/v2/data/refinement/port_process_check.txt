@@ -1,0 +1,6 @@
+# Ports 8000/8001 (servers) and 9341-9344 (CDP) after shutdown
+(no entries)
+LISTENING/ESTABLISHED: []
+
+# Remaining test processes (uvicorn / srvctl2 / CDP browsers with v2r profiles / node v2r_cdp)
+(none)

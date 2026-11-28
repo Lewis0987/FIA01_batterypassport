@@ -1,0 +1,108 @@
+== 1. 13 個原始 CRLF 證據檔
+OK  清單 13 個
+   reports/v2/data/browser_verification/qr/FIA01_9875513-04158.svg
+      before: text=auto eol=lf clean==raw=False | after: text=unset eol=unspecified clean==raw=True | sha256 不變 CRLF=2 raw_blob=d90e1c546a clean_blob=d90e1c546a
+   reports/v2/data/browser_verification/qr/FIA01_9875513-04159.svg
+      before: text=auto eol=lf clean==raw=False | after: text=unset eol=unspecified clean==raw=True | sha256 不變 CRLF=2 raw_blob=44f47511fe clean_blob=44f47511fe
+   reports/v2/data/browser_verification/qr/FIA01_9875513-04160.svg
+      before: text=auto eol=lf clean==raw=False | after: text=unset eol=unspecified clean==raw=True | sha256 不變 CRLF=2 raw_blob=ea1aa3d5f1 clean_blob=ea1aa3d5f1
+   reports/v2/data/browser_verification/qr/FIA01_9875513-04161.svg
+      before: text=auto eol=lf clean==raw=False | after: text=unset eol=unspecified clean==raw=True | sha256 不變 CRLF=2 raw_blob=e2a84d2015 clean_blob=e2a84d2015
+   reports/v2/data/browser_verification/qr/FIA01_9875513-04162.svg
+      before: text=auto eol=lf clean==raw=False | after: text=unset eol=unspecified clean==raw=True | sha256 不變 CRLF=2 raw_blob=0c7bb2f92f clean_blob=0c7bb2f92f
+   reports/v2/data/browser_verification/snapshot_v1/manifest.tsv
+      before: text=auto eol=lf clean==raw=False | after: text=unset eol=unspecified clean==raw=True | sha256 不變 CRLF=42 raw_blob=9422d1efae clean_blob=9422d1efae
+   reports/v2/data/refinement/pip_check.txt
+      before: text=auto eol=lf clean==raw=False | after: text=unset eol=unspecified clean==raw=True | sha256 不變 CRLF=1 raw_blob=70f4b342b6 clean_blob=70f4b342b6
+   reports/v2/data/refinement/pytest_all.txt
+      before: text=auto eol=lf clean==raw=False | after: text=unset eol=unspecified clean==raw=True | sha256 不變 CRLF=999 raw_blob=62613a4e43 clean_blob=62613a4e43
+   reports/v2/data/refinement/pytest_v1.txt
+      before: text=auto eol=lf clean==raw=False | after: text=unset eol=unspecified clean==raw=True | sha256 不變 CRLF=323 raw_blob=7b95644b52 clean_blob=7b95644b52
+   reports/v2/data/refinement/pytest_v2.txt
+      before: text=auto eol=lf clean==raw=False | after: text=unset eol=unspecified clean==raw=True | sha256 不變 CRLF=693 raw_blob=3d07c4f607 clean_blob=3d07c4f607
+   reports/v2/data/refinement/snapshot_v1/manifest.tsv
+      before: text=auto eol=lf clean==raw=False | after: text=unset eol=unspecified clean==raw=True | sha256 不變 CRLF=42 raw_blob=9422d1efae clean_blob=9422d1efae
+   reports/v2/data/precommit/pytest_doc_attempt1_wrong_python.txt
+      before: text=auto eol=lf clean==raw=False | after: text=unset eol=unspecified clean==raw=True | sha256 不變 CRLF=1 raw_blob=9224bae49e clean_blob=9224bae49e
+   reports/v2/data/precommit/pytest_doc_mock_data.txt
+      before: text=auto eol=lf clean==raw=False | after: text=unset eol=unspecified clean==raw=True | sha256 不變 CRLF=150 raw_blob=cc9abde2fb clean_blob=cc9abde2fb
+OK  13/13 套用新規則（text=unset, eol=unspecified）
+OK  13/13 原始 SHA256 不變
+OK  13/13 Git clean filter 後的 blob = 原始 bytes 的 blob（預計提交內容與原始內容一致）
+OK  變更前 13/13 會被轉換（證明問題確實存在）
+OK  13/13 與 precommit/SHA256SUMS_evidence_snapshot.txt 記錄的 SHA256 相同
+== 2. 全部檔案（git ls-files -c -o --exclude-standard）
+OK  沒有檔案消失
+OK  既有檔案 bytes 只有 .gitattributes 改變  ['.gitattributes']
+OK  屬性改變的檔案全部位於 3 個指定證據目錄
+   屬性改變的檔案數：118（3 個目錄內 977 個檔案）
+OK  3 個目錄以外的 1036 個檔案：屬性和 clean filter 後的 blob 完全不變
+OK  V1／V2／tools 程式 43 個仍是 text=auto eol=lf
+OK  已提交的歷史證據 877 個（含 V2-A reports/v2/ui）屬性與 blob 不變
+   註：其中 126 個已提交檔案的工作目錄是 CRLF、儲存庫中是 LF（V2-A 以前的既有狀態，本次未處理也未改變）
+OK  所有待提交（untracked）檔案 1107 個：Git clean filter 不會改變 bytes
+OK  含 CRLF 的 .bin 200 個（預期 200）原樣保存（SHA256 不變、clean==raw）
+   待提交檔案副檔名：{'.bin': 562, '.css': 1, '.html': 2, '.json': 36, '.md': 8, '.mjs': 2, '.patch': 3, '.png': 382, '.py': 23, '.svg': 5, '.tsv': 4, '.txt': 79}
+OK     .png 382 個：clean==raw
+OK     .svg 5 個：clean==raw
+OK     .json 36 個：clean==raw
+OK     .txt 79 個：clean==raw
+OK     .md 8 個：clean==raw
+OK     .py 23 個：clean==raw
+OK     .mjs 2 個：clean==raw
+OK     .tsv 4 個：clean==raw
+OK     .patch 3 個：clean==raw
+OK     .html 2 個：clean==raw
+OK     .css 1 個：clean==raw
+== 3. 新增檔案
+OK  補存工具 11 個  ['reports/v2/data/browser_verification/tools/v2b_bv_check.py', 'reports/v2/data/browser_verification/tools/v2b_cdp.mjs', 'reports/v2/data/browser_verification/tools/v2b_cleanup_check.py', 'reports/v2/data/browser_verification/tools/v2b_compare.py', 'reports/v2/data/browser_verification/tools/v2b_http.py', 'reports/v2/data/browser_verification/tools/v2b_http_supp.py', 'reports/v2/data/browser_verification/tools/v2b_qr_update.py', 'reports/v2/data/browser_verification/tools/v2b_rwd_analyze.py', 'reports/v2/data/browser_verification/tools/v2b_tr_final.py', 'reports/v2/data/browser_verification/tools/v2b_tr_recheck.py', 'reports/v2/data/development/tools/make_mock.py']
+OK  補存工具 11/11：無 CR、clean==raw
+OK  補存工具 SHA256 與 SHA256SUMS_tools.txt 一致
+OK  precommit_fix/ 已存在的 7 個檔案：無 CR、clean==raw
+OK  沒有其他非預期的新檔案
+== 4. 11 個待提交程式／JSON／測試／文件
+OK  11/11 SHA256 與 precommit 時相同
+OK  11/11 clean==raw（提交內容=工作目錄 bytes）
+OK  V1 18 個檔案 SHA256 與 refinement 基準相同
+NG  受保護檔案只有已授權的 DATA_FORMAT.md 與基準不同  ['.gitattributes', 'v2/docs/DATA_FORMAT.md']
+OK  V2 Mock JSON = c3dcf2a4…
+OK  refinement 收尾時記錄的既有證據 1336 個 SHA256 全部不變
+   1336 的範圍＝refinement 開始前 reports/ 下的全部檔案（不含 refinement/ 本身）：{'reports/phase1c': 43, 'reports/phase1d': 7, 'reports/v2/data': 406, 'reports/v2/restructure': 211, 'reports/v2/ui': 669}
+== 5. Git
+OK  HEAD = 5f88987…
+OK  Branch = feature/v2-demo
+OK  Index 沒有 staged 內容
+OK  Index 檔 SHA256 不變（8696431a…）
+OK  HEAD 上沒有 Tag
+OK  分支清單不變
+OK  Git config 不變
+OK  Working tree 修改 = 9 個程式檔 + .gitattributes  ['.gitattributes', 'v2/app/i18n.py', 'v2/app/models.py', 'v2/app/presentation.py', 'v2/app/static/css/label.css', 'v2/app/templates/base.html', 'v2/app/templates/label.html', 'v2/data/products.json', 'v2/tests/test_ui_v2.py', 'v2/tests/test_version_isolation.py']
+OK  沒有刪除／改名／staged
+   git diff .gitattributes:
+      diff --git a/.gitattributes b/.gitattributes
+      index 41bd73f..87e85d2 100644
+      --- a/.gitattributes
+      +++ b/.gitattributes
+      @@ -16,3 +16,8 @@ reports/v2/** text=auto eol=lf
+       *.jpeg -text !eol
+       *.bin -text !eol
+       *.zip -text !eol
+      +
+      +# V2-B evidence — preserve original bytes
+      +reports/v2/data/browser_verification/** -text !eol
+      +reports/v2/data/refinement/** -text !eol
+      +reports/v2/data/precommit/** -text !eol
+== 6. 敏感資訊掃描（本次新增檔案）
+   reports/v2/data/browser_verification/tools/v2b_http.py: {'secret': 1}
+   reports/v2/data/browser_verification/tools/v2b_qr_update.py: {'secret': 1}
+   reports/v2/data/browser_verification/tools/v2b_tr_final.py: {'secret': 1}
+   reports/v2/data/browser_verification/tools/v2b_tr_recheck.py: {'secret': 1}
+   reports/v2/data/precommit_fix/TOOLS_INVENTORY.md: {'user_home': 1, 'secret': 1}
+   reports/v2/data/precommit_fix/tool_rerun/traversal_recheck_final.rerun.txt: {'secret': 1}
+   reports/v2/data/precommit_fix/tools/v2pf_verify.py: {'secret': 4}
+   （未列出的檔案：無命中）
+== 7. 程序與 Port
+NG  沒有 uvicorn／CDP 瀏覽器程序  26328
+OK  Port 8000/8001/9341–9344 沒有連線
+
+SUMMARY: 45 OK / 2 NG

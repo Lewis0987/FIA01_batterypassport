@@ -187,8 +187,27 @@ def test_v2a_ui_does_not_change_v1_page(clean_env, fixtures):
 
 
 def test_official_demo_files_untouched_by_isolation_tests():
-    # R2 baseline: v2 demo data is an unmodified copy of the accepted v1 demo data.
+    # V1 baseline (unchanged since R0): the accepted v1 demo data.
     v1_baseline = "a18b5f53fdd0ab40518230c0be32d609af47372f1eaab920b9b5db16cb64678f"
-    for version in ("v1", "v2"):
+    # V2-B baseline: v2 demo data is the V2-B Mock Data file (fixed value, recorded at V2-B development).
+    v2_baseline = "c3dcf2a49bc7d0c23faeebf6be22a32486a1b2679d97476561ab56335fc568b3"
+    for version, baseline in (("v1", v1_baseline), ("v2", v2_baseline)):
         data = (ROOT / version / "data" / "products.json").read_bytes()
-        assert hashlib.sha256(data).hexdigest() == v1_baseline
+        assert hashlib.sha256(data).hexdigest() == baseline, version
+
+
+def test_v2_mock_data_failure_does_not_affect_v1(clean_env, tmp_path):
+    # V2-B: a broken V2 Mock Data file gives 503 on v2 only; v1 keeps serving its own data.
+    v2_file = tmp_path / "v2_mock.json"
+    good = json.loads((ROOT / "v2" / "data" / "products.json").read_text(encoding="utf-8"))
+    v2_file.write_text(json.dumps(good), encoding="utf-8")
+    clean_env.setenv("FIA01_V2_DATA_FILE", str(v2_file))
+    with TestClient(v1_main.create_app()) as c1, TestClient(v2_main.create_app()) as c2:
+        assert c2.get(URL).status_code == 200 and 'data-mock="true"' in c2.get(URL).text
+        broken = [dict(good[0], manufacturer="   ")] + good[1:]  # blank text is rejected
+        v2_file.write_text(json.dumps(broken), encoding="utf-8")
+        assert c2.get(URL).status_code == 503
+        r1 = c1.get(URL)
+        assert r1.status_code == 200 and voltage(r1.text) == "3.6 V" and "Mock Data" not in r1.text
+        v2_file.write_text(json.dumps(good), encoding="utf-8")
+        assert c2.get(URL).status_code == 200

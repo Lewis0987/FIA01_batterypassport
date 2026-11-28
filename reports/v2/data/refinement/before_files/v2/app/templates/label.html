@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{% block title %}{{ label.product_type }} {{ label.product_sn }}{% endblock %}
+{% block content %}
+{%- if label.is_mock_data %}
+<p class="mock-notice" data-mock="true">{{ t.mock_notice }}</p>
+{%- endif %}
+<div class="cards">
+  {%- for card in cards %}
+  <section class="info-card" data-card="{{ card.key }}" aria-labelledby="card-{{ card.key }}">
+    <h2 class="info-card-title" id="card-{{ card.key }}">{{ t["card_" ~ card.key] }}</h2>
+    <dl class="fields">
+      {%- for f in card.fields %}
+      <div class="field{% if f.key == primary_field %} field-primary{% endif %}">
+        <dt>{{ t[f.key] }}</dt>
+        {%- if f.state == "value" and f.items %}
+        <dd class="value" data-state="value" data-field="{{ f.key }}"><ul class="value-list">{% for item in f.items %}<li>{{ item }}</li>{% endfor %}</ul></dd>
+        {%- elif f.state == "value" %}
+        <dd class="value" data-state="value" data-field="{{ f.key }}">{{ f.text }}</dd>
+        {%- elif f.state == "none" %}
+        <dd class="value value-empty" data-state="none" data-field="{{ f.key }}">{{ t.none }}</dd>
+        {%- else %}
+        <dd class="value value-empty" data-state="na" data-field="{{ f.key }}">{{ t.na }}</dd>
+        {%- endif %}
+      </div>
+      {%- endfor %}
+    </dl>
+  </section>
+  {%- endfor %}
+</div>
+{% endblock %}

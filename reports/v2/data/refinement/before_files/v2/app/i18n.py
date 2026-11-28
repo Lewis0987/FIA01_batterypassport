@@ -1,0 +1,118 @@
+"""UI text for English and Traditional Chinese (V2 Demo)."""
+
+DEFAULT_LANG = "en"
+SUPPORTED_LANGS = ("en", "zh-TW")
+LANG_NAMES = {"en": "English", "zh-TW": "繁體中文"}
+
+STRINGS: dict[str, dict[str, str]] = {
+    "en": {
+        "brand": "ETICA",
+        "subtitle": "Digital Product Label",
+        "footer": "Digital Product Label System",
+        "demo_notice": "V2 Demo — sample data only, not actual product information.",
+        "mock_notice": "Mock Data — every value on this page is fictitious test data, not a product claim.",
+        "lang_switch": "Language",
+        "na": "N/A",
+        "none": "NONE",
+        # cards
+        "card_identification": "Product Identification",
+        "card_label": "Label Information",
+        "card_manufacturing": "Manufacturing Information",
+        "card_specifications": "Product Specifications",
+        "card_certification": "Certification Information",
+        "card_safety": "Safety Information",
+        "card_environmental": "Environmental Information",
+        "card_documents": "Related Documents",
+        # fields
+        "product_type": "Product Type",
+        "product_sn": "Product S/N",
+        "model": "Model",
+        "part_number": "Part Number",
+        "label_date": "Label Date",
+        "label_version": "Label Version",
+        "last_updated": "Last Updated",
+        "manufacturing_place": "Manufacturing Place",
+        "manufacturing_date": "Manufacturing Date",
+        "manufacturer": "Manufacturer",
+        "voltage": "Voltage",
+        "rated_capacity": "Rated Capacity",
+        "mass": "Mass",
+        "chemistry": "Chemistry",
+        "ul_information": "UL Information",
+        "other_certifications": "Other Certifications",
+        "safety_precautions": "Safety Precautions",
+        "extinguishing_agent": "Extinguishing Agent",
+        "hazardous_substances": "Hazardous Substances",
+        "disposal_recycling": "Disposal & Recycling",
+        "collection_symbols": "Collection Symbols",
+        "documents": "Documents",
+        # errors
+        "error_404_title": "Product not found",
+        "error_404_body": "No label data was found for this product.",
+        "error_503_title": "Label data temporarily unavailable",
+        "error_503_body": "Please try again later.",
+        "error_500_title": "An unexpected error occurred",
+        "error_500_body": "Please try again later.",
+        "error_other_title": "Request not supported",
+        "error_other_body": "This request cannot be processed.",
+        "error_code": "Error",
+    },
+    "zh-TW": {
+        "brand": "ETICA",
+        "subtitle": "電子產品標籤",
+        "footer": "電子產品標籤系統",
+        "demo_notice": "V2 Demo — 僅為示範資料，非正式產品資訊。",
+        "mock_notice": "Mock Data — 本頁所有內容皆為虛構的測試資料，不代表任何產品聲明。",
+        "lang_switch": "語言",
+        "na": "N/A",
+        "none": "NONE",
+        "card_identification": "產品識別",
+        "card_label": "標籤資訊",
+        "card_manufacturing": "製造資訊",
+        "card_specifications": "產品規格",
+        "card_certification": "認證資訊",
+        "card_safety": "安全資訊",
+        "card_environmental": "環境資訊",
+        "card_documents": "相關文件",
+        "product_type": "產品類別",
+        "product_sn": "產品序號",
+        "model": "型號",
+        "part_number": "料號",
+        "label_date": "標籤日期",
+        "label_version": "標籤版本",
+        "last_updated": "最後更新",
+        "manufacturing_place": "製造地",
+        "manufacturing_date": "製造日期",
+        "manufacturer": "製造商",
+        "voltage": "電壓",
+        "rated_capacity": "額定容量",
+        "mass": "重量",
+        "chemistry": "化學系統",
+        "ul_information": "UL 資訊",
+        "other_certifications": "其他認證",
+        "safety_precautions": "安全注意事項",
+        "extinguishing_agent": "滅火劑",
+        "hazardous_substances": "有害物質",
+        "disposal_recycling": "廢棄與回收",
+        "collection_symbols": "回收標示",
+        "documents": "文件",
+        "error_404_title": "查無產品資料",
+        "error_404_body": "找不到此產品的標籤資料。",
+        "error_503_title": "標籤資料暫時無法使用",
+        "error_503_body": "請稍後再試。",
+        "error_500_title": "系統發生錯誤",
+        "error_500_body": "請稍後再試。",
+        "error_other_title": "不支援的請求",
+        "error_other_body": "無法處理此請求。",
+        "error_code": "錯誤代碼",
+    },
+}
+
+
+def resolve_lang(value: str | None) -> str:
+    """Return a supported language code; anything else falls back to English."""
+    return value if value in SUPPORTED_LANGS else DEFAULT_LANG
+
+
+def strings(lang: str) -> dict[str, str]:
+    return STRINGS[resolve_lang(lang)]

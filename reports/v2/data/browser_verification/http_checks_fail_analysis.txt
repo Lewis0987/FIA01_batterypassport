@@ -1,0 +1,4 @@
+PASS	V1	traversal (client-normalized) re-judged	sent_path=/data/products.json status=404 echoed_dd=['data', 'products.json'] 'products.json' occurrences=1 (only the echo) data_markers=[]
+PASS	V2	traversal (client-normalized) re-judged	sent_path=/data/products.json status=404 echoed_dd=['data', 'products.json'] 'products.json' occurrences=1 (only the echo) data_markers=[]
+PASS	V1	no V2-only Mock value on any V1 page (re-judged)	checked=30 strings x 5 SN x 3 lang; excluded as V1's own data=['2026-11-30', '2026-12-01', '2026-12-02', '2026-12-03', '2026-12-04', '9875513-04158', '9875513-04159', '9875513-04160', '9875513-04161', '9875513-04162', 'not_provided'] leaks=[]
+NOTE	V1	'2026-12-01' is V1 04159 label_date (v1/data/products.json line 15); the same string is V2 04159 label_date and V2 04162 manufacturing_date (Mock).

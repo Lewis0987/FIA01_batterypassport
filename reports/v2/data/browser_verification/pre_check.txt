@@ -1,0 +1,93 @@
+# V2-B Browser/RWD verification - pre check (read-only)
+
+## Git
+branch: feature/v2-demo
+head: 5f88987acb77380af792a8d5eef90944d6c19762
+status: M v2/app/i18n.py
+ M v2/app/models.py
+ M v2/app/presentation.py
+ M v2/app/static/css/label.css
+ M v2/app/templates/label.html
+ M v2/data/products.json
+ M v2/tests/test_ui_v2.py
+ M v2/tests/test_version_isolation.py
+?? v2/docs/DATA_FORMAT.md
+?? v2/tests/test_mock_data.py
+cached: 
+tags: 
+branches: develop
+* feature/v2-demo
+  main
+index_sha256: 8696431ab7207f6dc0e7d380723e3848ca60b8dfd3f6d9e91283d121c44e3218
+index_lock_exists: False
+
+## V2-B code (8 modified + 2 new) SHA256
+3dc6640f0e4e9ae46b1dd7beb0237dee6a871892e31c045938bc72345c0607c3 *v2/app/i18n.py
+237a6969dcdbd07c16d5ceb5388d27702cfa57196ed3e9006972086a8c63ccb9 *v2/app/models.py
+0d4f35be128660255afa6fb63ac55c09d1d9bcf948e10285d47bdd4cd09baff5 *v2/app/presentation.py
+c30b6c508607696cded00d0efe65d58705cbcc1255611c57e6ea1063c14f1122 *v2/app/static/css/label.css
+a2ca5790dccb3bd8bb2654d3cec950ffafe31b2c180fc51c49c5530ee81c3ccd *v2/app/templates/label.html
+c3dcf2a49bc7d0c23faeebf6be22a32486a1b2679d97476561ab56335fc568b3 *v2/data/products.json
+401ec603e25df81e2cb1e1275037ed65c3adf38cd21edb9d169d9e1b8589f07a *v2/tests/test_ui_v2.py
+7c6c97be4ec204fcb10b7bd28567c5f16e311cce0ab5d8ee4ed18dfb0a521a21 *v2/tests/test_version_isolation.py
+b3d399b332d6ed294272bbaa198030a13f4e3eba1aa878cb912690bd46ebdbee *v2/docs/DATA_FORMAT.md
+3f23c704f08207693350701f8d35b482e24b353a1e3ea87595a0c9942ad73496 *v2/tests/test_mock_data.py
+git diff (8 modified) == development/git_diff.patch: True
+v2/docs/DATA_FORMAT.md content contained verbatim in development/new_files_content.txt: True
+v2/tests/test_mock_data.py content contained verbatim in development/new_files_content.txt: True
+
+## Protected files SHA256
+590953e48ed8ed5cf12e5f44b96719d6baa5d350f41caf0c2e7223a207b54255 *tools/gen_qr.py
+03069539b803b209857cfb52ab41a3b9c3b1072a7b385f48f77fd49ae3061480 *v2/app/repository.py
+81f64469995690d970bcec135efeff0340c78b153a4659836dece8ab52a7cc98 *v2/app/config.py
+9c1485bdbbee241ce0d96f02ecac1e83c369109df8677b06e2800bcb835c9f12 *v2/app/main.py
+4ff8fdf1d998866f68b651f7cb96ff3c72a4306bc5695cc3cce7100b37ac8336 *v2/app/templates/base.html
+9234c393d7e68909d0b1289964aeb20b5e36856fd9f7a48625f3a533a26ba88e *v2/app/templates/error.html
+5c69a8dbd426de79de85a530d3e47bff7daab93862cff229e406e5d08d8126a6 *v2/app/templates/_icons.html
+4828d0a2efcb8a5b23395331b4751106987af483dae62f4c8ef17d8f07dab2b4 *requirements.txt
+c2eed43ff52fa2f55083f359b1bfcd58fe33f785a570714aeff2456415636853 *requirements-dev.txt
+8de1407210b75c863a072d7e66e74e9947f7801e68e9ffc39e2e71f6179a4413 *requirements-lock.txt
+16285856fbfeba18b47565ea9a29f052ed042b5723e1fd4b746ee3cec02eb3b0 *pytest.ini
+8f4a2a3baf2b53dd1f147cc4e2dcda574f9ce981d272e52d8573e35daf71de5f *README.md
+0955eacc770fa52b8e4f336204d28babe6bff394e79198de2d156c5e1c9fb0f2 *.gitattributes
+2fd28f465b7273ff7b444c42244a8ecc0b00529c82e81258482b95e3a967d850 *.gitignore
+a18b5f53fdd0ab40518230c0be32d609af47372f1eaab920b9b5db16cb64678f *v1/data/products.json
+
+## V1 files: 18
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 *v1/__init__.py
+4c40dd1ed34a4e9297dc24fa479e7fd71686906d22e37b55cffc7159dcc3eee0 *v1/app/__init__.py
+108a240cb67d4f0089b7ead8e2a8275de53a8cb9cf0a28fa32830b1c536b19b2 *v1/app/config.py
+21292451b819867d89fb22ea5bf26b2728a067637921ccb4b5b951b3302e8389 *v1/app/i18n.py
+f0539322ebacd132562060e4c400d24362e317e7e6a8e77b0ec5328c58c0fd8c *v1/app/main.py
+db1ab0a8f8060a494181d851f60f3246d5879798c9b3b801a54522fff2fd4fe2 *v1/app/models.py
+03069539b803b209857cfb52ab41a3b9c3b1072a7b385f48f77fd49ae3061480 *v1/app/repository.py
+07517e9a74f303d903815c27a8cf27ff3c11e22c468b6c0cac768f393d56cab6 *v1/app/static/css/label.css
+0af75450740d10deb50c7e88276bf3535d7db321b224209daee0c53dcd1ac9e9 *v1/app/templates/base.html
+4743affd695f67de8d89fc006d919902e1c2037b431df56a3ecd62464b9eed8a *v1/app/templates/error.html
+2cf11871e54aa554a8894d1d454e04317a25b9b3edae8842fbd7030dc6d5bcf2 *v1/app/templates/label.html
+a18b5f53fdd0ab40518230c0be32d609af47372f1eaab920b9b5db16cb64678f *v1/data/products.json
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 *v1/tests/__init__.py
+7fbfc93e1e7e6254a6f5470899974f62ab643aba3eeabc706cc35865d301d738 *v1/tests/conftest.py
+49a20ec721cb836d159bc42731903622d70a0186f787ad05f3044e34a589733f *v1/tests/svg_qr.py
+e1b342b65061a744ed58695c874006d1217549421e461a99f947b3ca21a91f5f *v1/tests/test_data.py
+78ea318c83eba0e6fbe89490eb26edcb9e467b389ae511639ef87a4921a1ad0b *v1/tests/test_qr.py
+14a87247d22076c55afdd26428630bea766af3e0468566bfb883bb411dc9a439 *v1/tests/test_routes.py
+
+## QR output (must not be overwritten): 14
+4538d474f38189018885cd715e244601bf5e6800648da6430618df409fc55d69 *output/qr/FIA01_9875513-04158.png
+adf1260d564b89695129bbb70420912ae5aeb827e88c5e3f62b8ed754725042a *output/qr/FIA01_9875513-04158.svg
+257b7b260a6b16f26212a07c23b2f990b6f53c85ccb8ac6b278e91825c6c8b58 *output/qr/phase1d/FIA01_0000000-00000.png
+3000115afe5d6ca5955eb7aebb2cf728e52ce6a99a346b7ecd81e9b4de9c8831 *output/qr/phase1d/FIA01_0000000-00000.svg
+272d09714a2a06c95ed3a9d892be2cd2503c37bf5626769f0d263a6f7b0d8611 *output/qr/phase1d/FIA01_9875513-04158.png
+09f34fe7226e757fa8cec7d7b0b3a4765acec3931e0e92fbcfe85edd7eb01aa7 *output/qr/phase1d/FIA01_9875513-04158.svg
+7edda60ec8b6f2f35a1fdb72a8acfd9d31d836998c6eb822ec478e4f98cf6fed *output/qr/phase1d/FIA01_9875513-04159.png
+1f438206234acd21f4f01da7832e5c9350b1cb744118caaea3bcd259a0717276 *output/qr/phase1d/FIA01_9875513-04159.svg
+559094f9016fe68bdb971bce7d008dd9a5685827b51f332502cdafb10d054103 *output/qr/phase1d/FIA01_9875513-04160.png
+18950078092a90a92c01e53b4c4bcefd3c7789af79d5352865ee0689f300b40a *output/qr/phase1d/FIA01_9875513-04160.svg
+0c3ad5e184916192f6e37cee9168aa2e1a7ffb80b5b4096db26231ed2463be07 *output/qr/phase1d/FIA01_9875513-04161.png
+5f69ed2c260264642d328cf30d63d3473c2a80a50697dc24035da2b57ae5d11d *output/qr/phase1d/FIA01_9875513-04161.svg
+c6725209a8eb4b0cbe705cde8159fda0bc6b43f8089ff7e1fd9d51def3ac7230 *output/qr/phase1d/FIA01_9875513-04162.png
+5fbe9c30da51f999ce4185eca05f34fb460cf776ac805c7ec902fd558e2a3481 *output/qr/phase1d/FIA01_9875513-04162.svg
+
+## Existing evidence files under reports/ (excluding this folder): 984
+manifest sha256: 5c401016badde7f13751cc1010371792071dd74a871e7d7a2e0630fa03c6a881

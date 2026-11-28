@@ -1,0 +1,631 @@
+diff --git a/v2/app/i18n.py b/v2/app/i18n.py
+index 4df4333..a57ec8a 100644
+--- a/v2/app/i18n.py
++++ b/v2/app/i18n.py
+@@ -10,6 +10,7 @@ STRINGS: dict[str, dict[str, str]] = {
+         "subtitle": "Digital Product Label",
+         "footer": "Digital Product Label System",
+         "demo_notice": "V2 Demo — sample data only, not actual product information.",
++        "mock_notice": "Mock Data — every value on this page is fictitious test data, not a product claim.",
+         "lang_switch": "Language",
+         "na": "N/A",
+         "none": "NONE",
+@@ -61,6 +62,7 @@ STRINGS: dict[str, dict[str, str]] = {
+         "subtitle": "電子產品標籤",
+         "footer": "電子產品標籤系統",
+         "demo_notice": "V2 Demo — 僅為示範資料，非正式產品資訊。",
++        "mock_notice": "Mock Data — 本頁所有內容皆為虛構的測試資料，不代表任何產品聲明。",
+         "lang_switch": "語言",
+         "na": "N/A",
+         "none": "NONE",
+diff --git a/v2/app/models.py b/v2/app/models.py
+index ffcfc22..0dc6302 100644
+--- a/v2/app/models.py
++++ b/v2/app/models.py
+@@ -1,10 +1,23 @@
+-"""Label data model and validation rules (V1 Demo).
++"""Label data model and validation rules (V2 Demo, V2-B Mock Data).
+ 
+ All rules here are Demo rules, not the formal product specification.
++
++JSON keys (28):
++- Legacy format (8, required as in V1): product_sn, product_type, label_date, voltage,
++  voltage_unit, ul_status, ul_number, ul_info.
++- V2-B data keys (19, optional, may be omitted or null): model, part_number, label_version,
++  last_updated, manufacturing_place, manufacturing_date, manufacturer, rated_capacity,
++  rated_capacity_unit, mass, mass_unit, chemistry, other_certifications, safety_precautions,
++  extinguishing_agent, hazardous_substances, disposal_recycling, collection_symbols, documents.
++- Mock marker (1, optional, default false): is_mock_data.
++
++A record that only has the 8 legacy keys is still valid. Unknown keys are rejected.
++See v2/docs/DATA_FORMAT.md for the full field definition.
+ """
+ 
+ import re
+-from datetime import date
++import unicodedata
++from datetime import date, datetime
+ from decimal import Decimal, InvalidOperation
+ from typing import Literal
+ 
+@@ -16,17 +29,71 @@ from pydantic import BaseModel, ConfigDict, field_validator, model_validator
+ IDENTIFIER_RE = re.compile(r"[A-Za-z0-9-]{1,64}")
+ DATE_RE = re.compile(r"[0-9]{4}-[0-9]{2}-[0-9]{2}")
+ VOLTAGE_RE = re.compile(r"[0-9]+(\.[0-9]+)?")
++DECIMAL_RE = VOLTAGE_RE  # same rule for every measured value: plain positive decimal string
++PART_NUMBER_RE = re.compile(r"[A-Za-z0-9._/-]{1,64}")
++# Date-time with an explicit UTC offset, e.g. 2026-11-30T10:00:00+08:00 (no "Z", no naive time).
++DATETIME_RE = re.compile(r"[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}[+-][0-9]{2}:[0-9]{2}")
++# Document titles are plain text only: no links, no file names.
++DOCUMENT_FORBIDDEN_RE = re.compile(r"(?i)(://|https?:|www\.|\.(pdf|docx?|xlsx?|pptx?|zip|html?)\s*$)")
++
++# Text limits (characters after the value is checked as non-blank).
++TEXT_LIMITS = {
++    "model": 64,
++    "label_version": 16,
++    "manufacturing_place": 100,
++    "manufacturer": 200,
++    "chemistry": 64,
++    "extinguishing_agent": 100,
++    "disposal_recycling": 500,
++}
++MULTILINE_FIELDS = {"disposal_recycling"}  # the only field where line breaks are allowed
++
++# List limits: (max items, max characters per item).
++LIST_LIMITS = {
++    "other_certifications": (10, 120),
++    "safety_precautions": (10, 200),
++    "hazardous_substances": (20, 64),
++    "collection_symbols": (10, 64),
++    "documents": (10, 120),
++}
+ 
+ 
+ def is_valid_identifier(value: object) -> bool:
+     return isinstance(value, str) and IDENTIFIER_RE.fullmatch(value) is not None
+ 
+ 
++def _check_text(value: str, max_len: int, multiline: bool = False) -> str:
++    if value.strip() == "":
++        raise ValueError("must not be blank; use null when there is no value")
++    if len(value) > max_len:
++        raise ValueError(f"must be at most {max_len} characters")
++    for ch in value:
++        if ch == "\n" and multiline:
++            continue
++        if unicodedata.category(ch).startswith("C"):
++            raise ValueError("must not contain control characters" + ("" if multiline else " or line breaks"))
++    return value
++
++
++def _check_positive_decimal(value: str, what: str) -> str:
++    # Kept as the original string so "3.60" stays "3.60".
++    if DECIMAL_RE.fullmatch(value) is None:
++        raise ValueError(f"must be a positive decimal string such as \"3.6\" ({what})")
++    try:
++        number = Decimal(value)
++    except InvalidOperation:
++        raise ValueError("is not a valid decimal number") from None
++    if number <= 0:
++        raise ValueError("must be greater than 0 (Demo rule)")
++    return value
++
++
+ class Label(BaseModel):
+     """One product label record. Unknown fields are rejected."""
+ 
+     model_config = ConfigDict(extra="forbid", strict=True, frozen=True)
+ 
++    # --- legacy format (V1 keys, required) ---
+     product_sn: str
+     product_type: str
+     label_date: date
+@@ -36,6 +103,30 @@ class Label(BaseModel):
+     ul_number: str | None = None
+     ul_info: str | None = None
+ 
++    # --- V2-B data keys (optional) ---
++    model: str | None = None
++    part_number: str | None = None
++    label_version: str | None = None
++    last_updated: datetime | None = None
++    manufacturing_place: str | None = None
++    manufacturing_date: date | None = None
++    manufacturer: str | None = None
++    rated_capacity: str | None = None
++    rated_capacity_unit: Literal["mAh", "Ah"] | None = None
++    mass: str | None = None
++    mass_unit: Literal["g", "kg"] | None = None
++    chemistry: str | None = None
++    other_certifications: list[str] | None = None
++    safety_precautions: list[str] | None = None
++    extinguishing_agent: str | None = None
++    hazardous_substances: list[str] | None = None
++    disposal_recycling: str | None = None
++    collection_symbols: list[str] | None = None
++    documents: list[str] | None = None
++
++    # --- mock marker (optional) ---
++    is_mock_data: bool = False
++
+     @field_validator("product_sn", "product_type")
+     @classmethod
+     def _check_identifier(cls, value: str) -> str:
+@@ -43,10 +134,12 @@ class Label(BaseModel):
+             raise ValueError("must be 1-64 characters of A-Z, a-z, 0-9 or '-'")
+         return value
+ 
+-    @field_validator("label_date", mode="before")
++    @field_validator("label_date", "manufacturing_date", mode="before")
+     @classmethod
+-    def _parse_date(cls, value: object) -> date:
++    def _parse_date(cls, value: object) -> object:
+         # Only the exact text form yyyy-mm-dd is accepted. No time, no timezone.
++        if value is None:
++            return None
+         if not isinstance(value, str) or DATE_RE.fullmatch(value) is None:
+             raise ValueError("must be a string in yyyy-mm-dd format")
+         try:
+@@ -54,29 +147,78 @@ class Label(BaseModel):
+         except ValueError:
+             raise ValueError("is not a valid calendar date") from None
+ 
++    @field_validator("last_updated", mode="before")
++    @classmethod
++    def _parse_datetime(cls, value: object) -> object:
++        if value is None:
++            return None
++        if not isinstance(value, str) or DATETIME_RE.fullmatch(value) is None:
++            raise ValueError("must be a string like 2026-11-30T10:00:00+08:00 (UTC offset required)")
++        try:
++            parsed = datetime.fromisoformat(value)
++        except ValueError:
++            raise ValueError("is not a valid date-time") from None
++        if parsed.utcoffset() is None:
++            raise ValueError("must include a UTC offset")
++        return parsed
++
+     @field_validator("voltage")
+     @classmethod
+     def _check_voltage(cls, value: str) -> str:
+-        # Kept as the original string so "3.60" stays "3.60".
+-        if VOLTAGE_RE.fullmatch(value) is None:
+-            raise ValueError("must be a positive decimal string such as \"3.6\"")
+-        try:
+-            number = Decimal(value)
+-        except InvalidOperation:
+-            raise ValueError("is not a valid decimal number") from None
+-        if number <= 0:
+-            raise ValueError("must be greater than 0 (V1 Demo rule)")
++        return _check_positive_decimal(value, "voltage")
++
++    @field_validator("rated_capacity", "mass")
++    @classmethod
++    def _check_measure(cls, value: str | None, info) -> str | None:
++        return None if value is None else _check_positive_decimal(value, info.field_name)
++
++    @field_validator("part_number")
++    @classmethod
++    def _check_part_number(cls, value: str | None) -> str | None:
++        if value is not None and PART_NUMBER_RE.fullmatch(value) is None:
++            raise ValueError("must be 1-64 characters of A-Z, a-z, 0-9, '.', '_', '/' or '-'")
++        return value
++
++    @field_validator(*TEXT_LIMITS)
++    @classmethod
++    def _check_text_field(cls, value: str | None, info) -> str | None:
++        if value is None:
++            return None
++        return _check_text(value, TEXT_LIMITS[info.field_name], info.field_name in MULTILINE_FIELDS)
++
++    @field_validator(*LIST_LIMITS)
++    @classmethod
++    def _check_list_field(cls, value: list[str] | None, info) -> list[str] | None:
++        # [] is allowed: it means "no items" (shown as NONE); null means not provided (N/A).
++        if value is None:
++            return None
++        max_items, max_len = LIST_LIMITS[info.field_name]
++        if len(value) > max_items:
++            raise ValueError(f"must have at most {max_items} items")
++        for item in value:
++            _check_text(item, max_len)
++            if info.field_name == "documents" and DOCUMENT_FORBIDDEN_RE.search(item):
++                raise ValueError("document entries are plain titles: no links or file names")
++        if len(set(value)) != len(value):
++            raise ValueError("must not contain duplicate items")
+         return value
+ 
+     @model_validator(mode="after")
+     def _check_ul(self) -> "Label":
+-        # V1 Demo: only "not_provided" exists, and it must carry no UL data.
++        # Only "not_provided" exists, and it must carry no UL data.
+         if self.ul_status == "not_provided" and (
+             self.ul_number is not None or self.ul_info is not None
+         ):
+             raise ValueError("ul_number and ul_info must be null when ul_status is not_provided")
+         return self
+ 
++    @model_validator(mode="after")
++    def _check_value_unit_pairs(self) -> "Label":
++        for value_key, unit_key in (("rated_capacity", "rated_capacity_unit"), ("mass", "mass_unit")):
++            if (getattr(self, value_key) is None) != (getattr(self, unit_key) is None):
++                raise ValueError(f"{value_key} and {unit_key} must both be given or both be null")
++        return self
++
+     @property
+     def key(self) -> tuple[str, str]:
+         return (self.product_type, self.product_sn)
+diff --git a/v2/app/presentation.py b/v2/app/presentation.py
+index b9a49a2..85f1a16 100644
+--- a/v2/app/presentation.py
++++ b/v2/app/presentation.py
+@@ -1,19 +1,20 @@
+-"""V2 presentation layer: the 8-card view model for the label page (V2-A, UI only).
++"""V2 presentation layer: the 8-card view model for the label page (V2-B: values from the data file).
+ 
+ Display rules (V2 Demo):
+-- None (missing / not confirmed)  -> state "na",   shown as "N/A".
+-- Empty list (confirmed no items) -> state "none", shown as "NONE".
+-- Anything else is real data      -> state "value"; 0 / "0" / 0.0 are valid values.
++- None (missing / not provided)   -> state "na",   shown as "N/A".
++- Empty list (no items listed)    -> state "none", shown as "NONE".
++- Anything else is data           -> state "value"; 0 / "0" / 0.0 are valid values.
+ 
+-Only Product Type, Product S/N, Label Date and Voltage come from the data file.
+-UL keeps its data status "not_provided" in the model; V2 only shows it as N/A.
+-Every other field is None in V2-A: no data is invented here (V2-B adds real data).
++All 22 fields are read from the Label (JSON data file); nothing is invented here.
++UL keeps its data status "not_provided" in the model; V2 always shows it as N/A.
++Value + unit pairs are shown as "value unit"; last_updated as "yyyy-mm-dd HH:MM (UTC+hh:mm)".
+ `overrides` exists only so tests can feed presentation fixtures (NONE, 0, lists);
+ the web route never passes it.
+ """
+ 
+ from collections.abc import Mapping
+ from dataclasses import dataclass
++from datetime import datetime
+ 
+ from .models import Label
+ 
+@@ -69,15 +70,47 @@ def classify(key: str, value: object) -> FieldView:
+     return FieldView(key, STATE_VALUE, text=text)
+ 
+ 
++def _with_unit(value: str | None, unit: str | None) -> str | None:
++    return None if value is None else f"{value} {unit}"
++
++
++def format_last_updated(value: datetime | None) -> str | None:
++    """2026-11-30T10:00:00+08:00 -> '2026-11-30 10:00 (UTC+08:00)'. The offset is shown, not converted."""
++    if value is None:
++        return None
++    offset = value.strftime("%z")  # e.g. +0800
++    return f"{value:%Y-%m-%d %H:%M} (UTC{offset[:3]}:{offset[3:5]})"
++
++
+ def label_values(label: Label) -> dict[str, object]:
+-    """Raw field values for one label. Unknown / not yet modelled fields are None."""
+-    values: dict[str, object] = dict.fromkeys(FIELD_KEYS)
+-    values["product_type"] = label.product_type
+-    values["product_sn"] = label.product_sn
+-    values["label_date"] = label.label_date.isoformat()
+-    values["voltage"] = f"{label.voltage} {label.voltage_unit}"
+-    # The model only allows ul_status == "not_provided" (no UL data): show N/A.
+-    values["ul_information"] = None
++    """Raw display values for the 22 fields of one label, read from the data file."""
++    values: dict[str, object] = {
++        "product_type": label.product_type,
++        "product_sn": label.product_sn,
++        "model": label.model,
++        "part_number": label.part_number,
++        "label_date": label.label_date.isoformat(),
++        "label_version": label.label_version,
++        "last_updated": format_last_updated(label.last_updated),
++        "manufacturing_place": label.manufacturing_place,
++        "manufacturing_date": label.manufacturing_date.isoformat() if label.manufacturing_date else None,
++        "manufacturer": label.manufacturer,
++        "voltage": _with_unit(label.voltage, label.voltage_unit),
++        "rated_capacity": _with_unit(label.rated_capacity, label.rated_capacity_unit),
++        "mass": _with_unit(label.mass, label.mass_unit),
++        "chemistry": label.chemistry,
++        # The model only allows ul_status == "not_provided" (no UL data): show N/A.
++        "ul_information": None,
++        "other_certifications": label.other_certifications,
++        "safety_precautions": label.safety_precautions,
++        "extinguishing_agent": label.extinguishing_agent,
++        "hazardous_substances": label.hazardous_substances,
++        "disposal_recycling": label.disposal_recycling,
++        "collection_symbols": label.collection_symbols,
++        "documents": label.documents,
++    }
++    if tuple(values) != FIELD_KEYS:  # every UI field is mapped exactly once, in layout order
++        raise RuntimeError("presentation field mapping does not match CARD_LAYOUT")
+     return values
+ 
+ 
+diff --git a/v2/app/static/css/label.css b/v2/app/static/css/label.css
+index b98d01c..78e65c0 100644
+--- a/v2/app/static/css/label.css
++++ b/v2/app/static/css/label.css
+@@ -183,6 +183,11 @@ body {
+ 
+ .value-list { margin: 0; padding: 0; list-style: none; }
+ 
++/* V2-B data: long text keeps its line breaks and reads as a paragraph; list items get a small gap */
++.field dd[data-state="value"] { white-space: pre-line; }
++.field dd[data-field="disposal_recycling"][data-state="value"] { font-weight: 500; line-height: 1.6; }
++.value-list li + li { margin-top: 6px; }
++
+ /* Error card */
+ .error-card { padding-bottom: 18px; }
+ .error-card .error-title { margin: 0; font-size: 1.25rem; font-weight: 700; }
+diff --git a/v2/app/templates/label.html b/v2/app/templates/label.html
+index 5a1b0e2..f3e7fec 100644
+--- a/v2/app/templates/label.html
++++ b/v2/app/templates/label.html
+@@ -1,6 +1,9 @@
+ {% extends "base.html" %}
+ {% block title %}{{ label.product_type }} {{ label.product_sn }}{% endblock %}
+ {% block content %}
++{%- if label.is_mock_data %}
++<p class="mock-notice" data-mock="true">{{ t.mock_notice }}</p>
++{%- endif %}
+ <div class="cards">
+   {%- for card in cards %}
+   <section class="info-card" data-card="{{ card.key }}" aria-labelledby="card-{{ card.key }}">
+diff --git a/v2/data/products.json b/v2/data/products.json
+index ed3a944..b02d620 100644
+--- a/v2/data/products.json
++++ b/v2/data/products.json
+@@ -7,7 +7,38 @@
+         "voltage_unit": "V",
+         "ul_status": "not_provided",
+         "ul_number": null,
+-        "ul_info": null
++        "ul_info": null,
++        "is_mock_data": true,
++        "model": "MOCK-MODEL-A1",
++        "part_number": "MOCK-PN-0001",
++        "label_version": "1.0",
++        "last_updated": "2026-11-30T10:00:00+08:00",
++        "manufacturing_place": "Demo Place A (Mock)",
++        "manufacturing_date": "2026-11-20",
++        "manufacturer": "Demo Manufacturer Co. (Mock Data)",
++        "rated_capacity": "2600",
++        "rated_capacity_unit": "mAh",
++        "mass": "45.50",
++        "mass_unit": "g",
++        "chemistry": "Demo Chemistry X (Mock)",
++        "other_certifications": null,
++        "safety_precautions": [
++            "Demo text 1 (Mock, not an instruction)",
++            "Demo text 2 (Mock, not an instruction)"
++        ],
++        "extinguishing_agent": "Demo value (Mock, not guidance)",
++        "hazardous_substances": [
++            "Demo substance A (Mock)",
++            "Demo substance B (Mock)"
++        ],
++        "disposal_recycling": "Demo text only (Mock Data). This is not a disposal or recycling instruction.",
++        "collection_symbols": [
++            "DEMO-SYMBOL-A (Mock)"
++        ],
++        "documents": [
++            "Demo document title A (Mock, no file)",
++            "Demo document title B (Mock, no file)"
++        ]
+     },
+     {
+         "product_sn": "9875513-04159",
+@@ -17,7 +48,13 @@
+         "voltage_unit": "V",
+         "ul_status": "not_provided",
+         "ul_number": null,
+-        "ul_info": null
++        "ul_info": null,
++        "is_mock_data": true,
++        "model": "MOCK-MODEL-B2",
++        "label_version": "1.1",
++        "manufacturer": "Demo Manufacturer Co. (Mock Data)",
++        "rated_capacity": "2.5",
++        "rated_capacity_unit": "Ah"
+     },
+     {
+         "product_sn": "9875513-04160",
+@@ -37,7 +74,27 @@
+         "voltage_unit": "V",
+         "ul_status": "not_provided",
+         "ul_number": null,
+-        "ul_info": null
++        "ul_info": null,
++        "is_mock_data": true,
++        "model": null,
++        "part_number": null,
++        "label_version": "0",
++        "last_updated": null,
++        "manufacturing_place": null,
++        "manufacturing_date": null,
++        "manufacturer": null,
++        "rated_capacity": null,
++        "rated_capacity_unit": null,
++        "mass": null,
++        "mass_unit": null,
++        "chemistry": null,
++        "other_certifications": [],
++        "safety_precautions": null,
++        "extinguishing_agent": null,
++        "hazardous_substances": [],
++        "disposal_recycling": null,
++        "collection_symbols": [],
++        "documents": []
+     },
+     {
+         "product_sn": "9875513-04162",
+@@ -47,6 +104,29 @@
+         "voltage_unit": "V",
+         "ul_status": "not_provided",
+         "ul_number": null,
+-        "ul_info": null
++        "ul_info": null,
++        "is_mock_data": true,
++        "model": "MOCK-長型號-LONG-MODEL-NAME-0162",
++        "part_number": "MOCK-PN-0162.ABCDEFGHIJKLMNOPQRSTUV/REV-0001-LONG-PART-NUMBER",
++        "label_version": "2.0-demo",
++        "last_updated": "2026-12-04T08:30:00+00:00",
++        "manufacturing_place": "示範地點 Demo Place（模擬）",
++        "manufacturing_date": "2026-12-01",
++        "manufacturer": "示範製造股份有限公司 Demo Manufacturing Ltd.（Mock Data，虛構）",
++        "mass": "1.25",
++        "mass_unit": "kg",
++        "chemistry": "示範化學系統 Demo Chemistry（模擬）",
++        "safety_precautions": [
++            "示範文字（Mock），非操作指引。Demo text only, not an instruction."
++        ],
++        "extinguishing_agent": "示範值 Demo value（模擬，非建議）",
++        "disposal_recycling": "Demo long text (Mock Data) for layout testing only. This paragraph is not a disposal, recycling or handling instruction and does not describe any real product.\n示範長文字（模擬資料），僅用於測試版面換行與中英文混排，並非任何實際產品的廢棄、回收或處理說明。Demo sentence repeated to make the text longer: lorem ipsum style filler text without meaning, used to check wrapping on narrow phone screens and wide desktop screens. 示範用的補充文字，用來確認長段落在手機與桌面版的顯示是否完整且沒有被截斷。",
++        "collection_symbols": [
++            "DEMO-SYMBOL-B（模擬）",
++            "DEMO-SYMBOL-C (Mock)"
++        ],
++        "documents": [
++            "示範文件標題 Demo document（Mock，無檔案）"
++        ]
+     }
+ ]
+diff --git a/v2/tests/test_ui_v2.py b/v2/tests/test_ui_v2.py
+index 8fe14ef..4ebf4fc 100644
+--- a/v2/tests/test_ui_v2.py
++++ b/v2/tests/test_ui_v2.py
+@@ -19,7 +19,16 @@ from v2.app.repository import JsonLabelRepository
+ from v2.tests.conftest import DEMO_DATA_FILE, fixture_records, make_record, write_json
+ 
+ URL = "/FIA01/9875513-04158"
++# V2-B: 04158 now carries Mock Data; 04160 stays in the legacy 8-key format (all new fields N/A).
++LEGACY_URL = "/FIA01/9875513-04160"
+ DEMO_RECORDS = json.loads(DEMO_DATA_FILE.read_text(encoding="utf-8"))
++# JSON key(s) behind each UI field (value + unit pairs map to one field; UL is always N/A).
++FIELD_SOURCE = {
++    "rated_capacity": ("rated_capacity", "rated_capacity_unit"),
++    "mass": ("mass", "mass_unit"),
++    "voltage": ("voltage", "voltage_unit"),
++    "ul_information": (),
++}
+ 
+ CARD_ORDER = ["identification", "label", "manufacturing", "specifications",
+               "certification", "safety", "environmental", "documents"]
+@@ -65,6 +74,10 @@ def demo_label():
+     return JsonLabelRepository(DEMO_DATA_FILE).get("FIA01", "9875513-04158")
+ 
+ 
++def legacy_html(client, lang="en"):
++    return client.get(f"{LEGACY_URL}?lang={lang}").text
++
++
+ @pytest.fixture
+ def with_overrides(monkeypatch):
+     """Presentation fixture: inject display values without touching the data file or model."""
+@@ -91,15 +104,15 @@ def test_card_fields_in_order(demo_client):
+ # 3. fields without data show N/A
+ @pytest.mark.parametrize("lang", ["en", "zh-TW"])
+ def test_unprovided_fields_show_na(demo_client, lang):
+-    html = demo_client.get(f"{URL}?lang={lang}").text
++    html = demo_client.get(f"{LEGACY_URL}?lang={lang}").text  # V2-B: legacy-format record
+     for name in NA_FIELDS:
+         assert cell(html, name) == ("na", "N/A"), name
+-    assert "NONE" not in html  # no list is confirmed empty in V2-A data
++    assert "NONE" not in html  # a legacy record has no empty lists
+ 
+ 
+ # 4. every card is shown even when all of its fields are empty
+ def test_empty_cards_still_shown(demo_client):
+-    html = demo_client.get(URL).text
++    html = demo_client.get(LEGACY_URL).text  # V2-B: legacy-format record
+     for key in ("manufacturing", "safety", "environmental", "documents", "certification"):
+         block = card_html(html, key)
+         assert 'data-state="value"' not in block and 'data-state="na"' in block
+@@ -119,7 +132,7 @@ def test_existing_data_shown(demo_client, rec):
+ # 6. NONE (confirmed empty list) differs from N/A (missing) - presentation fixture
+ def test_none_versus_na_fixture(demo_client, with_overrides):
+     with_overrides(documents=[], other_certifications=[], model=None)
+-    html = demo_client.get(URL).text
++    html = demo_client.get(LEGACY_URL).text  # V2-B: legacy record, so untouched fields stay N/A
+     assert cell(html, "documents") == ("none", "NONE")
+     assert cell(html, "other_certifications") == ("none", "NONE")
+     assert cell(html, "model") == ("na", "N/A")
+@@ -162,9 +175,25 @@ def test_list_values_are_plain_text(demo_client, with_overrides):
+ 
+ # 8. the real view model never invents data
+ def test_view_model_has_only_real_data():
+-    cards = presentation.build_cards(demo_label())
++    # Original test ID kept. V2-B: 04158 (most fields filled) shows exactly what its JSON provides.
++    _assert_view_model_matches_json(next(r for r in DEMO_RECORDS if r["product_sn"] == "9875513-04158"))
++
++
++@pytest.mark.parametrize("rec", DEMO_RECORDS, ids=[r["product_sn"] for r in DEMO_RECORDS])
++def test_view_model_matches_json_for_every_record(rec):
++    _assert_view_model_matches_json(rec)
++
++
++def _assert_view_model_matches_json(rec):
++    # V2-B: a field shows a value only when the data file provides one; nothing is invented.
++    label = JsonLabelRepository(DEMO_DATA_FILE).get(rec["product_type"], rec["product_sn"])
++    cards = presentation.build_cards(label)
+     states = {f.key: f.state for c in cards for f in c.fields}
+-    assert {k for k, s in states.items() if s == "value"} == DATA_FIELDS
++    provided = {f for f in ALL_FIELDS
++                if f != "ul_information" and rec.get(FIELD_SOURCE.get(f, (f,))[0]) not in (None, [])}
++    assert {k for k, s in states.items() if s == "value"} == provided
++    assert {k for k, s in states.items() if s == "none"} == {f for f in ALL_FIELDS if rec.get(f) == []}
++    assert DATA_FIELDS <= provided and states["ul_information"] == "na"
+     assert [c.key for c in cards] == CARD_ORDER
+ 
+ 
+@@ -232,7 +261,12 @@ def test_no_fake_marks_or_document_links(demo_client, lang):
+     for bad in ("download", ".pdf", "<button", "®", "™", "Listed", "Certified", "certified",
+                 "Compliant", "已認證", "符合", "<img"):
+         assert bad not in html
+-    assert cell(html, "documents") == ("na", "N/A")
++    # V2-B: 04158 lists Mock document titles; they must be plain text items, never links.
++    state, inner = cell(html, "documents")
++    titles = next(r for r in DEMO_RECORDS if r["product_sn"] == "9875513-04158")["documents"]
++    assert state == "value" and re.findall(r"<li>([^<]*)</li>", inner) == titles
++    assert "<a" not in inner and "href" not in inner and "http" not in inner
++    assert cell(legacy_html(demo_client, lang), "documents") == ("na", "N/A")
+     assert cell(card_html(html, "certification"), "other_certifications") == ("na", "N/A")
+ 
+ 
+diff --git a/v2/tests/test_version_isolation.py b/v2/tests/test_version_isolation.py
+index 4663c94..85d5e43 100644
+--- a/v2/tests/test_version_isolation.py
++++ b/v2/tests/test_version_isolation.py
+@@ -187,8 +187,27 @@ def test_v2a_ui_does_not_change_v1_page(clean_env, fixtures):
+ 
+ 
+ def test_official_demo_files_untouched_by_isolation_tests():
+-    # R2 baseline: v2 demo data is an unmodified copy of the accepted v1 demo data.
++    # V1 baseline (unchanged since R0): the accepted v1 demo data.
+     v1_baseline = "a18b5f53fdd0ab40518230c0be32d609af47372f1eaab920b9b5db16cb64678f"
+-    for version in ("v1", "v2"):
++    # V2-B baseline: v2 demo data is the V2-B Mock Data file (fixed value, recorded at V2-B development).
++    v2_baseline = "c3dcf2a49bc7d0c23faeebf6be22a32486a1b2679d97476561ab56335fc568b3"
++    for version, baseline in (("v1", v1_baseline), ("v2", v2_baseline)):
+         data = (ROOT / version / "data" / "products.json").read_bytes()
+-        assert hashlib.sha256(data).hexdigest() == v1_baseline
++        assert hashlib.sha256(data).hexdigest() == baseline, version
++
++
++def test_v2_mock_data_failure_does_not_affect_v1(clean_env, tmp_path):
++    # V2-B: a broken V2 Mock Data file gives 503 on v2 only; v1 keeps serving its own data.
++    v2_file = tmp_path / "v2_mock.json"
++    good = json.loads((ROOT / "v2" / "data" / "products.json").read_text(encoding="utf-8"))
++    v2_file.write_text(json.dumps(good), encoding="utf-8")
++    clean_env.setenv("FIA01_V2_DATA_FILE", str(v2_file))
++    with TestClient(v1_main.create_app()) as c1, TestClient(v2_main.create_app()) as c2:
++        assert c2.get(URL).status_code == 200 and 'data-mock="true"' in c2.get(URL).text
++        broken = [dict(good[0], manufacturer="   ")] + good[1:]  # blank text is rejected
++        v2_file.write_text(json.dumps(broken), encoding="utf-8")
++        assert c2.get(URL).status_code == 503
++        r1 = c1.get(URL)
++        assert r1.status_code == 200 and voltage(r1.text) == "3.6 V" and "Mock Data" not in r1.text
++        v2_file.write_text(json.dumps(good), encoding="utf-8")
++        assert c2.get(URL).status_code == 200

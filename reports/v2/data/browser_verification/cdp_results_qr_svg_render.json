@@ -1,0 +1,73 @@
+{
+ "browser": "qr_svg_render",
+ "version": "Chrome/156.0.8078.81",
+ "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+ "pages": [
+  {
+   "name": "svg_render_04158",
+   "url": "file:///C:/Users/Water/AppData/Local/Temp/claude/86ed9f054fff3252/ae1231ea-b226-4ae6-81cd-467bb90071df/scratchpad/v2b_bv/work/qr_v2/FIA01_9875513-04158.svg",
+   "requestedWidth": 600,
+   "httpStatus": 200,
+   "requests": [
+    "file:///C:/Users/Water/AppData/Local/Temp/claude/86ed9f054fff3252/ae1231ea-b226-4ae6-81cd-467bb90071df/scratchpad/v2b_bv/work/qr_v2/FIA01_9875513-04158.svg"
+   ],
+   "external": [],
+   "console": [],
+   "cookies": 0,
+   "screenshot": "svg_render_04158.png"
+  },
+  {
+   "name": "svg_render_04159",
+   "url": "file:///C:/Users/Water/AppData/Local/Temp/claude/86ed9f054fff3252/ae1231ea-b226-4ae6-81cd-467bb90071df/scratchpad/v2b_bv/work/qr_v2/FIA01_9875513-04159.svg",
+   "requestedWidth": 600,
+   "httpStatus": 200,
+   "requests": [
+    "file:///C:/Users/Water/AppData/Local/Temp/claude/86ed9f054fff3252/ae1231ea-b226-4ae6-81cd-467bb90071df/scratchpad/v2b_bv/work/qr_v2/FIA01_9875513-04159.svg"
+   ],
+   "external": [],
+   "console": [],
+   "cookies": 0,
+   "screenshot": "svg_render_04159.png"
+  },
+  {
+   "name": "svg_render_04160",
+   "url": "file:///C:/Users/Water/AppData/Local/Temp/claude/86ed9f054fff3252/ae1231ea-b226-4ae6-81cd-467bb90071df/scratchpad/v2b_bv/work/qr_v2/FIA01_9875513-04160.svg",
+   "requestedWidth": 600,
+   "httpStatus": 200,
+   "requests": [
+    "file:///C:/Users/Water/AppData/Local/Temp/claude/86ed9f054fff3252/ae1231ea-b226-4ae6-81cd-467bb90071df/scratchpad/v2b_bv/work/qr_v2/FIA01_9875513-04160.svg"
+   ],
+   "external": [],
+   "console": [],
+   "cookies": 0,
+   "screenshot": "svg_render_04160.png"
+  },
+  {
+   "name": "svg_render_04161",
+   "url": "file:///C:/Users/Water/AppData/Local/Temp/claude/86ed9f054fff3252/ae1231ea-b226-4ae6-81cd-467bb90071df/scratchpad/v2b_bv/work/qr_v2/FIA01_9875513-04161.svg",
+   "requestedWidth": 600,
+   "httpStatus": 200,
+   "requests": [
+    "file:///C:/Users/Water/AppData/Local/Temp/claude/86ed9f054fff3252/ae1231ea-b226-4ae6-81cd-467bb90071df/scratchpad/v2b_bv/work/qr_v2/FIA01_9875513-04161.svg"
+   ],
+   "external": [],
+   "console": [],
+   "cookies": 0,
+   "screenshot": "svg_render_04161.png"
+  },
+  {
+   "name": "svg_render_04162",
+   "url": "file:///C:/Users/Water/AppData/Local/Temp/claude/86ed9f054fff3252/ae1231ea-b226-4ae6-81cd-467bb90071df/scratchpad/v2b_bv/work/qr_v2/FIA01_9875513-04162.svg",
+   "requestedWidth": 600,
+   "httpStatus": 200,
+   "requests": [
+    "file:///C:/Users/Water/AppData/Local/Temp/claude/86ed9f054fff3252/ae1231ea-b226-4ae6-81cd-467bb90071df/scratchpad/v2b_bv/work/qr_v2/FIA01_9875513-04162.svg"
+   ],
+   "external": [],
+   "console": [],
+   "cookies": 0,
+   "screenshot": "svg_render_04162.png"
+  }
+ ],
+ "interactions": []
+}

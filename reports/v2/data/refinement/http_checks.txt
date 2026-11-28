@@ -1,0 +1,58 @@
+PASS	V1	200 product 9875513-04158	status=200
+PASS	V1	200 product 9875513-04158?lang=en	status=200
+PASS	V1	200 product 9875513-04158?lang=zh-TW	status=200
+PASS	V1	200 product 9875513-04159	status=200
+PASS	V1	200 product 9875513-04159?lang=en	status=200
+PASS	V1	200 product 9875513-04159?lang=zh-TW	status=200
+PASS	V1	200 product 9875513-04160	status=200
+PASS	V1	200 product 9875513-04160?lang=en	status=200
+PASS	V1	200 product 9875513-04160?lang=zh-TW	status=200
+PASS	V1	200 product 9875513-04161	status=200
+PASS	V1	200 product 9875513-04161?lang=en	status=200
+PASS	V1	200 product 9875513-04161?lang=zh-TW	status=200
+PASS	V1	200 product 9875513-04162	status=200
+PASS	V1	200 product 9875513-04162?lang=en	status=200
+PASS	V1	200 product 9875513-04162?lang=zh-TW	status=200
+PASS	V1	invalid lang -> en	
+PASS	V1	CSS 200 + headers + bytes == disk file	len=2501
+PASS	V1	404 invalid S/N	status=404 sent_path=/FIA01/0000000-00000 echo=[] echo_exact=True leak_outside_echo=[] file_markers={}
+PASS	V1	404 wrong type	status=404 sent_path=/FIA99/9875513-04158 echo=[] echo_exact=True leak_outside_echo=[] file_markers={}
+FAIL	V1	404 traversal (httpx-normalized to /data/products.json)	status=404 sent_path=/data/products.json echo=[] echo_exact=True leak_outside_echo=['products.json'] file_markers={}
+PASS	V1	404 docs	status=404 sent_path=/docs echo=[] echo_exact=True leak_outside_echo=[] file_markers={}
+PASS	V1	404 openapi	status=404 sent_path=/openapi.json echo=[] echo_exact=True leak_outside_echo=[] file_markers={}
+PASS	V1	404 redoc	status=404 sent_path=/redoc echo=[] echo_exact=True leak_outside_echo=[] file_markers={}
+PASS	V1	405 POST	status=405
+PASS	V1	405 PUT	status=405
+PASS	V1	405 DELETE	status=405
+PASS	V1	404 zh-TW text	
+PASS	V2	200 product 9875513-04158	status=200 fields=22 na=2 none=0 mock=True banner=['<p class="demo-notice">V2 Demo — sample data only, not actual product information.<span class="mock-notice" data-mock="true">Mock Data — For demonstration purposes only.</span></p>'] bad=[]
+PASS	V2	200 product 9875513-04158?lang=en	status=200 fields=22 na=2 none=0 mock=True banner=['<p class="demo-notice">V2 Demo — sample data only, not actual product information.<span class="mock-notice" data-mock="true">Mock Data — For demonstration purposes only.</span></p>'] bad=[]
+PASS	V2	200 product 9875513-04158?lang=zh-TW	status=200 fields=22 na=2 none=0 mock=True banner=['<p class="demo-notice">V2 Demo — 僅為示範資料，非正式產品資訊。<span class="mock-notice" data-mock="true">模擬資料 — 僅供功能展示使用。</span></p>'] bad=[]
+PASS	V2	200 product 9875513-04159	status=200 fields=22 na=14 none=0 mock=True banner=['<p class="demo-notice">V2 Demo — sample data only, not actual product information.<span class="mock-notice" data-mock="true">Mock Data — For demonstration purposes only.</span></p>'] bad=[]
+PASS	V2	200 product 9875513-04159?lang=en	status=200 fields=22 na=14 none=0 mock=True banner=['<p class="demo-notice">V2 Demo — sample data only, not actual product information.<span class="mock-notice" data-mock="true">Mock Data — For demonstration purposes only.</span></p>'] bad=[]
+PASS	V2	200 product 9875513-04159?lang=zh-TW	status=200 fields=22 na=14 none=0 mock=True banner=['<p class="demo-notice">V2 Demo — 僅為示範資料，非正式產品資訊。<span class="mock-notice" data-mock="true">模擬資料 — 僅供功能展示使用。</span></p>'] bad=[]
+PASS	V2	200 product 9875513-04160	status=200 fields=22 na=18 none=0 mock=False banner=['<p class="demo-notice">V2 Demo — sample data only, not actual product information.</p>'] bad=[]
+PASS	V2	200 product 9875513-04160?lang=en	status=200 fields=22 na=18 none=0 mock=False banner=['<p class="demo-notice">V2 Demo — sample data only, not actual product information.</p>'] bad=[]
+PASS	V2	200 product 9875513-04160?lang=zh-TW	status=200 fields=22 na=18 none=0 mock=False banner=['<p class="demo-notice">V2 Demo — 僅為示範資料，非正式產品資訊。</p>'] bad=[]
+PASS	V2	200 product 9875513-04161	status=200 fields=22 na=13 none=4 mock=True banner=['<p class="demo-notice">V2 Demo — sample data only, not actual product information.<span class="mock-notice" data-mock="true">Mock Data — For demonstration purposes only.</span></p>'] bad=[]
+PASS	V2	200 product 9875513-04161?lang=en	status=200 fields=22 na=13 none=4 mock=True banner=['<p class="demo-notice">V2 Demo — sample data only, not actual product information.<span class="mock-notice" data-mock="true">Mock Data — For demonstration purposes only.</span></p>'] bad=[]
+PASS	V2	200 product 9875513-04161?lang=zh-TW	status=200 fields=22 na=13 none=4 mock=True banner=['<p class="demo-notice">V2 Demo — 僅為示範資料，非正式產品資訊。<span class="mock-notice" data-mock="true">模擬資料 — 僅供功能展示使用。</span></p>'] bad=[]
+PASS	V2	200 product 9875513-04162	status=200 fields=22 na=4 none=0 mock=True banner=['<p class="demo-notice">V2 Demo — sample data only, not actual product information.<span class="mock-notice" data-mock="true">Mock Data — For demonstration purposes only.</span></p>'] bad=[]
+PASS	V2	200 product 9875513-04162?lang=en	status=200 fields=22 na=4 none=0 mock=True banner=['<p class="demo-notice">V2 Demo — sample data only, not actual product information.<span class="mock-notice" data-mock="true">Mock Data — For demonstration purposes only.</span></p>'] bad=[]
+PASS	V2	200 product 9875513-04162?lang=zh-TW	status=200 fields=22 na=4 none=0 mock=True banner=['<p class="demo-notice">V2 Demo — 僅為示範資料，非正式產品資訊。<span class="mock-notice" data-mock="true">模擬資料 — 僅供功能展示使用。</span></p>'] bad=[]
+PASS	V2	invalid lang -> en	
+PASS	V2	CSS 200 + headers + bytes == disk file	len=5126
+PASS	V2	404 invalid S/N	status=404 sent_path=/FIA01/0000000-00000 echo=['FIA01', '0000000-00000'] echo_exact=True leak_outside_echo=[] file_markers={}
+PASS	V2	404 wrong type	status=404 sent_path=/FIA99/9875513-04158 echo=['FIA99', '9875513-04158'] echo_exact=True leak_outside_echo=[] file_markers={}
+PASS	V2	404 traversal (httpx-normalized to /data/products.json)	status=404 sent_path=/data/products.json echo=['data', 'products.json'] echo_exact=True leak_outside_echo=[] file_markers={}
+PASS	V2	404 docs	status=404 sent_path=/docs echo=[] echo_exact=True leak_outside_echo=[] file_markers={}
+PASS	V2	404 openapi	status=404 sent_path=/openapi.json echo=[] echo_exact=True leak_outside_echo=[] file_markers={}
+PASS	V2	404 redoc	status=404 sent_path=/redoc echo=[] echo_exact=True leak_outside_echo=[] file_markers={}
+PASS	V2	405 POST	status=405
+PASS	V2	405 PUT	status=405
+PASS	V2	405 DELETE	status=405
+PASS	V2	404 zh-TW text	
+PASS	V1	isolation: 33 V2-unique Mock strings + 8 notice markers absent on 15 V1 pages	leaks=[]
+NOT TESTED	V2	500 on real server	cannot be triggered without code change (no code change authorized for this)
+
+SUMMARY: 54 PASS, 1 FAIL, 1 NOT TESTED; traversal 58 PASS, 0 FAIL

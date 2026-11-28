@@ -1,0 +1,30 @@
+## refs
+feature/v2-demo
+5f88987acb77380af792a8d5eef90944d6c19762
+11bcc2f25fa99d38dcef913c46e7920640854228
+11bcc2f25fa99d38dcef913c46e7920640854228
+11bcc2f25fa99d38dcef913c46e7920640854228
+8696431ab7207f6dc0e7d380723e3848ca60b8dfd3f6d9e91283d121c44e3218 *.git/index
+ls: cannot access '.git/index.lock': No such file or directory
+## diff --cached
+## diff --stat
+ v2/app/i18n.py                     |   2 +
+ v2/app/models.py                   | 170 ++++++++++++++++++++++++++++++++++---
+ v2/app/presentation.py             |  63 ++++++++++----
+ v2/app/static/css/label.css        |   5 ++
+ v2/app/templates/label.html        |   3 +
+ v2/data/products.json              |  88 ++++++++++++++++++-
+ v2/tests/test_ui_v2.py             |  48 +++++++++--
+ v2/tests/test_version_isolation.py |  25 +++++-
+ 8 files changed, 361 insertions(+), 43 deletions(-)
+## status
+ M v2/app/i18n.py
+ M v2/app/models.py
+ M v2/app/presentation.py
+ M v2/app/static/css/label.css
+ M v2/app/templates/label.html
+ M v2/data/products.json
+ M v2/tests/test_ui_v2.py
+ M v2/tests/test_version_isolation.py
+?? v2/docs/DATA_FORMAT.md
+?? v2/tests/test_mock_data.py

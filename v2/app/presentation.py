@@ -1,19 +1,20 @@
-"""V2 presentation layer: the 8-card view model for the label page (V2-A, UI only).
+"""V2 presentation layer: the 8-card view model for the label page (V2-B: values from the data file).
 
 Display rules (V2 Demo):
-- None (missing / not confirmed)  -> state "na",   shown as "N/A".
-- Empty list (confirmed no items) -> state "none", shown as "NONE".
-- Anything else is real data      -> state "value"; 0 / "0" / 0.0 are valid values.
+- None (missing / not provided)   -> state "na",   shown as "N/A".
+- Empty list (no items listed)    -> state "none", shown as "NONE".
+- Anything else is data           -> state "value"; 0 / "0" / 0.0 are valid values.
 
-Only Product Type, Product S/N, Label Date and Voltage come from the data file.
-UL keeps its data status "not_provided" in the model; V2 only shows it as N/A.
-Every other field is None in V2-A: no data is invented here (V2-B adds real data).
+All 22 fields are read from the Label (JSON data file); nothing is invented here.
+UL keeps its data status "not_provided" in the model; V2 always shows it as N/A.
+Value + unit pairs are shown as "value unit"; last_updated as "yyyy-mm-dd HH:MM (UTC+hh:mm)".
 `overrides` exists only so tests can feed presentation fixtures (NONE, 0, lists);
 the web route never passes it.
 """
 
 from collections.abc import Mapping
 from dataclasses import dataclass
+from datetime import datetime
 
 from .models import Label
 
@@ -69,15 +70,47 @@ def classify(key: str, value: object) -> FieldView:
     return FieldView(key, STATE_VALUE, text=text)
 
 
+def _with_unit(value: str | None, unit: str | None) -> str | None:
+    return None if value is None else f"{value} {unit}"
+
+
+def format_last_updated(value: datetime | None) -> str | None:
+    """2026-11-30T10:00:00+08:00 -> '2026-11-30 10:00 (UTC+08:00)'. The offset is shown, not converted."""
+    if value is None:
+        return None
+    offset = value.strftime("%z")  # e.g. +0800
+    return f"{value:%Y-%m-%d %H:%M} (UTC{offset[:3]}:{offset[3:5]})"
+
+
 def label_values(label: Label) -> dict[str, object]:
-    """Raw field values for one label. Unknown / not yet modelled fields are None."""
-    values: dict[str, object] = dict.fromkeys(FIELD_KEYS)
-    values["product_type"] = label.product_type
-    values["product_sn"] = label.product_sn
-    values["label_date"] = label.label_date.isoformat()
-    values["voltage"] = f"{label.voltage} {label.voltage_unit}"
-    # The model only allows ul_status == "not_provided" (no UL data): show N/A.
-    values["ul_information"] = None
+    """Raw display values for the 22 fields of one label, read from the data file."""
+    values: dict[str, object] = {
+        "product_type": label.product_type,
+        "product_sn": label.product_sn,
+        "model": label.model,
+        "part_number": label.part_number,
+        "label_date": label.label_date.isoformat(),
+        "label_version": label.label_version,
+        "last_updated": format_last_updated(label.last_updated),
+        "manufacturing_place": label.manufacturing_place,
+        "manufacturing_date": label.manufacturing_date.isoformat() if label.manufacturing_date else None,
+        "manufacturer": label.manufacturer,
+        "voltage": _with_unit(label.voltage, label.voltage_unit),
+        "rated_capacity": _with_unit(label.rated_capacity, label.rated_capacity_unit),
+        "mass": _with_unit(label.mass, label.mass_unit),
+        "chemistry": label.chemistry,
+        # The model only allows ul_status == "not_provided" (no UL data): show N/A.
+        "ul_information": None,
+        "other_certifications": label.other_certifications,
+        "safety_precautions": label.safety_precautions,
+        "extinguishing_agent": label.extinguishing_agent,
+        "hazardous_substances": label.hazardous_substances,
+        "disposal_recycling": label.disposal_recycling,
+        "collection_symbols": label.collection_symbols,
+        "documents": label.documents,
+    }
+    if tuple(values) != FIELD_KEYS:  # every UI field is mapped exactly once, in layout order
+        raise RuntimeError("presentation field mapping does not match CARD_LAYOUT")
     return values
 
 

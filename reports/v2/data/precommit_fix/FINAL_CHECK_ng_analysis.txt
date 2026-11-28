@@ -1,0 +1,19 @@
+FINAL_CHECK.txt 中 2 筆 NG 的說明（原始紀錄保留，不修改）
+
+NG 1  受保護檔案只有已授權的 DATA_FORMAT.md 與基準不同  ['.gitattributes', 'v2/docs/DATA_FORMAT.md']
+  原因：refinement 的 must_keep 清單（18 個）本來就包含 .gitattributes，腳本的預期值少列了它。
+  - .gitattributes：本次授權修改，只在結尾新增 4 行（註解 1 行、規則 3 行），既有規則全部保留。
+    修改前 SHA256 0955eacc…（原始副本 before_files/gitattributes.before.bin）；修改後 a60cee7f…。
+  - DATA_FORMAT.md：前一階段授權修改。
+  - 其餘 16 個受保護檔案的 SHA256 都和基準相同。
+  結論：沒有非預期的修改。
+
+NG 2  沒有 uvicorn／CDP 瀏覽器程序  26328
+  原因：v2pf_verify.py 用 PowerShell 搜尋命令列中含有 'uvicorn|remote-debugging-port' 的程序，
+       但沒有排除 PowerShell 自己（它的命令列就含有這個字串）。
+  複查：
+  - Get-Process -Id 26328 已找不到這個程序。
+  - 排除 $PID 後重新搜尋，只找到執行這個查詢的 bash（命令列同樣含有該字串）。
+    沒有 uvicorn、python server、chrome 或 msedge 的 CDP 程序。
+  - netstat：Port 8000、8001、9341–9344 都沒有連線。
+  結論：沒有殘留程序。

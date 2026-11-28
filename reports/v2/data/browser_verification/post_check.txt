@@ -1,0 +1,19 @@
+OK	v2b_code: identical before/after (10 files)	changed=[]
+OK	v1_all: identical before/after (18 files)	changed=[]
+OK	v2_all: identical before/after (24 files)	changed=[]
+OK	protected: identical before/after (15 files)	changed=[]
+OK	qr_output: identical before/after (14 files)	changed=[]
+OK	evidence: identical before/after (984 files)	changed=[]
+OK	git branch unchanged	'feature/v2-demo'
+OK	git head unchanged	'5f88987acb77380af792a8d5eef90944d6c19762'
+OK	git status unchanged	'M v2/app/i18n.py\n M v2/app/models.py\n M v2/app/presentation.py\n M v2/app/static/css/label.css\n M v2/app/templates/l
+OK	git cached unchanged	''
+OK	git tags unchanged	''
+OK	git branches unchanged	'develop\n* feature/v2-demo\n  main'
+OK	git index_sha256 unchanged	'8696431ab7207f6dc0e7d380723e3848ca60b8dfd3f6d9e91283d121c44e3218'
+OK	git index_lock_exists unchanged	False
+OK	git diff --cached empty	
+OK	git diff (8 modified) == development/git_diff.patch	
+OK	v1/data/products.json == a18b5f53...	
+OK	v2/data/products.json == c3dcf2a4... (fixed V2-B baseline)	
+OK	tools/gen_qr.py == 590953e4... (R3)	

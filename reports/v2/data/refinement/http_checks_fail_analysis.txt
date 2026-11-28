@@ -1,0 +1,25 @@
+http_checks.txt 中 1 筆 FAIL 的說明（原始紀錄保留，不修改）
+
+FAIL  V1  404 traversal (httpx-normalized to /data/products.json)
+  leak_outside_echo=['products.json']  echo=[]
+
+原因：驗收腳本 v2r_http.py 第一版的錯誤，不是功能問題。
+  - 新規則 R2 會先確認 404 頁的回顯完全等於訪客輸入，把回顯排除後再檢查有沒有洩漏。
+  - 第一版只認得 V2 的回顯標記 <dd class="value">…</dd>。
+  - V1 的 404 頁用 <dd>…</dd>（v1/app/templates/error.html），所以 V1 的回顯沒有被辨識。
+    回顯中的 "products.json"（訪客自己輸入的路徑）因此被當成洩漏。
+  - 實際回應本文（V1 Product S/N 欄）：<dd>products.json</dd>，只是跳脫後的訪客輸入，沒有任何檔案內容。
+
+修正：v2r_http.py 的回顯辨識同時支援 <dd> 和 <dd class="value">。其他條件都沒有改變：
+  - 回顯必須等於 html.escape(輸入[:64])。
+  - 回顯以外的部分仍然要檢查完整的 LEAK 清單。
+  - 整個本文（含回顯）仍然要檢查檔案內容標記，也不能和任何真實檔案相同。
+  - 必須是 404，且安全標頭齊全。
+
+重新執行：輸出到 http_run2/（第一次的 http_checks.txt、http_raw/、traversal_bodies/ 都保留）。
+  http_run2/http_checks.txt：55 PASS、0 FAIL、1 NOT TESTED（HTTP 500）
+  http_run2/traversal_results.txt：58 PASS、0 FAIL
+  V1 的這一筆：echo=['data', 'products.json']、echo_exact=True、leak_outside_echo=[]、file_markers={} → PASS
+反向測試（rejudge/negative_controls.txt）：
+  - V1 標記的回顯如果沒有跳脫，會被判定 FAIL。
+  - 回顯以外出現的 "products.json" 仍會被判定 FAIL。

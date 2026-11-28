@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>FIA01 9875513-04160 · ETICA</title>
+  <link rel="stylesheet" href="/static/css/label.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <div class="brand-block">
+        <div class="brand">ETICA</div>
+        <div class="subtitle">Digital Product Label</div>
+      </div>
+      <details class="lang-menu">
+        <summary aria-label="Language"><svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/></svg><span class="lang-current">English</span><svg class="icon icon-small" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></summary>
+        <ul class="lang-list">
+          <li><a href="?lang=en" lang="en" aria-current="true">English</a></li>
+          <li><a href="?lang=zh-TW" lang="zh-TW">繁體中文</a></li>
+        </ul>
+      </details>
+    </div>
+  </header>
+
+  <p class="demo-notice">V2 Demo — sample data only, not actual product information.</p>
+
+  <main class="page">
+    
+<div class="cards">
+  <section class="info-card" data-card="identification" aria-labelledby="card-identification">
+    <h2 class="info-card-title" id="card-identification">Product Identification</h2>
+    <dl class="fields">
+      <div class="field field-primary">
+        <dt>Product Type</dt>
+        <dd class="value" data-state="value" data-field="product_type">FIA01</dd>
+      </div>
+      <div class="field">
+        <dt>Product S/N</dt>
+        <dd class="value" data-state="value" data-field="product_sn">9875513-04160</dd>
+      </div>
+      <div class="field">
+        <dt>Model</dt>
+        <dd class="value value-empty" data-state="na" data-field="model">N/A</dd>
+      </div>
+      <div class="field">
+        <dt>Part Number</dt>
+        <dd class="value value-empty" data-state="na" data-field="part_number">N/A</dd>
+      </div>
+    </dl>
+  </section>
+  <section class="info-card" data-card="label" aria-labelledby="card-label">
+    <h2 class="info-card-title" id="card-label">Label Information</h2>
+    <dl class="fields">
+      <div class="field">
+        <dt>Label Date</dt>
+        <dd class="value" data-state="value" data-field="label_date">2026-12-02</dd>
+      </div>
+      <div class="field">
+        <dt>Label Version</dt>
+        <dd class="value value-empty" data-state="na" data-field="label_version">N/A</dd>
+      </div>
+      <div class="field">
+        <dt>Last Updated</dt>
+        <dd class="value value-empty" data-state="na" data-field="last_updated">N/A</dd>
+      </div>
+    </dl>
+  </section>
+  <section class="info-card" data-card="manufacturing" aria-labelledby="card-manufacturing">
+    <h2 class="info-card-title" id="card-manufacturing">Manufacturing Information</h2>
+    <dl class="fields">
+      <div class="field">
+        <dt>Manufacturing Place</dt>
+        <dd class="value value-empty" data-state="na" data-field="manufacturing_place">N/A</dd>
+      </div>
+      <div class="field">
+        <dt>Manufacturing Date</dt>
+        <dd class="value value-empty" data-state="na" data-field="manufacturing_date">N/A</dd>
+      </div>
+      <div class="field">
+        <dt>Manufacturer</dt>
+        <dd class="value value-empty" data-state="na" data-field="manufacturer">N/A</dd>
+      </div>
+    </dl>
+  </section>
+  <section class="info-card" data-card="specifications" aria-labelledby="card-specifications">
+    <h2 class="info-card-title" id="card-specifications">Product Specifications</h2>
+    <dl class="fields">
+      <div class="field">
+        <dt>Voltage</dt>
+        <dd class="value" data-state="value" data-field="voltage">3.8 V</dd>
+      </div>
+      <div class="field">
+        <dt>Rated Capacity</dt>
+        <dd class="value value-empty" data-state="na" data-field="rated_capacity">N/A</dd>
+      </div>
+      <div class="field">
+        <dt>Mass</dt>
+        <dd class="value value-empty" data-state="na" data-field="mass">N/A</dd>
+      </div>
+      <div class="field">
+        <dt>Chemistry</dt>
+        <dd class="value value-empty" data-state="na" data-field="chemistry">N/A</dd>
+      </div>
+    </dl>
+  </section>
+  <section class="info-card" data-card="certification" aria-labelledby="card-certification">
+    <h2 class="info-card-title" id="card-certification">Certification Information</h2>
+    <dl class="fields">
+      <div class="field">
+        <dt>UL Information</dt>
+        <dd class="value value-empty" data-state="na" data-field="ul_information">N/A</dd>
+      </div>
+      <div class="field">
+        <dt>Other Certifications</dt>
+        <dd class="value value-empty" data-state="na" data-field="other_certifications">N/A</dd>
+      </div>
+    </dl>
+  </section>
+  <section class="info-card" data-card="safety" aria-labelledby="card-safety">
+    <h2 class="info-card-title" id="card-safety">Safety Information</h2>
+    <dl class="fields">
+      <div class="field">
+        <dt>Safety Precautions</dt>
+        <dd class="value value-empty" data-state="na" data-field="safety_precautions">N/A</dd>
+      </div>
+      <div class="field">
+        <dt>Extinguishing Agent</dt>
+        <dd class="value value-empty" data-state="na" data-field="extinguishing_agent">N/A</dd>
+      </div>
+      <div class="field">
+        <dt>Hazardous Substances</dt>
+        <dd class="value value-empty" data-state="na" data-field="hazardous_substances">N/A</dd>
+      </div>
+    </dl>
+  </section>
+  <section class="info-card" data-card="environmental" aria-labelledby="card-environmental">
+    <h2 class="info-card-title" id="card-environmental">Environmental Information</h2>
+    <dl class="fields">
+      <div class="field">
+        <dt>Disposal &amp; Recycling</dt>
+        <dd class="value value-empty" data-state="na" data-field="disposal_recycling">N/A</dd>
+      </div>
+      <div class="field">
+        <dt>Collection Symbols</dt>
+        <dd class="value value-empty" data-state="na" data-field="collection_symbols">N/A</dd>
+      </div>
+    </dl>
+  </section>
+  <section class="info-card" data-card="documents" aria-labelledby="card-documents">
+    <h2 class="info-card-title" id="card-documents">Related Documents</h2>
+    <dl class="fields">
+      <div class="field">
+        <dt>Documents</dt>
+        <dd class="value value-empty" data-state="na" data-field="documents">N/A</dd>
+      </div>
+    </dl>
+  </section>
+</div>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="brand small">ETICA</div>
+    <div>Digital Product Label System</div>
+  </footer>
+</body>
+</html>

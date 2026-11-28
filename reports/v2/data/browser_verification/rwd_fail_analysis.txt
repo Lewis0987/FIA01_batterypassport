@@ -1,0 +1,18 @@
+rwd_results.txt 中 3 筆 FAIL 的判定說明（原始紀錄保留，不修改）
+
+1. chrome p_04158_en_390、edge p_04158_en_390（各 1 筆）
+   - 唯一的錯誤是 Console 出現：Failed to load resource: 404 http://127.0.0.1:8001/favicon.ico
+   - 這是瀏覽器在每個 profile 第一次載入頁面時自動發出的 /favicon.ico 請求，不是頁面要求的資源。專案本來就沒有 favicon。
+   - V2-A 已有相同紀錄並列為已接受限制：
+     - reports/v2/ui/refinement/cdp_results_chrome.json（rwd_v2_en_360）、cdp_results_edge.json（v2_en_390）
+     - REFINEMENT_REPORT.md 第 151、180 行
+   - 同一頁的其他所有檢查（22 欄位資料、8 卡片、版面、Mock 提示、無水平捲軸、無截斷）都通過。
+   - 判定：PASS（屬於既有、已接受的 favicon 限制）。
+
+2. chrome interaction「mouse select zh-TW 9875513-04160 @390」
+   - 我寫的通過條件要求頁面要有含「虛構」的 Mock 提示，但 04160 是舊格式資料（沒有 is_mock_data），依設計本來就不應該顯示 Mock 提示。
+   - 實際結果：location=…/FIA01/9875513-04160?lang=zh-TW、lang=zh-TW、S/N=9875513-04160、mockText=null，全部都是正確的預期行為。
+   - 同一頁的「mouse open/close 04160 @390」為 PASS。
+   - 判定：PASS（檢查腳本的條件錯誤，不是功能問題）。
+
+修正判定後：Chrome 74/74、Edge 32/32。

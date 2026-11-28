@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="zh-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>FIA01 9875513-04158 · ETICA</title>
+  <link rel="stylesheet" href="/static/css/label.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <div class="brand-block">
+        <div class="brand">ETICA</div>
+        <div class="subtitle">電子產品標籤</div>
+      </div>
+      <details class="lang-menu">
+        <summary aria-label="語言"><svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/></svg><span class="lang-current">繁體中文</span><svg class="icon icon-small" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></summary>
+        <ul class="lang-list">
+          <li><a href="?lang=en" lang="en">English</a></li>
+          <li><a href="?lang=zh-TW" lang="zh-TW" aria-current="true">繁體中文</a></li>
+        </ul>
+      </details>
+    </div>
+  </header>
+
+  <p class="demo-notice">V2 Demo — 僅為示範資料，非正式產品資訊。<span class="mock-notice" data-mock="true">模擬資料 — 僅供功能展示使用。</span></p>
+
+  <main class="page">
+    
+<div class="cards">
+  <section class="info-card" data-card="identification" aria-labelledby="card-identification">
+    <h2 class="info-card-title" id="card-identification">產品識別</h2>
+    <dl class="fields">
+      <div class="field field-primary">
+        <dt>產品類別</dt>
+        <dd class="value" data-state="value" data-field="product_type">FIA01</dd>
+      </div>
+      <div class="field">
+        <dt>產品序號</dt>
+        <dd class="value" data-state="value" data-field="product_sn">9875513-04158</dd>
+      </div>
+      <div class="field">
+        <dt>型號</dt>
+        <dd class="value" data-state="value" data-field="model">MOCK-MODEL-A1</dd>
+      </div>
+      <div class="field">
+        <dt>料號</dt>
+        <dd class="value" data-state="value" data-field="part_number">MOCK-PN-0001</dd>
+      </div>
+    </dl>
+  </section>
+  <section class="info-card" data-card="label" aria-labelledby="card-label">
+    <h2 class="info-card-title" id="card-label">標籤資訊</h2>
+    <dl class="fields">
+      <div class="field">
+        <dt>標籤日期</dt>
+        <dd class="value" data-state="value" data-field="label_date">2026-11-30</dd>
+      </div>
+      <div class="field">
+        <dt>標籤版本</dt>
+        <dd class="value" data-state="value" data-field="label_version">1.0</dd>
+      </div>
+      <div class="field">
+        <dt>最後更新</dt>
+        <dd class="value" data-state="value" data-field="last_updated">2026-11-30 10:00 (UTC+08:00)</dd>
+      </div>
+    </dl>
+  </section>
+  <section class="info-card" data-card="manufacturing" aria-labelledby="card-manufacturing">
+    <h2 class="info-card-title" id="card-manufacturing">製造資訊</h2>
+    <dl class="fields">
+      <div class="field">
+        <dt>製造地</dt>
+        <dd class="value" data-state="value" data-field="manufacturing_place">Demo Place A (Mock)</dd>
+      </div>
+      <div class="field">
+        <dt>製造日期</dt>
+        <dd class="value" data-state="value" data-field="manufacturing_date">2026-11-20</dd>
+      </div>
+      <div class="field">
+        <dt>製造商</dt>
+        <dd class="value" data-state="value" data-field="manufacturer">Demo Manufacturer Co. (Mock Data)</dd>
+      </div>
+    </dl>
+  </section>
+  <section class="info-card" data-card="specifications" aria-labelledby="card-specifications">
+    <h2 class="info-card-title" id="card-specifications">產品規格</h2>
+    <dl class="fields">
+      <div class="field">
+        <dt>電壓</dt>
+        <dd class="value" data-state="value" data-field="voltage">3.6 V</dd>
+      </div>
+      <div class="field">
+        <dt>額定容量</dt>
+        <dd class="value" data-state="value" data-field="rated_capacity">2600 mAh</dd>
+      </div>
+      <div class="field">
+        <dt>重量</dt>
+        <dd class="value" data-state="value" data-field="mass">45.50 g</dd>
+      </div>
+      <div class="field">
+        <dt>化學系統</dt>
+        <dd class="value" data-state="value" data-field="chemistry">Demo Chemistry X (Mock)</dd>
+      </div>
+    </dl>
+  </section>
+  <section class="info-card" data-card="certification" aria-labelledby="card-certification">
+    <h2 class="info-card-title" id="card-certification">認證資訊</h2>
+    <dl class="fields">
+      <div class="field">
+        <dt>UL 資訊</dt>
+        <dd class="value value-empty" data-state="na" data-field="ul_information">N/A</dd>
+      </div>
+      <div class="field">
+        <dt>其他認證</dt>
+        <dd class="value value-empty" data-state="na" data-field="other_certifications">N/A</dd>
+      </div>
+    </dl>
+  </section>
+  <section class="info-card" data-card="safety" aria-labelledby="card-safety">
+    <h2 class="info-card-title" id="card-safety">安全資訊</h2>
+    <dl class="fields">
+      <div class="field">
+        <dt>安全注意事項</dt>
+        <dd class="value" data-state="value" data-field="safety_precautions"><ul class="value-list"><li>Demo text 1 (Mock, not an instruction)</li><li>Demo text 2 (Mock, not an instruction)</li></ul></dd>
+      </div>
+      <div class="field">
+        <dt>滅火劑</dt>
+        <dd class="value" data-state="value" data-field="extinguishing_agent">Demo value (Mock, not guidance)</dd>
+      </div>
+      <div class="field">
+        <dt>有害物質</dt>
+        <dd class="value" data-state="value" data-field="hazardous_substances"><ul class="value-list"><li>Demo substance A (Mock)</li><li>Demo substance B (Mock)</li></ul></dd>
+      </div>
+    </dl>
+  </section>
+  <section class="info-card" data-card="environmental" aria-labelledby="card-environmental">
+    <h2 class="info-card-title" id="card-environmental">環境資訊</h2>
+    <dl class="fields">
+      <div class="field">
+        <dt>廢棄與回收</dt>
+        <dd class="value" data-state="value" data-field="disposal_recycling">Demo text only (Mock Data). This is not a disposal or recycling instruction.</dd>
+      </div>
+      <div class="field">
+        <dt>回收標示</dt>
+        <dd class="value" data-state="value" data-field="collection_symbols"><ul class="value-list"><li>DEMO-SYMBOL-A (Mock)</li></ul></dd>
+      </div>
+    </dl>
+  </section>
+  <section class="info-card" data-card="documents" aria-labelledby="card-documents">
+    <h2 class="info-card-title" id="card-documents">相關文件</h2>
+    <dl class="fields">
+      <div class="field">
+        <dt>文件</dt>
+        <dd class="value" data-state="value" data-field="documents"><ul class="value-list"><li>Demo document title A (Mock, no file)</li><li>Demo document title B (Mock, no file)</li></ul></dd>
+      </div>
+    </dl>
+  </section>
+</div>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="brand small">ETICA</div>
+    <div>電子產品標籤系統</div>
+  </footer>
+</body>
+</html>

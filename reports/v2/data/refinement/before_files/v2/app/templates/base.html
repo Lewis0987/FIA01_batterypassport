@@ -1,0 +1,39 @@
+{% from "_icons.html" import icon %}<!doctype html>
+<html lang="{{ lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>{% block title %}{{ t.subtitle }}{% endblock %} · {{ t.brand }}</title>
+  <link rel="stylesheet" href="/static/css/label.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <div class="brand-block">
+        <div class="brand">{{ t.brand }}</div>
+        <div class="subtitle">{{ t.subtitle }}</div>
+      </div>
+      <details class="lang-menu">
+        <summary aria-label="{{ t.lang_switch }}">{{ icon("globe") }}<span class="lang-current">{{ lang_names[lang] }}</span>{{ icon("chevron", "icon icon-small") }}</summary>
+        <ul class="lang-list">
+          {%- for code in supported_langs %}
+          <li><a href="?lang={{ code }}" lang="{{ code }}"{% if code == lang %} aria-current="true"{% endif %}>{{ lang_names[code] }}</a></li>
+          {%- endfor %}
+        </ul>
+      </details>
+    </div>
+  </header>
+
+  <p class="demo-notice">{{ t.demo_notice }}</p>
+
+  <main class="page">
+    {% block content %}{% endblock %}
+  </main>
+
+  <footer class="site-footer">
+    <div class="brand small">{{ t.brand }}</div>
+    <div>{{ t.footer }}</div>
+  </footer>
+</body>
+</html>

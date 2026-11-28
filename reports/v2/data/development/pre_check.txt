@@ -1,0 +1,34 @@
+## refs
+feature/v2-demo
+5f88987acb77380af792a8d5eef90944d6c19762
+11bcc2f25fa99d38dcef913c46e7920640854228
+11bcc2f25fa99d38dcef913c46e7920640854228
+11bcc2f25fa99d38dcef913c46e7920640854228
+8696431ab7207f6dc0e7d380723e3848ca60b8dfd3f6d9e91283d121c44e3218 *.git/index
+ls: cannot access '.git/index.lock': No such file or directory
+## status (excluding final_post_commit evidence)
+?? reports/v2/data/development/pre_check.txt
+## diff --cached
+## protected
+R3 99 OK (V1 18, JSON, model, repository, config, gen_qr...)
+725ba82d40bc37abf1d16d9099bd9392b8a68b25c801506d1817fa2791d74126 *v2/app/__init__.py
+81f64469995690d970bcec135efeff0340c78b153a4659836dece8ab52a7cc98 *v2/app/config.py
+96d04954c344115e0062011a0b5740a99d33db718985f628237d00022cdb9104 *v2/app/i18n.py
+9c1485bdbbee241ce0d96f02ecac1e83c369109df8677b06e2800bcb835c9f12 *v2/app/main.py
+db1ab0a8f8060a494181d851f60f3246d5879798c9b3b801a54522fff2fd4fe2 *v2/app/models.py
+7d11b97042939984d8bb5a3b6dc79d1db71cc3a2d9148f057f0eb5cf333f26e1 *v2/app/presentation.py
+03069539b803b209857cfb52ab41a3b9c3b1072a7b385f48f77fd49ae3061480 *v2/app/repository.py
+5c69a8dbd426de79de85a530d3e47bff7daab93862cff229e406e5d08d8126a6 *v2/app/templates/_icons.html
+4ff8fdf1d998866f68b651f7cb96ff3c72a4306bc5695cc3cce7100b37ac8336 *v2/app/templates/base.html
+9234c393d7e68909d0b1289964aeb20b5e36856fd9f7a48625f3a533a26ba88e *v2/app/templates/error.html
+987f6347e46d78836861022e31e5c0989b86ed5aa905c0d5e159589bedcea82d *v2/app/templates/label.html
+dd938885e72401afa483699d25973caae949899c8c202896494e83d902bb5174 *v2/app/static/css/label.css
+a18b5f53fdd0ab40518230c0be32d609af47372f1eaab920b9b5db16cb64678f *v2/data/products.json
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 *v2/tests/__init__.py
+7d0f2db173a9a006aa642008d4e5bb2eb734fb9ec722d5c19911e63790812439 *v2/tests/conftest.py
+49a20ec721cb836d159bc42731903622d70a0186f787ad05f3044e34a589733f *v2/tests/svg_qr.py
+256ceb102cea18af394fd0974fc97fc7703fcf43c7f63871ed7d45d9baf0337b *v2/tests/test_data.py
+1e0f5477793fef534f2b442d859936200ccb689c7bd06a1af34d2596a963fb46 *v2/tests/test_qr.py
+977d52fd86b7dba45b9b5d238002651cfa30e9e9ed287b7405813eade70a50ae *v2/tests/test_routes.py
+fd7c996754d2a398d0a59623718edb8662d0fddea3787ae8164b6e8b8879d50c *v2/tests/test_ui_v2.py
+f10f88dcfe7add774898b37561d6f6536af68b333fc7d4fcd20630746b931b16 *v2/tests/test_version_isolation.py

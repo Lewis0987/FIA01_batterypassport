@@ -1,0 +1,2 @@
+V1 vs reports/v2/restructure/r0_snapshot: responses=42 status=42 body_bytes=42 headers=41 header_diff=['css']
+V1 vs reports/v2/ui/a0_post_commit/snapshot_v1: responses=42 status=42 body_bytes=42 headers=42 header_diff=[]

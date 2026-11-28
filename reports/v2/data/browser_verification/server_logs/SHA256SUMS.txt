@@ -1,0 +1,3 @@
+b216fc4380c4d6b200f71d81dc616f9d7bd87845b6af8d39c3a9ee388048af01 *server_v1.log.bin	bytes=34629 crlf_lines=432 (raw uvicorn console bytes, identical to scratchpad original)
+e454af253518febb43964ac3e9bc34adae7b12650d4017e6eeb9487d97ada284 *server_v2.log.bin	bytes=21500 crlf_lines=278 (raw uvicorn console bytes, identical to scratchpad original)
+95f1afd0fe78777160a5bc1b595a908a1bd8c7aeedec25ac3413dc604a4f2967 *server_v2_fixture.log.bin	bytes=20235 crlf_lines=197 (raw uvicorn console bytes, identical to scratchpad original)

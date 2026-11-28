@@ -1,0 +1,31 @@
+{
+ "sn": {
+  "9875513-04158": {
+   "is_mock": true
+  },
+  "9875513-04159": {
+   "is_mock": true
+  },
+  "9875513-04160": {
+   "is_mock": false
+  },
+  "9875513-04161": {
+   "is_mock": true
+  },
+  "9875513-04162": {
+   "is_mock": true
+  }
+ },
+ "mock_text": {
+  "en": "Mock Data — For demonstration purposes only.",
+  "zh-TW": "模擬資料 — 僅供功能展示使用。"
+ },
+ "demo_text": {
+  "en": "V2 Demo — sample data only, not actual product information.",
+  "zh-TW": "V2 Demo — 僅為示範資料，非正式產品資訊。"
+ },
+ "old_mock_text": {
+  "en": "Mock Data — every value on this page is fictitious test data, not a product claim.",
+  "zh-TW": "Mock Data — 本頁所有內容皆為虛構的測試資料，不代表任何產品聲明。"
+ }
+}

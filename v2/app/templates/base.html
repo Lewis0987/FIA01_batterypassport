@@ -25,7 +25,7 @@
     </div>
   </header>
 
-  <p class="demo-notice">{{ t.demo_notice }}</p>
+  <p class="demo-notice">{{ t.demo_notice }}{% block demo_notice_extra %}{% endblock %}</p>
 
   <main class="page">
     {% block content %}{% endblock %}
