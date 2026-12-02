@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="{{ lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>{{ t.title }} · {{ t.brand }}</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <div class="brand-block">
+        <div class="brand">{{ t.brand }}</div>
+        <div class="subtitle">{{ t.subtitle }}</div>
+      </div>
+      <nav class="lang-switch" aria-label="{{ t.ui_language }}">
+        {%- for code in langs %}
+        <a href="/?ui={{ code }}" lang="{{ code }}"{% if code == lang %} aria-current="true"{% endif %}>{{ lang_names[code] }}</a>
+        {%- endfor %}
+      </nav>
+    </div>
+  </header>
+
+  <p class="demo-notice">{{ t.demo_notice }}</p>
+
+  <main class="layout">
+    <section class="panel settings" aria-labelledby="h-product">
+      <fieldset class="field mode-switch">
+        <legend>{{ t.mode }}</legend>
+        <div id="mode-options" class="options">
+          <label><input type="radio" name="mode" value="single" checked><span>{{ t.mode_single }}</span></label>
+          <label><input type="radio" name="mode" value="batch"><span>{{ t.mode_batch }}</span></label>
+        </div>
+      </fieldset>
+      <h2 id="h-product">{{ t.sec_product }}</h2>
+      <div id="single-product">
+      <label class="field">
+        <span>{{ t.product_type }}</span>
+        <select id="product-type"></select>
+      </label>
+      <label class="field">
+        <span>{{ t.search_sn }}</span>
+        <input id="sn-search" type="search" maxlength="64" autocomplete="off" spellcheck="false">
+      </label>
+      <label class="field">
+        <span>{{ t.product_sn }}</span>
+        <select id="product-sn"></select>
+      </label>
+      <p id="sn-empty" class="hint" hidden>{{ t.no_match }}</p>
+      <p id="mock-hint" class="badge" hidden>{{ t.mock_badge }} — {{ t.mock_on_label }}</p>
+      </div>
+      <div id="batch-product" hidden>
+        <label class="field">
+          <span>{{ t.batch_search }}</span>
+          <input id="batch-search" type="search" maxlength="64" autocomplete="off" spellcheck="false">
+        </label>
+        <p class="actions">
+          <button id="batch-select-visible" type="button" class="secondary">{{ t.batch_select_visible }}</button>
+          <button id="batch-clear" type="button" class="secondary">{{ t.batch_clear }}</button>
+        </p>
+        <p id="batch-count" class="batch-count" role="status" aria-live="polite"></p>
+        <p id="batch-limit" class="error-text" role="alert" hidden></p>
+        <div id="batch-list" class="batch-list"></div>
+        <p id="batch-empty" class="hint" hidden>{{ t.no_match }}</p>
+      </div>
+
+      <h2>{{ t.sec_label }}</h2>
+      <fieldset class="field">
+        <legend>{{ t.template }}</legend>
+        <div id="template-options" class="options"></div>
+        <p class="hint">{{ t.templates_note }}</p>
+      </fieldset>
+      <div class="row">
+        <label class="field">
+          <span>{{ t.dpi }}</span>
+          <select id="dpi"></select>
+        </label>
+        <label class="field">
+          <span>{{ t.label_lang }}</span>
+          <select id="label-lang">
+            <option value="en">{{ t["lang_en"] }}</option>
+            <option value="zh-TW">{{ t["lang_zh-TW"] }}</option>
+          </select>
+        </label>
+      </div>
+      <fieldset class="field">
+        <legend>{{ t.fields }}</legend>
+        <div id="field-options" class="checks"></div>
+        <button id="restore-defaults" type="button" class="secondary">{{ t.restore_defaults }}</button>
+      </fieldset>
+      <label class="check">
+        <input id="show-na" type="checkbox">
+        <span>{{ t.show_na }}</span>
+      </label>
+      <label class="field">
+        <span>{{ t.base_url }}</span>
+        <input id="base-url" type="url" maxlength="200" autocomplete="off" spellcheck="false">
+      </label>
+      <p class="hint">{{ t.base_url_hint }}</p>
+    </section>
+
+    <section class="panel output" aria-labelledby="h-preview">
+      <h2 id="h-preview">{{ t.sec_preview }}</h2>
+      <div id="single-output">
+      <div id="status" class="status" role="status" aria-live="polite"></div>
+      <p id="notice" class="badge" role="status" aria-live="polite" hidden></p>
+      <div id="error" class="error" role="alert" hidden>
+        <strong>{{ t.error_title }}</strong>
+        <p id="error-message"></p>
+        <ul id="error-details"></ul>
+      </div>
+      <figure class="preview" id="preview-box">
+        <img id="preview-img" alt="{{ t.sec_preview }}" hidden>
+        <figcaption id="preview-empty">{{ t.preview_none }}</figcaption>
+      </figure>
+
+      <h3>{{ t.sec_download }}</h3>
+      <div class="downloads">
+        <span class="dl-label">{{ t.download_label }}</span>
+        <button type="button" class="dl" data-format="png" disabled>PNG</button>
+        <button type="button" class="dl" data-format="svg" disabled>SVG</button>
+        <button type="button" class="dl" data-format="pdf" disabled>PDF</button>
+      </div>
+
+      <h3>{{ t.sec_print }}</h3>
+      <p class="hint">{{ t.print_hint }}</p>
+      <p class="actions">
+        <button id="print-label" type="button" disabled>{{ t.print_button }}</button>
+      </p>
+      <p id="print-status" class="status" role="status" aria-live="polite"></p>
+
+      <h3>{{ t.sec_details }}</h3>
+      <dl class="details">
+        <dt>{{ t.label_size }}</dt><dd id="d-size">—</dd>
+        <dt>{{ t.dpi }}</dt><dd id="d-dpi">—</dd>
+        <dt>{{ t.output_px }}</dt><dd id="d-px">—</dd>
+        <dt>{{ t.qr_size }}</dt><dd id="d-qr-size">—</dd>
+        <dt>{{ t.qr_module }}</dt><dd id="d-qr-module">—</dd>
+        <dt>{{ t.qr_version }}</dt><dd id="d-qr-version">—</dd>
+        <dt>{{ t.field_size }}</dt><dd id="d-field-size">—</dd>
+        <dt>{{ t.printed }}</dt><dd id="d-printed">—</dd>
+        <dt>{{ t.omitted }}</dt><dd id="d-omitted">—</dd>
+        <dt>{{ t.data_version }}</dt><dd id="d-data" class="mono">—</dd>
+      </dl>
+
+      <h3>{{ t.product_url }}</h3>
+      <p class="url-row">
+        <code id="product-url" class="url">—</code>
+      </p>
+      <p class="actions">
+        <button id="copy-url" type="button" class="secondary" disabled>{{ t["copy"] }}</button>
+        <a id="open-url" class="button secondary" target="_blank" rel="noopener noreferrer" aria-disabled="true">{{ t.open_page }}</a>
+      </p>
+
+      <h3>{{ t.warnings }}</h3>
+      <ul id="warnings" class="warnings"><li>{{ t.none }}</li></ul>
+
+      <h3>{{ t.sec_qr }}</h3>
+      <div class="qr-only">
+        <img id="qr-img" alt="{{ t.sec_qr }}" hidden>
+        <div class="downloads">
+          <span class="dl-label">{{ t.download_qr }}</span>
+          <button type="button" class="dl" data-format="qr-png" disabled>PNG</button>
+          <button type="button" class="dl" data-format="qr-svg" disabled>SVG</button>
+        </div>
+      </div>
+      </div>
+
+      <div id="batch-output" hidden>
+        <p class="hint">{{ t.batch_preview_hint }}</p>
+        <p class="actions">
+          <button id="batch-preview" type="button">{{ t.batch_preview_button }}</button>
+        </p>
+        <div id="batch-status" class="status" role="status" aria-live="polite"></div>
+        <p id="batch-notice" class="badge" role="status" aria-live="polite" hidden></p>
+        <div id="batch-error" class="error" role="alert" hidden>
+          <strong id="batch-error-title"></strong>
+          <p id="batch-error-message"></p>
+          <ul id="batch-error-items"></ul>
+        </div>
+
+        <h3>{{ t.batch_summary }}</h3>
+        <dl class="details">
+          <dt>{{ t.batch_total }}</dt><dd id="b-total">—</dd>
+          <dt>{{ t.batch_ok }}</dt><dd id="b-ok">—</dd>
+          <dt>{{ t.batch_failed }}</dt><dd id="b-failed">—</dd>
+          <dt>{{ t.batch_with_warnings }}</dt><dd id="b-warn">—</dd>
+          <dt>{{ t.label_size }}</dt><dd id="b-size">—</dd>
+          <dt>{{ t.batch_data_version }}</dt><dd id="b-data" class="mono">—</dd>
+        </dl>
+
+        <h3>{{ t.batch_download }}</h3>
+        <fieldset class="field">
+          <legend>{{ t.batch_formats }}</legend>
+          <div id="batch-formats" class="options">
+            <label><input type="checkbox" value="png" checked><span>PNG</span></label>
+            <label><input type="checkbox" value="svg"><span>SVG</span></label>
+            <label><input type="checkbox" value="pdf"><span>PDF</span></label>
+          </div>
+        </fieldset>
+        <label class="check">
+          <input id="batch-include-multipage" type="checkbox">
+          <span>{{ t.batch_include_multipage }}</span>
+        </label>
+        <p id="batch-format-hint" class="error-text" role="alert" hidden>{{ t.batch_need_format }}</p>
+        <div class="downloads">
+          <button id="batch-zip" type="button" class="dlb" disabled>{{ t.batch_zip_button }}</button>
+          <button id="batch-pdf" type="button" class="dlb" disabled>{{ t.batch_pdf_button }}</button>
+        </div>
+
+        <h3>{{ t.sec_print }}</h3>
+        <p class="hint">{{ t.batch_print_hint }}</p>
+        <p class="actions">
+          <button id="batch-print" type="button" class="dlb" disabled>{{ t.batch_print_button }}</button>
+        </p>
+
+        <h3>{{ t.sec_preview }}</h3>
+        <p id="batch-shown" class="hint"></p>
+        <ol id="batch-items" class="batch-items"></ol>
+        <p class="actions">
+          <button id="batch-more" type="button" class="secondary" hidden>{{ t.batch_show_more }}</button>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">{{ t.footer }}</footer>
+  <div id="print-area" class="print-area" aria-hidden="true">
+    <div class="print-page"><img id="print-img" class="print-img" alt=""></div>
+  </div>
+  <p id="print-blocked" class="print-blocked">{{ t.print_blocked }}</p>
+  <script type="application/json" id="ui-strings">{{ ui_json | tojson }}</script>
+  <script src="/static/app.js"></script>
+</body>
+</html>

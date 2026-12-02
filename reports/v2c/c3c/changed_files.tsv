@@ -1,0 +1,13 @@
+status	path	bytes	sha256	CR	added_lines	removed_lines
+modified	labelgen/web/models.py	3259	3b4d1c45e2a266901fdeb4935c439098d9307509a00f6289e514f80f6b110704	0	6	0
+modified	labelgen/web/service.py	17952	7ebbb14c83652488eddade5873245fa2ea182e4ee84a53bc8aafdb0ffda2d71e	0	24	1
+modified	labelgen/web/app.py	14078	2b74254b7bd23813b862983a3831fa41e007df934e03f2056f8359179a54bc07	0	14	1
+modified	labelgen/web/i18n.py	15524	75e1f3f6be87be68e8b3a9c396686973528d2f39f922aba76f03c6b5142528e4	0	26	0
+modified	labelgen/web/templates/index.html	10111	fdb507383edd9b17bbc1e695c79d926d1085548f8a1389d472ad6d9768f824d9	0	17	0
+modified	labelgen/web/static/app.js	32377	7dc14124657f8fcff1d55e83fb17525f9cbe3195825a8e2aa47dcfbee20c1190	0	121	8
+modified	labelgen/web/static/app.css	9847	94ad4ecf04d496dff01ec26d6636f37e078f00e3a3459b633554c397e4f2572d	0	26	0
+modified	labelgen/docs/WEB.md	19550	9f4a5068af94c400941fab2e617aab6ba82829ffd482092171650d4b28355fc0	0	32	5
+modified	labelgen/docs/BATCH.md	12734	01ddf350efc93fad1a93e025f4e65b209a2fc0edfb68259c226db5d006c25018	0	9	2
+modified (C3-B test, 2 assertions, authorized)	labelgen/tests/test_web_c3b.py	26402	75f9a2d78be012952cfec7e693631f55154a8c759956c7a2a67260baa702d69b	0	7	2
+new	labelgen/tests/test_web_c3c.py	27509	4b41bfb776a08dbc9e60d2c1bf15be783d143436b26722f6dcdbf7da70fd2090	0	487	0
+new	labelgen/docs/PRINT.md	6200	e2dfc75ab36d8c54a45fbd957bd9afec42ab835825f9c5b230ec07c88a360d4e	0	73	0

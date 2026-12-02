@@ -21,3 +21,10 @@ reports/v2/** text=auto eol=lf
 reports/v2/data/browser_verification/** -text !eol
 reports/v2/data/refinement/** -text !eol
 reports/v2/data/precommit/** -text !eol
+
+# V2-C source and requirements
+labelgen/** text=auto eol=lf
+requirements*.txt text eol=lf
+
+# V2-C evidence — preserve original bytes
+reports/v2c/** -text !eol

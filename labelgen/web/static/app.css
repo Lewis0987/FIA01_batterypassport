@@ -1,0 +1,177 @@
+/* FIA01 V2-C Label Generator - local Web UI. Same palette as the V2 product page.
+   No external fonts, CDN or remote resources.
+   Layout: phone (<960px) one column, settings above preview; desktop (>=960px) settings left, preview right. */
+
+:root {
+  --bg: #eef4f2;
+  --surface: #ffffff;
+  --text: #17262b;
+  --label: #5d6d72;
+  --line: #dfe8e5;
+  --teal: #0b7a70;
+  --notice-bg: #fff6db;
+  --notice-text: #6b4e00;
+  --error-bg: #fdecec;
+  --error-text: #8a1c1c;
+  --warn-bg: #fff6db;
+  --radius: 12px;
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans TC", "PingFang TC",
+    "Microsoft JhengHei", sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  overflow-x: hidden;
+}
+
+.site-header { background: var(--surface); border-bottom: 1px solid var(--line); }
+.site-header-inner {
+  max-width: 1200px; margin: 0 auto; padding: 12px 16px;
+  display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; justify-content: space-between;
+}
+.brand { font-weight: 800; font-size: 22px; letter-spacing: 0.06em; }
+.subtitle { color: var(--label); font-size: 14px; }
+.lang-switch { display: flex; gap: 8px; }
+.lang-switch a {
+  color: var(--teal); text-decoration: none; padding: 6px 10px; border: 1px solid var(--line);
+  border-radius: 999px; font-size: 14px;
+}
+.lang-switch a[aria-current="true"] { background: var(--teal); color: #fff; border-color: var(--teal); }
+
+.demo-notice {
+  margin: 0; padding: 10px 16px; background: var(--notice-bg); color: var(--notice-text);
+  font-size: 14px; text-align: center; overflow-wrap: anywhere;
+}
+
+.layout { max-width: 1200px; margin: 0 auto; padding: 16px; display: grid; gap: 16px; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 960px) {
+  .layout { grid-template-columns: minmax(300px, 380px) minmax(0, 1fr); align-items: start; }
+}
+
+.panel { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px; min-width: 0; }
+.panel h2 { font-size: 18px; margin: 0 0 12px; color: var(--teal); }
+.panel h2:not(:first-child) { margin-top: 20px; }
+.panel h3 { font-size: 15px; margin: 20px 0 8px; color: var(--teal); }
+
+.field { display: flex; flex-direction: column; gap: 4px; margin: 0 0 12px; border: 0; padding: 0; min-width: 0; }
+.field > span, .field legend { font-size: 14px; color: var(--label); padding: 0; }
+.row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 12px; }
+select, input[type="search"], input[type="url"] {
+  width: 100%; min-height: 44px; padding: 8px 10px; font: inherit; color: var(--text);
+  background: #fff; border: 1px solid #b9c8c4; border-radius: 8px;
+}
+select:focus, input:focus, button:focus, a:focus { outline: 3px solid rgba(11, 122, 112, 0.35); outline-offset: 1px; }
+
+.options { display: flex; flex-wrap: wrap; gap: 8px; }
+.options label {
+  display: flex; align-items: center; gap: 6px; min-height: 44px; padding: 6px 12px;
+  border: 1px solid #b9c8c4; border-radius: 8px; cursor: pointer;
+}
+.options input:checked + span { font-weight: 700; color: var(--teal); }
+.checks { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 4px 12px; margin-bottom: 8px; }
+.check, .checks label { display: flex; align-items: center; gap: 8px; min-height: 36px; font-size: 15px; }
+.check input, .checks input { width: 20px; height: 20px; flex: none; }
+
+button, .button {
+  min-height: 44px; padding: 8px 16px; font: inherit; font-weight: 600; border-radius: 8px; cursor: pointer;
+  border: 1px solid var(--teal); background: var(--teal); color: #fff; text-decoration: none;
+  display: inline-flex; align-items: center; justify-content: center;
+}
+button.secondary, .button.secondary { background: #fff; color: var(--teal); }
+button:disabled, .button[aria-disabled="true"] { opacity: 0.45; cursor: not-allowed; pointer-events: none; }
+
+.hint { margin: 0 0 12px; font-size: 13px; color: var(--label); overflow-wrap: anywhere; }
+.badge { margin: 0 0 12px; padding: 6px 10px; background: var(--notice-bg); color: var(--notice-text); border-radius: 8px; font-size: 14px; }
+
+.status { min-height: 1.5em; font-size: 14px; color: var(--label); }
+.error { background: var(--error-bg); color: var(--error-text); border-radius: 8px; padding: 10px 12px; margin: 8px 0; overflow-wrap: anywhere; }
+.error p { margin: 4px 0; }
+.error ul { margin: 4px 0 0; padding-left: 20px; font-size: 14px; }
+
+.preview {
+  margin: 8px 0 0; padding: 12px; background: repeating-conic-gradient(#e7eeec 0% 25%, #f6f9f8 0% 50%) 50% / 16px 16px;
+  border-radius: 8px; display: flex; flex-direction: column; align-items: center; gap: 8px;
+}
+.preview img { max-width: 100%; height: auto; background: #fff; box-shadow: 0 1px 4px rgba(0, 0, 0, 0.25); }
+.preview.stale img { opacity: 0.35; filter: grayscale(1); }
+.preview figcaption { font-size: 14px; color: var(--label); text-align: center; }
+
+.downloads { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.dl-label { font-size: 14px; color: var(--label); min-width: 72px; }
+
+.details { display: grid; grid-template-columns: minmax(0, 12em) minmax(0, 1fr); gap: 4px 12px; margin: 0; font-size: 14px; }
+.details dt { color: var(--label); }
+.details dd { margin: 0; overflow-wrap: anywhere; }
+.mono, .url { font-family: ui-monospace, Consolas, monospace; font-size: 13px; }
+.url { display: block; padding: 8px; background: #f3f7f6; border-radius: 6px; word-break: break-all; }
+.url-row { margin: 0; }
+.actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0 0; }
+
+.warnings { margin: 0; padding-left: 20px; font-size: 14px; }
+.warnings li.warn { background: var(--warn-bg); border-radius: 6px; padding: 2px 6px; margin-bottom: 4px; list-style-position: inside; }
+
+.qr-only { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+.qr-only img { width: 160px; max-width: 100%; height: auto; image-rendering: pixelated; border: 1px solid var(--line); }
+
+.site-footer { max-width: 1200px; margin: 0 auto; padding: 8px 16px 24px; font-size: 13px; color: var(--label); }
+
+/* --- C3-B batch mode --- */
+.mode-switch { margin-bottom: 4px; }
+.panel .mode-switch + h2 { margin-top: 8px; }
+.batch-count { margin: 8px 0 4px; font-weight: 600; }
+.error-text { margin: 0 0 8px; padding: 6px 10px; background: var(--error-bg); color: var(--error-text); border-radius: 8px; font-size: 14px; overflow-wrap: anywhere; }
+.batch-list {
+  display: flex; flex-direction: column; gap: 2px; max-height: 320px; overflow-y: auto;
+  border: 1px solid var(--line); border-radius: 8px; padding: 4px 8px; margin-bottom: 8px;
+}
+.batch-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; min-height: 40px; font-size: 15px; overflow-wrap: anywhere; }
+.batch-row input { width: 20px; height: 20px; flex: none; }
+.batch-row[hidden] { display: none; }
+.tag { font-size: 12px; padding: 1px 8px; border-radius: 999px; background: var(--notice-bg); color: var(--notice-text); }
+.batch-items { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 1200px) { .batch-items { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
+.batch-item { border: 1px solid var(--line); border-radius: 8px; padding: 8px; min-width: 0; display: flex; flex-direction: column; gap: 6px; }
+.batch-item-head { margin: 0; font-size: 14px; font-weight: 600; overflow-wrap: anywhere; }
+.batch-figure {
+  margin: 0; padding: 8px; background: repeating-conic-gradient(#e7eeec 0% 25%, #f6f9f8 0% 50%) 50% / 16px 16px;
+  border-radius: 6px; display: flex; justify-content: center;
+}
+.batch-figure img { max-width: 100%; max-height: 360px; width: auto; height: auto; object-fit: contain; background: #fff; box-shadow: 0 1px 4px rgba(0, 0, 0, 0.25); }
+
+/* --- C3-C print (static CSS only; no inline styles, CSP unchanged) ---
+   One named page per template, page size = label size, margin 0. The print image is the verified preview PNG
+   (pixels = mm x DPI / 25.4), drawn at exactly the label size in mm: no cropping, no extra scaling.
+   Only html[data-print="label"] (set by app.js after the server check) shows the label; any other print
+   (e.g. Ctrl+P) shows one line of text, never the UI or an unchecked / outdated label. */
+@page label-A { size: 60mm 40mm; margin: 0; }
+@page label-B { size: 100mm 80mm; margin: 0; }
+@page label-C { size: 50mm 100mm; margin: 0; }
+.print-area, .print-blocked { display: none; }
+
+@media print {
+  html, body { margin: 0; padding: 0; background: #fff; height: auto; overflow: visible; }
+  body > * { display: none !important; }
+  html:not([data-print="label"]) body > .print-blocked { display: block !important; margin: 0; color: #000; font-size: 12pt; }
+  html[data-print="label"] body > .print-area { display: block !important; margin: 0; padding: 0; }
+  .print-page { display: block; margin: 0; padding: 0; overflow: hidden; break-inside: avoid; break-after: page; }
+  .print-page:last-child { break-after: auto; }
+  .print-img { display: block; margin: 0; padding: 0; border: 0; max-width: none; max-height: none; }
+  .print-area[data-template="A"] .print-page { page: label-A; width: 60mm; height: 40mm; }
+  .print-area[data-template="A"] .print-img { width: 60mm; height: 40mm; }
+  .print-area[data-template="B"] .print-page { page: label-B; width: 100mm; height: 80mm; }
+  .print-area[data-template="B"] .print-img { width: 100mm; height: 80mm; }
+  .print-area[data-template="C"] .print-page { page: label-C; width: 50mm; height: 100mm; }
+  .print-area[data-template="C"] .print-img { width: 50mm; height: 100mm; }
+}
+
+@media (max-width: 480px) {
+  .row, .checks { grid-template-columns: minmax(0, 1fr); }
+  .details { grid-template-columns: minmax(0, 1fr); }
+  .details dd { margin-bottom: 6px; }
+}
