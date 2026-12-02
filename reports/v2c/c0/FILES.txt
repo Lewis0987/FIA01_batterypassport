@@ -1,0 +1,52 @@
+path	sha256	bytes	CRLF	LF	text	eol	git-ignored	flags
+requirements.txt	2ea8f2e30c7f6bf629397b1b0bb121aa3537337e18838a8d44ac267bb39418af	92	0	6	unspecified	unspecified	False	
+pytest.ini	10a97a28a2b0f6b04b4ec0601b528324173d97508f3cccabb442a63514699da8	99	0	4	set	lf	False	
+labelgen/__init__.py	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855	0	0	0	unspecified	unspecified	False	
+labelgen/app/__init__.py	f765c7f984dda2aa6ff81a9dc24393bb49dc0c564167ccfab7b68fa1f6c54940	99	0	1	unspecified	unspecified	False	
+labelgen/app/config.py	031b444ff85d861f45f798b2bbd3a716a23bc1fa4421e86edf8bf90263caaea0	3087	0	77	unspecified	unspecified	False	
+labelgen/app/data.py	db166b894c3bc1e5c1ff815e401d248ee8aacb1357a432b28d70493489f531e1	2329	0	58	unspecified	unspecified	False	
+labelgen/app/errors.py	89c0b20116a6b92df71d6e343cf98d4ec68d396322c2e4325dfce8a72ad1f3b0	2043	0	67	unspecified	unspecified	False	
+labelgen/app/fields.py	9503f52740dcb6acca46c77da0be8cc5a10bb044475e2ad29574a16800d635be	3825	0	89	unspecified	unspecified	False	
+labelgen/app/fonts.py	da32ce3d39a4624f49f1779f9b3ae7c150951a93fa87481a4cfd1a1f91bea029	6788	0	148	unspecified	unspecified	False	
+labelgen/app/geometry.py	63b786845c2d726a86115468cb1f7845733a89966716ed8bbb45d19c2026d99b	990	0	33	unspecified	unspecified	False	
+labelgen/app/i18n.py	0ed9867a769e60810f1c3966e85b9b33f869ffbd297ec3381cfff41d06d2feb3	1188	0	35	unspecified	unspecified	False	
+labelgen/app/layout.py	0373ac7db71b72f2498006872b935e39f512cc8df6448252de54b9eec6e97849	16693	0	363	unspecified	unspecified	False	
+labelgen/app/qr.py	1ac1ad7969fc110d8771aaa3a1f00113b99c982a05de4ee46804d46da3403d36	3598	0	99	unspecified	unspecified	False	
+labelgen/app/templates.py	92f9fc302d8bd894778f3af2c6e8b3b4286528fb1d9b8d3e94d7ca5f5e16924d	5719	0	141	unspecified	unspecified	False	
+labelgen/app/textfit.py	69bf3627424fe515ea70eccbc72892eb37128ac942d5cdf2555e0a7bb8c17907	3079	0	78	unspecified	unspecified	False	
+labelgen/app/units.py	2f21d0ff19e8ca8163e3e8a58f15a7dbebbae237e5f3ad96a3a6e9c7cb829b5e	783	0	31	unspecified	unspecified	False	
+labelgen/docs/DESIGN.md	8fd709e0b602ad0527b3c4e9dedb6e34e40fb19d7d09c5f319357274c3bea3b9	13146	0	204	unspecified	unspecified	False	
+labelgen/tests/__init__.py	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855	0	0	0	unspecified	unspecified	False	
+labelgen/tests/conftest.py	0e4e913380e61092e990ce5dad6d7f27b1d959682360faef2c4908423c4e738d	1476	0	47	unspecified	unspecified	False	
+labelgen/tests/test_config_units.py	b4a205f1dfa548f9b3af45229e067162129dff06a5510d7d718b15ac8c7faf3c	3439	0	81	unspecified	unspecified	False	
+labelgen/tests/test_data_fields.py	c5f1bf92ab1ae4271de717787f4e567af50103edf6c02a5c34ad2171d437421e	6424	0	149	unspecified	unspecified	False	
+labelgen/tests/test_fonts_text.py	bbd146f8916962eb5988deec4852d8fe3bc68e5468d832edcdddc648c0416f40	3984	0	91	unspecified	unspecified	False	
+labelgen/tests/test_isolation.py	d250872fe3f1431681925d9d13f21909fd14f19ce7599a5e0ebb9acd74a0a549	1937	0	53	unspecified	unspecified	False	
+labelgen/tests/test_layout_b.py	bc7c5ae8c9ef9108d0c39d6b285fe51a33e2c743a0cf9955722553df39133742	9619	0	200	unspecified	unspecified	False	
+labelgen/tests/test_qr_core.py	fda750d15d822d81818d0f9dd6c61ea0b400e8a86b1b1804225c6ddbda698fb9	4745	0	111	unspecified	unspecified	False	
+reports/v2c/c0/C0_REPORT.md	6ac91ecd37dd16cf54233d5a577360f1e8c835820f7109d35671057a5a321b0a	8133	0	122	unspecified	unspecified	False	email-like:pas…,use… secret-word
+reports/v2c/c0/layout_b_coordinates.txt	551328865fbe6ddc67446992e41191b5ded2bbc2c6de5a73483efa1b710801f1	34073	0	300	unspecified	unspecified	False	
+reports/v2c/c0/regression/pytest_all.raw.bin	350097b7012feb62c8f409e29186380d0f059cdc5adb8a21e3dc9f60571a602b	97108	1184	1184	unset	unspecified	False	email-like:pas…,use… secret-word
+reports/v2c/c0/regression/pytest_all.txt	84c3d28c3aec906749051246160dc55bb2b0566cf90595c430ce3896413097ca	95924	0	1184	unspecified	unspecified	False	email-like:pas…,use… secret-word
+reports/v2c/c0/regression/pytest_labelgen.raw.bin	74d5706b2b42b259d3913d69d401034c53a5ef0324565d79799a5c97d4aa8817	16359	195	195	unset	unspecified	False	
+reports/v2c/c0/regression/pytest_labelgen.txt	f62c61ac6a2416f8900b215e40972cac0d460fdb3352e2901ea213f7d8b49559	16164	0	195	unspecified	unspecified	False	
+reports/v2c/c0/regression/pytest_v1.raw.bin	9732ce974d851348ea683a5920a54719417efd709f20ea914d0af8f12bdb1850	26168	323	323	unset	unspecified	False	email-like:pas…,use… secret-word
+reports/v2c/c0/regression/pytest_v1.txt	a583fb7193d955a6dfe31999ba8c59a22ef281714cb00ce2e14aa7532f75ccd6	25845	0	323	unspecified	unspecified	False	email-like:pas…,use… secret-word
+reports/v2c/c0/regression/pytest_v2.raw.bin	5262d977d315cb7f4844370391ee2269ef2b4432b437e4bcf6a958e99b708fdf	55945	693	693	unset	unspecified	False	email-like:pas…,use… secret-word
+reports/v2c/c0/regression/pytest_v2.txt	499ae0a9c2e415d61ff84ff9fa4882ba5a16d13fa46c3fda9a5a00de3c5266d9	55252	0	693	unspecified	unspecified	False	email-like:pas…,use… secret-word
+reports/v2c/c0/regression/regression_recheck.txt	4749504171b66e897f6229a3ef1db7b8a076c7e4b018cdd46fd84a7e85d4415c	538	0	4	unspecified	unspecified	False	
+reports/v2c/c0/regression/regression_summary.txt	d8e29cd640ea864d5d1a4904d735505b4fe4cf909141e6c452842ea839f002d2	1061	0	13	unspecified	unspecified	False	
+reports/v2c/c0/requirements/pip_check.raw.bin	672aec65a45bed50e70229c70934a7eebf0462595c459b83023027645d57cccf	31	1	1	unset	unspecified	False	
+reports/v2c/c0/requirements/pip_dryrun_dev.raw.bin	482ef3b33b9bf26c3600e220be01edd858038ec8ef17d11b21f61d8a873d91bd	1232	9	9	unset	unspecified	False	
+reports/v2c/c0/requirements/pip_dryrun_runtime.raw.bin	89d572b9c1497a515012906ea6a6b770a5c5aff9374748d96ced1fe7ff865e93	727	6	6	unset	unspecified	False	
+reports/v2c/c0/state_after.json	85bdf3c4670c3a864907be82817cfc438db273b7deae5d85a5f90879c871402c	327683	0	2416	unspecified	unspecified	False	
+reports/v2c/c0/state_before.json	b6b7f6bfddca283c5821d588a076669ec8bd96cc550701ced35464f82a7e395e	325765	0	2370	unspecified	unspecified	False	
+reports/v2c/c0/state_compare.txt	f1384a1d1d0aca190979e38b90aca4989c8fc101ad32645a97be320c3e190a6e	2139	0	11	unspecified	unspecified	False	
+reports/v2c/c0/tools/c0_files.py	d9a36f4407ee5c38e6fc489819ed3f8467422490bc2a9e097de9ef82a5dcd1cb	3192	0	63	unspecified	unspecified	False	secret-word
+reports/v2c/c0/tools/c0_layout_dump.py	ea8e072d6f0a1eeecb1f3b00db8c1e8157c606a5947bd72a94ea398dddea3398	4263	0	76	unspecified	unspecified	False	
+reports/v2c/c0/tools/c0_pytest.py	6a622e04ec3e82637b899e8512058a1f3b8257475197de95efbef45497f7f252	3197	0	65	unspecified	unspecified	False	
+reports/v2c/c0/tools/c0_regression_recheck.py	10ca410e2fa4526ad59c2b758fc9f79e1a5d86370ed92349534a42c5b6b807af	1491	0	29	unspecified	unspecified	False	
+reports/v2c/c0/tools/c0_state.py	b79b4079c6c55087a08b61ff1ec66cc89edc3dd90fca6bfed3c6eb54da585ca7	3153	0	80	unspecified	unspecified	False	
+
+labelgen __pycache__ dirs: 3; ignored by .gitignore: True
+files: 48; text files with CRLF: 0; .bin files: 7; git-ignored: 0

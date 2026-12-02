@@ -1,0 +1,90 @@
+path	git_status	bytes	sha256	handling	local_info_lines
+reports/v2c/c0/C0_REPORT.md	untracked	8133	6ac91ecd37dd16cf54233d5a577360f1e8c835820f7109d35671057a5a321b0a	as is	0
+reports/v2c/c0/FILES.txt	untracked	7066	d5261e5f89168e7f240a2f5ce22fc7a1be6b6d954569af44caa2246bc9a1c0a6	as is (index)	0
+reports/v2c/c0/SHA256SUMS.txt	untracked	2200	83288da2ee06860fda12f38c6f2ee72bbc8b65a653e1a9bc1cc3c1d110dfe569	as is (index)	0
+reports/v2c/c1ac/C1AC_REPORT.md	untracked	9065	161be762b33bf228b21ddee8bce177c8216d91f48bd6b2cb46b36aade3a66dc7	as is	0
+reports/v2c/c1ac/FILES.txt	untracked	60183	d73b6f9c0f708019cf6c9f0548de2b346e498436530114d265c77c4b71d703c8	as is (index)	0
+reports/v2c/c1ac/SHA256SUMS.txt	untracked	20391	0a171132d628ac3ba994b9b8d870cffaca35f1a2d643793b2b00e77ebc8a324e	as is (index)	0
+reports/v2c/c1ac/comparison/ABC_FIA01_9875513-04158_en_300dpi.png	untracked	91869	51c994e1d07a2f5ad57c9d1bebeee90355ce9bace3f22168712d35579b760b3f	as is (representative sample, reviewed)	0
+reports/v2c/c1ac/comparison/ABC_FIA01_9875513-04158_zh-TW_300dpi.png	untracked	97980	c9f78325e260950ad3c63d30575c8213a3d2d9e963699aea66883916afa8bb21	as is (representative sample, reviewed)	0
+reports/v2c/c1ac/comparison/ABC_FIA01_9875513-04160_en_300dpi.png	untracked	59543	3564b79be587c0da69d6cea37b6bfb5c97cb51507c950611c5de5b793dc8f72b	as is (representative sample, reviewed)	0
+reports/v2c/c1ac/comparison/ABC_FIA01_9875513-04162_zh-TW_300dpi.png	untracked	104820	19f449c1a563d261ea2607a8ef3c22c5046be9768b12ada3e263c77328e7d126	as is (representative sample, reviewed)	0
+reports/v2c/c1b/C1B_REPORT.md	untracked	12118	e78bbee7d8aa06533489bc373903a05a21ec42fa57c6fb15f5f47f26c003c401	as is	0
+reports/v2c/c1b/FILES.txt	untracked	19835	696a7a70292b1da941a003208920c771647b0625d77ced8ff56adff11348828c	as is (index)	0
+reports/v2c/c1b/SHA256SUMS.txt	untracked	7762	c17aa7c67a6b3d01ba1814fc8d9f568e5b11cfaa35697ed2079414f6c438d03f	as is (index)	0
+reports/v2c/c1b_optimization/FILES.txt	untracked	29138	24993c5857717bc9b5da5bd5f2530cf31fb5b31059f2653f51223a28531566d7	as is (index)	0
+reports/v2c/c1b_optimization/ORIGINAL_SAMPLES_SHA256.txt	untracked	5163	6721ca5586fef4205b52904d6522e29d26a23455080ed00843229ed7358992c4	as is (index)	0
+reports/v2c/c1b_optimization/SHA256SUMS.txt	untracked	5180	603255a854701bfb13feb1640fc396f10f12f7c638ba047dfc3d1911be53499a	as is (index)	0
+reports/v2c/c2/FILES.txt	untracked	65353	6ef8ae935054720da405680855c18fa6e1069092c4636f40d05536ab5feddfe9	as is (index)	0
+reports/v2c/c2/SHA256SUMS.txt	untracked	2119	12eab96a17fccea71c3d45e7b980dc181f1235fb39ee7d4e2dbab5d84eda5eca	as is (index)	0
+reports/v2c/c2_runtime/FILES.txt	untracked	41995	4899b8ea1b18719bfbc6403303e36600101658fd3ed6dcaf2c4c365ebad30a8d	as is (index)	0
+reports/v2c/c2_runtime/SHA256SUMS.txt	untracked	40474	6fc32d8741f02b8d8a28378c9845fed77eb2609b72a861586bffcaa85626ba16	as is (index)	0
+reports/v2c/c2_runtime/downloads_SHA256.txt	untracked	7498	5839128cb98c5f1753ba54813c129892f2b31b5a5ba101d9c5e471085843ea24	as is (index)	0
+reports/v2c/c2_runtime_fix/FILES.txt	untracked	40572	0294c56abf512594f96efb80b0157fff63681396d04f575c19b8b6978dba5b75	as is (index)	0
+reports/v2c/c2_runtime_fix/PLAN_files_and_impact.md	untracked	3862	1308da468a0983a2142b848c8e42c119d12b5ef9194cecafa9921ac45b8e9ccc	as is	0
+reports/v2c/c2_runtime_fix/SHA256SUMS.txt	untracked	39044	63519bf11300bc932bb539db1c3620d3b297fcfd50d2c149a152d7c004988e8a	as is (index)	0
+reports/v2c/c2_runtime_fix/downloads_SHA256.txt	untracked	6732	c9deb94e72086665ea97edfb9cd838a034fcb7d1d160438250d99fb9c0941924	as is (index)	0
+reports/v2c/c3_runtime/FILES.txt	untracked	116598	21271d11d726557851d2497c0985c1df8cbfb3b335390263875bead714e3108a	as is (index)	0
+reports/v2c/c3_runtime/SHA256SUMS.txt	untracked	112323	7dd17e5d7fc9a3a309227c074e8e7a81c42fea869cddb374511701d7e1208d93	as is (index)	0
+reports/v2c/c3_runtime/consistency/downloads_SHA256.txt	untracked	9754	93930dccac7a9206f3ec9611f559a6c408f53607637513361e2793b8e120a0bb	as is (index)	0
+reports/v2c/c3_runtime_fix/C3_RUNTIME_FIX_REPORT.md	untracked	13754	e7fe4c24418d4be134d8ed981a5f714837a7064cb1c43d5b337cdc718dc4263c	as is	0
+reports/v2c/c3_runtime_fix/FILES.txt	untracked	70961	6f44541b8aecd199c70b743396086ae00f2f243acb8a369450c1cd3dbccac1f4	as is (index)	0
+reports/v2c/c3_runtime_fix/PLAN_files_and_impact.md	untracked	1893	b2e8ac26090c65a527c67efb299c293168ab282465ce91be753a583818fbe734	as is	0
+reports/v2c/c3_runtime_fix/SHA256SUMS.txt	untracked	68324	6de93a04a4e3ecc4b8825cf3ec3b3ce16f44b72b6cea865f88cd9a82a852fcbc	as is (index)	0
+reports/v2c/c3a/C3A_REPORT.md	untracked	9741	428d5a178fe7655539138e3c1451cc462d82bd5c2e0d4a2641c97ba07bd013ac	as is	0
+reports/v2c/c3a/FILES.txt	untracked	3585	a1c6518ca63b13ee129fb7e58e22563d1d774ec8f9964709d132acd9d26d4923	as is (index)	0
+reports/v2c/c3a/PLAN_files_and_impact.md	untracked	2632	424ff93b7a6f784cfb0341dc27a921d71d55beeb868b9f6f146b91ba90537734	as is	0
+reports/v2c/c3a/SHA256SUMS.txt	untracked	3475	9cfe8e6c394d220c55673bc2468be1836993f8871e5e1ed6c6ef5014392ae79e	as is (index)	0
+reports/v2c/c3a/samples/labels_A_en_203dpi_5items.pdf	untracked	41379	aec0f65937405a96b4949b6bdda27087544f624e2472e7d6c678330b653c4835	as is (representative sample, reviewed)	0
+reports/v2c/c3a/samples/labels_A_en_203dpi_5items_c3dcf2a4.zip	untracked	142250	e9f50e4e97c9323e70319cfbcf2388d07cbfcd561eac4b89ec41d82879d008a9	as is (representative sample, reviewed)	0
+reports/v2c/c3a/samples/labels_B_en_300dpi_5items.pdf	untracked	139936	5462ee7af70e00bcd1cd763861008dd7263ac623e18019e60001435922c0d818	as is (representative sample, reviewed)	0
+reports/v2c/c3a/samples/labels_B_en_300dpi_5items_c3dcf2a4.zip	untracked	454296	0c75c404d059ab15b16b04ea7d350f03dd8847de0b12d23051071f907f05fbb7	as is (representative sample, reviewed)	0
+reports/v2c/c3a/samples/labels_C_zh-TW_600dpi_5items.pdf	untracked	241309	0f8a46ecd793a9f1f79f3170bbda19a9a88cf09250fa4e35c6ccc0bf2d540a2c	as is (representative sample, reviewed)	0
+reports/v2c/c3a/samples/labels_C_zh-TW_600dpi_5items_c3dcf2a4.zip	untracked	782868	44c6ac5c6633c3ca34f66dfc65bdb3dc0d35a3c081fabd151145d2f7797ad2f9	as is (representative sample, reviewed)	0
+reports/v2c/c3b/C3B_REPORT.md	untracked	10083	8b0f3926840655d52a1473b8baa0eb65fb853af2fadadb11ab3d40a67b4e0b3d	as is	0
+reports/v2c/c3b/FILES.txt	untracked	7082	a85a2bc143139c7202d2808411449d5a4cb31ddde2299c2ed62ca6d55080de26	as is (index)	0
+reports/v2c/c3b/PLAN_files_and_impact.md	untracked	4308	b9d32fc441de80e16db0ae9288b487dd300dfb61fd21bb5e41147394c00f5a45	as is	0
+reports/v2c/c3b/SHA256SUMS.txt	untracked	6845	805c876e8c66d915100980fafe77cad07514c225d48118240db0852faf29d458	as is (index)	0
+reports/v2c/c3b/fix_f1_unclosed_zipfile/FIX_REPORT.md	untracked	7057	f8e973ea379d390eb848100d1a7ffe46e70f91d9a32918c43f59a12fd795d8c5	as is	0
+reports/v2c/c3b/issue_f1_unclosed_zipfile/ISSUE.md	untracked	3197	f7b1ce26205e40fff4fbb27f2622b1a1e855c47b5cb2a4b4b65b70a24046c765	as is	0
+reports/v2c/c3c/C3C_REPORT.md	untracked	17615	655af026597244ad3200d05ad999f79f99e1b568153afdf9dc09a553c558098c	as is	0
+reports/v2c/c3c/FILES.txt	untracked	4372	7c5131a9e8a8fdd575614ff15a28e831d9e18c6ce8db740156019da3b85cfe1e	as is (index)	0
+reports/v2c/c3c/PLAN_files_and_impact.md	untracked	5864	513a47bd7b81c10adea47eb79299b4deb19591168ac342bdcda49b246f3c0d1e	as is	0
+reports/v2c/c3c/SHA256SUMS.txt	untracked	4227	2ba135e229ccedf8067865d3c081797f594a1687dd1b9ada96801c3f9fbb21e7	as is (index)	0
+reports/v2c/c4/FILES.txt	untracked	12922	bf1b4418c47a78ee113eb72c1860fa8bce0dd425a2e408d115eaf29f27bfdcad	as is (index)	0
+reports/v2c/c4/SHA256SUMS.txt	untracked	27134	9c954621eab6f59a8eb248dd8f14f15178ffde73bafb3c35a2c37a4236a6a5b8	as is (index)	0
+reports/v2c/c4/docs_consistency.md	untracked	10188	4cc6f114852361160f9830fdc5adb2366478fdc5aaafce4ff8efb7eff634083e	as is	0
+reports/v2c/c4/outputs/REGENERATED_SHA256.txt	untracked	19836	3b9553fd8340d14ab1ffb9a1730dc11c6e6d062d0d4b52c5495559bd8c362d43	as is (index)	0
+reports/v2c/c5/FILES.txt	untracked	45648	fb7ba6aa1642fa5f05af2f4a0a4f3b5e9491a6abbead5bebd78463b9dfd8e487	as is (index)	0
+reports/v2c/c5/SHA256SUMS.txt	untracked	88618	30473d4a88a293ada58b54978ef62ba84538ed2791800591d35118dee0c4ae49	as is (index)	0
+reports/v2c/c5/downloads_SHA256.txt	untracked	28726	1311f1d60c9940d8d0467d99d083edb7be02a6346a28c7c5f6579884e75990ca	as is (index)	0
+reports/v2c/c6a/DOC_TRACKING.md	untracked	10446	698fcd9e09a294acb4feff9a5baca5707733ff9e022e556ba6c00f87c79c3ec8	as is	0
+reports/v2c/c6a/FILES.txt	untracked	715	ed3cba121bfd690f1da8a91bdb48d96561a6c9b185436acc0e4b03abf9d14016	as is (index)	0
+reports/v2c/c6a/KNOWN_LIMITATIONS.md	untracked	2031	e35166b5032846b165fad19b16627553ab9caa1ab19bdcd4ae169a1156a61d09	as is	0
+reports/v2c/c6a/SHA256SUMS.txt	untracked	2186	963c10fce35e434fbee9c763b28535f7ac060cc9912d2ef55677e8d5225c197e	as is (index)	0
+reports/v2c/c6a/before_SHA256.txt	untracked	739	44cc8e1e269ebf63300b1b6f48347da09aeab12c5f2c33863dad4122ab6b342c	as is (index)	0
+reports/v2c/c6b/FILES.txt	untracked	588	85a3fc5aeab084dc0b3c2011939d52791780ba5207786ebfd08cc1bb01603ad0	as is (index)	0
+reports/v2c/c6b/SHA256SUMS.txt	untracked	1868	d9f51a504a210d7bd0e48a115c85925130b76ff438c5733404af08c069815a17	as is (index)	0
+reports/v2c/c6c1/C6C1_PREP_REPORT.md	C6-C1 (written after these lists)	see c6c1/SHA256SUMS.txt	see c6c1/SHA256SUMS.txt	C6-C1 commit-scope summary (no local info)	0
+reports/v2c/c6c1/FILES.txt	C6-C1 (written after these lists)	see c6c1/SHA256SUMS.txt	see c6c1/SHA256SUMS.txt	C6-C1 commit-scope summary (no local info)	0
+reports/v2c/c6c1/SHA256SUMS.txt	C6-C1 (written after these lists)	see c6c1/SHA256SUMS.txt	see c6c1/SHA256SUMS.txt	C6-C1 commit-scope summary (no local info)	0
+reports/v2c/c6c1/plan/commit_A.tsv	C6-C1 (written after these lists)	see c6c1/SHA256SUMS.txt	see c6c1/SHA256SUMS.txt	C6-C1 commit-scope summary (no local info)	0
+reports/v2c/c6c1/plan/commit_B.tsv	C6-C1 (written after these lists)	see c6c1/SHA256SUMS.txt	see c6c1/SHA256SUMS.txt	C6-C1 commit-scope summary (no local info)	0
+reports/v2c/c6c1/plan/commit_C.tsv	C6-C1 (written after these lists)	see c6c1/SHA256SUMS.txt	see c6c1/SHA256SUMS.txt	C6-C1 commit-scope summary (no local info)	0
+reports/v2c/EVIDENCE_INDEX.md	planned (C6-C2)	TBD	TBD (own sha256 when created)	evidence index: what is in Git, what is only in the external backup (ZIP name, sha256, location)	0
+reports/v2c/c6c2/deidentified/SHA256SUMS.txt	planned (C6-C2)	TBD	TBD (own sha256 when created)	own SHA256 of the de-identified copies (not the originals' hashes)	0
+reports/v2c/c6c2/C6C2_BACKUP_FREEZE_REPORT.md	planned (C6-C2)	TBD	TBD (own sha256 when created)	backup + restore verification summary, freeze of the commit content	0
+reports/v2c/c6c2/SHA256SUMS.txt	planned (C6-C2)	TBD	TBD (own sha256 when created)	C6-C2 evidence index	0
+reports/v2c/c6c3/V2C_DEMO_CLOSURE_REPORT.md	planned (C6-C3)	TBD	TBD (own sha256 when created)	final closure report (commits, post-commit clean-clone regression)	0
+reports/v2c/c6c3/SHA256SUMS.txt	planned (C6-C3)	TBD	TBD (own sha256 when created)	C6-C3 evidence index	0
+reports/v2c/c6c2/deidentified/c1b_optimization/C1B_PDF_OPTIMIZATION_REPORT.md	planned (C6-C2)	TBD	TBD (own sha256)	de-identified copy of reports/v2c/c1b_optimization/C1B_PDF_OPTIMIZATION_REPORT.md (original NOT committed, kept in place + external)	0
+reports/v2c/c6c2/deidentified/c2/C2_REPORT.md	planned (C6-C2)	TBD	TBD (own sha256)	de-identified copy of reports/v2c/c2/C2_REPORT.md (original NOT committed, kept in place + external)	0
+reports/v2c/c6c2/deidentified/c2_runtime/C2_RUNTIME_REPORT.md	planned (C6-C2)	TBD	TBD (own sha256)	de-identified copy of reports/v2c/c2_runtime/C2_RUNTIME_REPORT.md (original NOT committed, kept in place + external)	0
+reports/v2c/c6c2/deidentified/c2_runtime_fix/C2_FIX_REPORT.md	planned (C6-C2)	TBD	TBD (own sha256)	de-identified copy of reports/v2c/c2_runtime_fix/C2_FIX_REPORT.md (original NOT committed, kept in place + external)	0
+reports/v2c/c6c2/deidentified/c3_runtime/C3_RUNTIME_REPORT.md	planned (C6-C2)	TBD	TBD (own sha256)	de-identified copy of reports/v2c/c3_runtime/C3_RUNTIME_REPORT.md (original NOT committed, kept in place + external)	0
+reports/v2c/c6c2/deidentified/c4/C4_FINAL_REGRESSION_REPORT.md	planned (C6-C2)	TBD	TBD (own sha256)	de-identified copy of reports/v2c/c4/C4_FINAL_REGRESSION_REPORT.md (original NOT committed, kept in place + external)	0
+reports/v2c/c6c2/deidentified/c5/C5_INTEGRATION_REPORT.md	planned (C6-C2)	TBD	TBD (own sha256)	de-identified copy of reports/v2c/c5/C5_INTEGRATION_REPORT.md (original NOT committed, kept in place + external)	0
+reports/v2c/c6c2/deidentified/c6a/C6A_DOCUMENTATION_REPORT.md	planned (C6-C2)	TBD	TBD (own sha256)	de-identified copy of reports/v2c/c6a/C6A_DOCUMENTATION_REPORT.md (original NOT committed, kept in place + external)	0
+reports/v2c/c6c2/deidentified/c6b/C6B_GIT_SCOPE_REPORT.md	planned (C6-C2)	TBD	TBD (own sha256)	de-identified copy of reports/v2c/c6b/C6B_GIT_SCOPE_REPORT.md (original NOT committed, kept in place + external)	0
+reports/v2c/c6c2/deidentified/c6b/COMMIT_GROUPS.md	planned (C6-C2)	TBD	TBD (own sha256)	de-identified copy of reports/v2c/c6b/COMMIT_GROUPS.md (original NOT committed, kept in place + external)	0
+reports/v2c/c6c2/deidentified/c6b/EXTERNAL_BACKUP_PLAN.md	planned (C6-C2)	TBD	TBD (own sha256)	de-identified copy of reports/v2c/c6b/EXTERNAL_BACKUP_PLAN.md (original NOT committed, kept in place + external)	0

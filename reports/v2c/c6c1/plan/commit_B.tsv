@@ -1,0 +1,8 @@
+path	git_status	bytes	sha256	handling	local_info_lines
+README.md	tracked-modified	25592	18e735c7859f0d3a447d50cf2f6aa01bc243ad1a88137973f94e5199b266415b	PROPOSED exact edit (see deid_plan_detail.tsv); needs approval	1
+labelgen/docs/BATCH.md	untracked	14946	45d685e3a362f999909d66c71b4434e2ba4cb0533735a12535c1914be446ea0f	as is	0
+labelgen/docs/DESIGN.md	untracked	17196	d688f1ac1abf2c32c748cb54dba8d652ea807959ed4cd48ec5f76049ba1d3214	as is	0
+labelgen/docs/PRINT.md	untracked	10175	22adce476eab2f06ad710ca3fd571fc949afe3bcc356cb0886c9ff96e39dd268	PROPOSED exact edit (see deid_plan_detail.tsv); needs approval	1
+labelgen/docs/RENDERING.md	untracked	10757	a7f6dbec576efa90e1622cf7f62326061bd25695e2d7353007f856d124d5866e	as is	0
+labelgen/docs/TEMPLATES_AC.md	untracked	4701	e6660596a1e40b31f5259c6de52d260dfd5e467c836e905359e134cb4d94d03d	as is	0
+labelgen/docs/WEB.md	untracked	23932	ee0a572b4e8bf054a930d3e53a45e55b03ef5fa8bdcebf29e7298957b25e5a2f	as is	0

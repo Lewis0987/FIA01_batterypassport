@@ -1,0 +1,11 @@
+14964	C6C2_PRE_ANALYSIS_REPORT.md
+1141	clean_probe/probe_summary.txt
+171451	clean_probe/pytest_full_probe.raw.bin
+2260	integrity_after.txt
+2259	integrity_before.txt
+3119	proposed_test_isolation.diff
+634546	state_after.json
+634143	state_before.json
+3153	tools/c0_state.py
+3283	tools/c6c2pre_clean_probe.py
+5947	tools/c6c2pre_state.py

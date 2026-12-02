@@ -1,0 +1,408 @@
+path	sha256	bytes	CRLF	LF	text	eol	git-ignored	flags
+requirements.txt	2ea8f2e30c7f6bf629397b1b0bb121aa3537337e18838a8d44ac267bb39418af	92	0	6	set	lf	False	
+pytest.ini	10a97a28a2b0f6b04b4ec0601b528324173d97508f3cccabb442a63514699da8	99	0	4	set	lf	False	
+.gitattributes	044e837ca7e31ffcb08d6a12b07c9fecf3bcb98aab109e50d800d23075a36aca	802	0	30	set	lf	False	
+labelgen/__init__.py	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855	0	0	0	auto	lf	False	
+labelgen/app/__init__.py	f765c7f984dda2aa6ff81a9dc24393bb49dc0c564167ccfab7b68fa1f6c54940	99	0	1	auto	lf	False	
+labelgen/app/config.py	031b444ff85d861f45f798b2bbd3a716a23bc1fa4421e86edf8bf90263caaea0	3087	0	77	auto	lf	False	
+labelgen/app/data.py	db166b894c3bc1e5c1ff815e401d248ee8aacb1357a432b28d70493489f531e1	2329	0	58	auto	lf	False	
+labelgen/app/errors.py	89c0b20116a6b92df71d6e343cf98d4ec68d396322c2e4325dfce8a72ad1f3b0	2043	0	67	auto	lf	False	
+labelgen/app/fields.py	27775a393988ef356ddcbc563eca3aebf719344ff8f0ff9ced8cbc259c0c3044	4496	0	97	auto	lf	False	
+labelgen/app/fonts.py	da32ce3d39a4624f49f1779f9b3ae7c150951a93fa87481a4cfd1a1f91bea029	6788	0	148	auto	lf	False	
+labelgen/app/geometry.py	63b786845c2d726a86115468cb1f7845733a89966716ed8bbb45d19c2026d99b	990	0	33	auto	lf	False	
+labelgen/app/i18n.py	0ed9867a769e60810f1c3966e85b9b33f869ffbd297ec3381cfff41d06d2feb3	1188	0	35	auto	lf	False	
+labelgen/app/layout.py	6c2d7e60079b03b41b32b524395a5a207e4a618dc643af77b885da4c847e4ab0	16987	0	367	auto	lf	False	
+labelgen/app/qr.py	1ac1ad7969fc110d8771aaa3a1f00113b99c982a05de4ee46804d46da3403d36	3598	0	99	auto	lf	False	
+labelgen/app/render.py	64568e56c8b93682144a301461492c25f67719ac7f40e5d1bdeed457e1ca7ed1	1585	0	37	auto	lf	False	
+labelgen/app/render_common.py	b2da5eca727ea442cc353b3662c59b86823592771477e08dfd1d7188fd5daea3	5445	0	118	auto	lf	False	
+labelgen/app/render_pdf.py	d2f1e62aa6ea020a4342445f8eaa3201cab48e6f9bf90bcf9fdb02ae1b4549f0	3472	0	71	auto	lf	False	
+labelgen/app/render_png.py	46b8a03d05bc3e453b349a2b712b957f05804aa44a88b5a48ff83af3488daa19	555	0	18	auto	lf	False	
+labelgen/app/render_svg.py	6b9ab1b65ef3f803a577cfef919caa06f46cd31e057166529d09973848632c14	3234	0	70	auto	lf	False	
+labelgen/app/templates.py	9c681cbcec1356e847bd8a0c76a33b4fb5a19a80282102e16df19e81c88179b2	9517	0	225	auto	lf	False	
+labelgen/app/textfit.py	69bf3627424fe515ea70eccbc72892eb37128ac942d5cdf2555e0a7bb8c17907	3079	0	78	auto	lf	False	
+labelgen/app/units.py	2f21d0ff19e8ca8163e3e8a58f15a7dbebbae237e5f3ad96a3a6e9c7cb829b5e	783	0	31	auto	lf	False	
+labelgen/docs/DESIGN.md	32b8988114a3e94fdf3289697edd41a05ca0304f2fd6c7141bc248b63e4168fb	13415	0	205	auto	lf	False	
+labelgen/docs/RENDERING.md	ce24fa7475d70038eac9232d256dede208aa0d21c0f5713ebbaad5607416fda5	7641	0	104	auto	lf	False	
+labelgen/docs/TEMPLATES_AC.md	95deb21d91fc031ddf13f572f1f056d5b342fc9f8eaa99dcd298d26f99309e57	4354	0	72	auto	lf	False	
+labelgen/docs/WEB.md	e4c6b57b29d4e69cfa79e544bdd90bfc4ff2eeca0d733f0d208c635b4ca3b993	8099	0	144	auto	lf	False	secret-word
+labelgen/tests/__init__.py	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855	0	0	0	auto	lf	False	
+labelgen/tests/conftest.py	0e4e913380e61092e990ce5dad6d7f27b1d959682360faef2c4908423c4e738d	1476	0	47	auto	lf	False	
+labelgen/tests/output_check.py	6e70bdf591e7558018fa1e3fa4e1cac160b37e90e314b67afc914c9d9d0c6982	6982	0	158	auto	lf	False	
+labelgen/tests/test_config_units.py	b4a205f1dfa548f9b3af45229e067162129dff06a5510d7d718b15ac8c7faf3c	3439	0	81	auto	lf	False	
+labelgen/tests/test_data_fields.py	c5f1bf92ab1ae4271de717787f4e567af50103edf6c02a5c34ad2171d437421e	6424	0	149	auto	lf	False	
+labelgen/tests/test_fonts_text.py	bbd146f8916962eb5988deec4852d8fe3bc68e5468d832edcdddc648c0416f40	3984	0	91	auto	lf	False	
+labelgen/tests/test_isolation.py	d250872fe3f1431681925d9d13f21909fd14f19ce7599a5e0ebb9acd74a0a549	1937	0	53	auto	lf	False	
+labelgen/tests/test_layout_b.py	bc7c5ae8c9ef9108d0c39d6b285fe51a33e2c743a0cf9955722553df39133742	9619	0	200	auto	lf	False	
+labelgen/tests/test_qr_core.py	fda750d15d822d81818d0f9dd6c61ea0b400e8a86b1b1804225c6ddbda698fb9	4745	0	111	auto	lf	False	
+labelgen/tests/test_render_b.py	0a6d72f2de7d16d1c592ecad95928be0ab384b938c9e5cb4d9c956e698757022	13404	0	262	auto	lf	False	
+labelgen/tests/test_render_pdf_flate.py	bead9e520cf65d4f49b641053d4c60e3e72da229d9a83dcd7e09d4b5a5486a34	5021	0	106	auto	lf	False	
+labelgen/tests/test_templates_ac.py	3e2affe25fada0b057d55d04e69d7b9950e624ccaa5349dbef0f9df3d6b9109d	11449	0	225	auto	lf	False	
+labelgen/tests/test_web_c2.py	37beeb0aadc0e9b215510105a5f913d0a38a09567a42c45522417528b44975ae	22016	0	429	auto	lf	False	secret-word
+labelgen/web/__init__.py	27b4b7a66803bc3a2d6676eea3341dba1fc6344c508941d352663fb2747ad4c4	86	0	1	auto	lf	False	
+labelgen/web/__main__.py	99f9f17933374e78af985853db94eccd9c0dc5cfb93d14cecdc3c3f405681aa1	477	0	18	auto	lf	False	
+labelgen/web/app.py	3b18e081dfef71b5108f3b5c33c700f558aa05f201105f36a0bb2e2dd0d7258d	9165	0	198	auto	lf	False	
+labelgen/web/i18n.py	30345e361fbc3edcd1b0317723274eafc1d124946435dcb21be7b8ca5170918d	8533	0	116	auto	lf	False	
+labelgen/web/models.py	70d06f03bb7d70c707d4c9e409a001b3afefaf2518331ac33c1405d3e112a2e9	1292	0	36	auto	lf	False	secret-word
+labelgen/web/service.py	abebc20839f2fb84d70df4b500f8972e93c84455201c948d5b5e68f83c99decb	7948	0	159	auto	lf	False	secret-word
+labelgen/web/static/app.css	43d1a3eee54f1a2526925d0d76a1a47a80d5ce3c168f43286f8a9b478de89a8e	6323	0	128	auto	lf	False	
+labelgen/web/static/app.js	8bfde2ecab27179285a01176788b541bc9ee56cfb131c47639b27710463783fd	11557	0	270	auto	lf	False	secret-word
+labelgen/web/templates/index.html	66bd3e5c1a99d1d4f0e7e175166e73c25dfc0c2ff2f694283cbd2aac6b9503c9	5633	0	143	auto	lf	False	
+reports/v2c/c0/C0_REPORT.md	6ac91ecd37dd16cf54233d5a577360f1e8c835820f7109d35671057a5a321b0a	8133	0	122	unset	unspecified	False	email-like:pas…,use… secret-word
+reports/v2c/c0/FILES.txt	d5261e5f89168e7f240a2f5ce22fc7a1be6b6d954569af44caa2246bc9a1c0a6	7066	0	52	unset	unspecified	False	secret-word
+reports/v2c/c0/SHA256SUMS.txt	83288da2ee06860fda12f38c6f2ee72bbc8b65a653e1a9bc1cc3c1d110dfe569	2200	0	24	unset	unspecified	False	
+reports/v2c/c0/layout_b_coordinates.txt	551328865fbe6ddc67446992e41191b5ded2bbc2c6de5a73483efa1b710801f1	34073	0	300	unset	unspecified	False	
+reports/v2c/c0/regression/pytest_all.raw.bin	350097b7012feb62c8f409e29186380d0f059cdc5adb8a21e3dc9f60571a602b	97108	1184	1184	unset	unspecified	False	email-like:pas…,use… secret-word
+reports/v2c/c0/regression/pytest_all.txt	84c3d28c3aec906749051246160dc55bb2b0566cf90595c430ce3896413097ca	95924	0	1184	unset	unspecified	False	email-like:pas…,use… secret-word
+reports/v2c/c0/regression/pytest_labelgen.raw.bin	74d5706b2b42b259d3913d69d401034c53a5ef0324565d79799a5c97d4aa8817	16359	195	195	unset	unspecified	False	
+reports/v2c/c0/regression/pytest_labelgen.txt	f62c61ac6a2416f8900b215e40972cac0d460fdb3352e2901ea213f7d8b49559	16164	0	195	unset	unspecified	False	
+reports/v2c/c0/regression/pytest_v1.raw.bin	9732ce974d851348ea683a5920a54719417efd709f20ea914d0af8f12bdb1850	26168	323	323	unset	unspecified	False	email-like:pas…,use… secret-word
+reports/v2c/c0/regression/pytest_v1.txt	a583fb7193d955a6dfe31999ba8c59a22ef281714cb00ce2e14aa7532f75ccd6	25845	0	323	unset	unspecified	False	email-like:pas…,use… secret-word
+reports/v2c/c0/regression/pytest_v2.raw.bin	5262d977d315cb7f4844370391ee2269ef2b4432b437e4bcf6a958e99b708fdf	55945	693	693	unset	unspecified	False	email-like:pas…,use… secret-word
+reports/v2c/c0/regression/pytest_v2.txt	499ae0a9c2e415d61ff84ff9fa4882ba5a16d13fa46c3fda9a5a00de3c5266d9	55252	0	693	unset	unspecified	False	email-like:pas…,use… secret-word
+reports/v2c/c0/regression/regression_recheck.txt	4749504171b66e897f6229a3ef1db7b8a076c7e4b018cdd46fd84a7e85d4415c	538	0	4	unset	unspecified	False	
+reports/v2c/c0/regression/regression_summary.txt	d8e29cd640ea864d5d1a4904d735505b4fe4cf909141e6c452842ea839f002d2	1061	0	13	unset	unspecified	False	
+reports/v2c/c0/requirements/pip_check.raw.bin	672aec65a45bed50e70229c70934a7eebf0462595c459b83023027645d57cccf	31	1	1	unset	unspecified	False	
+reports/v2c/c0/requirements/pip_dryrun_dev.raw.bin	482ef3b33b9bf26c3600e220be01edd858038ec8ef17d11b21f61d8a873d91bd	1232	9	9	unset	unspecified	False	
+reports/v2c/c0/requirements/pip_dryrun_runtime.raw.bin	89d572b9c1497a515012906ea6a6b770a5c5aff9374748d96ced1fe7ff865e93	727	6	6	unset	unspecified	False	
+reports/v2c/c0/state_after.json	85bdf3c4670c3a864907be82817cfc438db273b7deae5d85a5f90879c871402c	327683	0	2416	unset	unspecified	False	
+reports/v2c/c0/state_before.json	b6b7f6bfddca283c5821d588a076669ec8bd96cc550701ced35464f82a7e395e	325765	0	2370	unset	unspecified	False	
+reports/v2c/c0/state_compare.txt	f1384a1d1d0aca190979e38b90aca4989c8fc101ad32645a97be320c3e190a6e	2139	0	11	unset	unspecified	False	
+reports/v2c/c0/tools/c0_files.py	d9a36f4407ee5c38e6fc489819ed3f8467422490bc2a9e097de9ef82a5dcd1cb	3192	0	63	unset	unspecified	False	secret-word
+reports/v2c/c0/tools/c0_layout_dump.py	ea8e072d6f0a1eeecb1f3b00db8c1e8157c606a5947bd72a94ea398dddea3398	4263	0	76	unset	unspecified	False	
+reports/v2c/c0/tools/c0_pytest.py	6a622e04ec3e82637b899e8512058a1f3b8257475197de95efbef45497f7f252	3197	0	65	unset	unspecified	False	
+reports/v2c/c0/tools/c0_regression_recheck.py	10ca410e2fa4526ad59c2b758fc9f79e1a5d86370ed92349534a42c5b6b807af	1491	0	29	unset	unspecified	False	
+reports/v2c/c0/tools/c0_state.py	b79b4079c6c55087a08b61ff1ec66cc89edc3dd90fca6bfed3c6eb54da585ca7	3153	0	80	unset	unspecified	False	
+reports/v2c/c1ac/C1AC_REPORT.md	161be762b33bf228b21ddee8bce177c8216d91f48bd6b2cb46b36aade3a66dc7	9065	0	124	unset	unspecified	False	
+reports/v2c/c1ac/FILES.txt	d73b6f9c0f708019cf6c9f0548de2b346e498436530114d265c77c4b71d703c8	60183	0	371	unset	unspecified	False	secret-word
+reports/v2c/c1ac/SHA256SUMS.txt	0a171132d628ac3ba994b9b8d870cffaca35f1a2d643793b2b00e77ebc8a324e	20391	0	180	unset	unspecified	False	
+reports/v2c/c1ac/b_regression/b_baseline_after.json	e2933661fdac1aacd56cf77239e801769351b0cea3862f7d36ce77662612c63c	80350	0	2373	unset	unspecified	False	
+reports/v2c/c1ac/b_regression/b_baseline_before.json	e2933661fdac1aacd56cf77239e801769351b0cea3862f7d36ce77662612c63c	80350	0	2373	unset	unspecified	False	
+reports/v2c/c1ac/b_regression/b_compare.txt	a8c04ea5531d7a4490dd7fc584e10764eaafa19bd9305e2d669d9f018510b718	2191	0	18	unset	unspecified	False	
+reports/v2c/c1ac/b_regression/samples/B_FIA01_9875513-04158_en_203dpi.pdf	bb542ef5659c258a6063b3b3268e6920727100c070c2c547bc844694ceb2c2da	20005	0	91	unset	unspecified	False	
+reports/v2c/c1ac/b_regression/samples/B_FIA01_9875513-04158_en_203dpi.png	4544d6a6ad20f7b232ec54b6a35f222e5c55c41dd440cf60ff2a6b16119e0afb	22326	1	57	unset	unspecified	False	CRLF-in-text
+reports/v2c/c1ac/b_regression/samples/B_FIA01_9875513-04158_en_203dpi.svg	553acf8cfc8c2fc5cf964b84eedd986c11b5ebb50e187012fa47e605f196b18d	13748	0	30	unset	unspecified	False	
+reports/v2c/c1ac/b_regression/samples/B_FIA01_9875513-04158_en_300dpi.pdf	f762c3d187f4e37b86313af737eff6135bb588df0456d811eef74d6173a06669	35240	0	134	unset	unspecified	False	
+reports/v2c/c1ac/b_regression/samples/B_FIA01_9875513-04158_en_300dpi.png	0a5be74098a4ca01358a8ed6470e1087eb7d6c0bb1208c9f1075ae35b2f36639	39376	1	116	unset	unspecified	False	CRLF-in-text
+reports/v2c/c1ac/b_regression/samples/B_FIA01_9875513-04158_en_300dpi.svg	de7ea39d397349d4aacb08763b2dc49e3f3306cfaf3a9bce5cbba00eb0fbb3ce	13593	0	30	unset	unspecified	False	
+reports/v2c/c1ac/b_regression/samples/B_FIA01_9875513-04158_en_600dpi.pdf	9c89645533f11aced9b0cde2865a93930111d73a842a922e93b2f9279adbc366	80057	0	212	unset	unspecified	False	
+reports/v2c/c1ac/b_regression/samples/B_FIA01_9875513-04158_en_600dpi.png	a93cabd8046aab306478346bd99170a4d6522dc01459d9a90438def3dd3f4201	90292	2	241	unset	unspecified	False	CRLF-in-text
+reports/v2c/c1ac/b_regression/samples/B_FIA01_9875513-04158_en_600dpi.svg	7f1700d1f5469e7e40cb9344603f2a975c0c5ccdd1a597fe042975677bbd786c	13574	0	30	unset	unspecified	False	
+reports/v2c/c1ac/b_regression/samples/B_FIA01_9875513-04158_zh-TW_300dpi.pdf	20d5ee6db3be9fa9d796261b2168ae1f8d393a54e064f24fe2ec00def163305d	34209	0	113	unset	unspecified	False	
+reports/v2c/c1ac/b_regression/samples/B_FIA01_9875513-04158_zh-TW_300dpi.png	d4212a1014876e5b58e72ac72782db643d101ea4d55520fac5b8f410b99bda47	39844	1	115	unset	unspecified	False	CRLF-in-text
+reports/v2c/c1ac/b_regression/samples/B_FIA01_9875513-04158_zh-TW_300dpi.svg	d80714a9967740daa2dc34e40b67aaf772e05251ae664e30099852f87d962678	13543	0	30	unset	unspecified	False	
+reports/v2c/c1ac/b_regression/samples/B_FIA01_9875513-04159_en_300dpi.pdf	68fbc84925396f799bd59c873fb7df76412c23576b1e4671a7cd11ee7f6a8860	28367	0	100	unset	unspecified	False	
+reports/v2c/c1ac/b_regression/samples/B_FIA01_9875513-04159_en_300dpi.png	1b28efa309ec410fda263d00c1bb85ab4e21a16e3e2b0556fc706f5eebc8c0e9	32100	1	92	unset	unspecified	False	CRLF-in-text
+reports/v2c/c1ac/b_regression/samples/B_FIA01_9875513-04159_en_300dpi.svg	2a2592e342c1484abffce9f6162c49d87da7bfea07115e103f9c033735f076c1	12324	0	24	unset	unspecified	False	
+reports/v2c/c1ac/b_regression/samples/B_FIA01_9875513-04159_zh-TW_300dpi.pdf	b71c2f722571bff099e41540af6308241ae6f4a252aa74aeff87e208ff068829	28365	0	120	unset	unspecified	False	
+reports/v2c/c1ac/b_regression/samples/B_FIA01_9875513-04159_zh-TW_300dpi.png	e884e43f809c6d51dbddef3a615c480e1543f9c3b39c329bd4813d3bc10eb380	33095	1	102	unset	unspecified	False	CRLF-in-text
+reports/v2c/c1ac/b_regression/samples/B_FIA01_9875513-04159_zh-TW_300dpi.svg	1722d094bb804492ae9bbd0d58464d5b3cf4bcb191b602dbb57b062527041a94	12293	0	24	unset	unspecified	False	
+reports/v2c/c1ac/b_regression/samples/B_FIA01_9875513-04160_en_300dpi.pdf	b24e69b70fc6dddf6d94f7a0c86abdf2d4c239009dcfb146393beb22498edd6a	18677	0	81	unset	unspecified	False	
+reports/v2c/c1ac/b_regression/samples/B_FIA01_9875513-04160_en_300dpi.png	69ca7fe52adcf1086a5eb1d70cf2d4493311ea4e42af96b277f2a5e22ebb8962	21498	1	61	unset	unspecified	False	CRLF-in-text
+reports/v2c/c1ac/b_regression/samples/B_FIA01_9875513-04160_en_300dpi.svg	e7df528c69e7fbfa0abab125a68c0db52f37aa4dd3d06f70c165d65261237d12	11274	0	18	unset	unspecified	False	
+reports/v2c/c1ac/b_regression/samples/B_FIA01_9875513-04160_en_300dpi_show-na.pdf	2f9ccf1e9b48b403c3ec8ed40b84a0c29e29b74ce4a085dd2722d9632d56895e	30687	0	125	unset	unspecified	False	
+reports/v2c/c1ac/b_regression/samples/B_FIA01_9875513-04160_en_300dpi_show-na.png	c5df9901e05a3edf7fef5152d6ace95c96ab0449f91baafb49c0b6460b36dca9	33925	1	119	unset	unspecified	False	CRLF-in-text
+reports/v2c/c1ac/b_regression/samples/B_FIA01_9875513-04160_en_300dpi_show-na.svg	c36649c03240f106e25980f279ab057ee6338c6ee994f132c8802fd3500eebdd	14059	0	32	unset	unspecified	False	
+reports/v2c/c1ac/b_regression/samples/B_FIA01_9875513-04160_zh-TW_300dpi.pdf	80a7ae94ab34b098aa1ffe643f0cde42cb1f8d57aaecbab932ff0c711c6b4b97	18305	0	73	unset	unspecified	False	
+reports/v2c/c1ac/b_regression/samples/B_FIA01_9875513-04160_zh-TW_300dpi.png	5bb490020ad7493150cd2af9632ad4f0012ff9e7e0acbeb8b250e958c0277e8f	21738	1	54	unset	unspecified	False	CRLF-in-text
+reports/v2c/c1ac/b_regression/samples/B_FIA01_9875513-04160_zh-TW_300dpi.svg	9b805a90d9afb5c5f442af09cba493fa0946caab344d088d0caf54bc5bfe5d8a	11253	0	18	unset	unspecified	False	
+reports/v2c/c1ac/b_regression/samples/B_FIA01_9875513-04160_zh-TW_300dpi_show-na.pdf	f344e057899488fc9e7d4d973133bcbf5cd3f6a4921c8c706e07caffb6f6e582	28637	1	124	unset	unspecified	False	CRLF-in-text
+reports/v2c/c1ac/b_regression/samples/B_FIA01_9875513-04160_zh-TW_300dpi_show-na.png	7d699695e3ab9678beeda3aee919bda1c166e935ba4baa639196ee04def2ada1	33068	1	90	unset	unspecified	False	CRLF-in-text
+reports/v2c/c1ac/b_regression/samples/B_FIA01_9875513-04160_zh-TW_300dpi_show-na.svg	411ba8d9bba57dedc80f99fb8a38d55dd576eedb001d82785c099e6f4f42e149	14000	0	32	unset	unspecified	False	
+reports/v2c/c1ac/b_regression/samples/B_FIA01_9875513-04161_en_300dpi.pdf	79b893108c7dbc6fa1c6a3b16243cd93b7d0447df6686e5ac4be4fac3f8297cb	19879	1	83	unset	unspecified	False	CRLF-in-text
+reports/v2c/c1ac/b_regression/samples/B_FIA01_9875513-04161_en_300dpi.png	ec4009b8f5fa7ec7c27f3b47043d39fcc07caee7e78a5de4bcb4595438704a12	23116	1	50	unset	unspecified	False	CRLF-in-text
+reports/v2c/c1ac/b_regression/samples/B_FIA01_9875513-04161_en_300dpi.svg	73bbd2a401603da98b7f49e7345b3648bfe54d4402bdcd0ffd3b55534078081f	11144	0	18	unset	unspecified	False	
+reports/v2c/c1ac/b_regression/samples/B_FIA01_9875513-04161_en_300dpi_none-na-zero.pdf	2e15c25bc2522dcd278b9d80ef873fb7b97c6ed5cf0f7117e6d32d2073b94128	23354	0	78	unset	unspecified	False	
+reports/v2c/c1ac/b_regression/samples/B_FIA01_9875513-04161_en_300dpi_none-na-zero.png	55daab0c15d4e685b8ca0eba275464a82c1ac9043fbd5b5dc6e89709590a5936	26969	1	79	unset	unspecified	False	CRLF-in-text
+reports/v2c/c1ac/b_regression/samples/B_FIA01_9875513-04161_en_300dpi_none-na-zero.svg	4abc091d1f49f2d9b5db115ff1de3aa9cc516afe2a5bd8dc00a79a15c49c165f	12127	0	23	unset	unspecified	False	
+reports/v2c/c1ac/b_regression/samples/B_FIA01_9875513-04161_zh-TW_300dpi.pdf	53d4ec5bb2bf3b7bba3dd9145ca05de6cc71381ab9c7f58e1041650dc09ecb12	20297	0	85	unset	unspecified	False	
+reports/v2c/c1ac/b_regression/samples/B_FIA01_9875513-04161_zh-TW_300dpi.png	96873cb930491d1bd6238fee87460ba95ea62c4759dfc1fab5a82da5838c7031	24234	1	70	unset	unspecified	False	CRLF-in-text
+reports/v2c/c1ac/b_regression/samples/B_FIA01_9875513-04161_zh-TW_300dpi.svg	92acb2761ea999adb8693e815f9678e48e66061d154069eb2dc93bbf7ec9ce02	11126	0	18	unset	unspecified	False	
+reports/v2c/c1ac/b_regression/samples/B_FIA01_9875513-04161_zh-TW_300dpi_none-na-zero.pdf	9489cd2599cae64372a92ff5f4fcffc6f97964f255d0b326072751b0d837a443	23009	1	108	unset	unspecified	False	CRLF-in-text
+reports/v2c/c1ac/b_regression/samples/B_FIA01_9875513-04161_zh-TW_300dpi_none-na-zero.png	5995225fb5b5c2352e2d7e6143e1a6fa080fe970718026ee1032d86a977c4638	27180	1	83	unset	unspecified	False	CRLF-in-text
+reports/v2c/c1ac/b_regression/samples/B_FIA01_9875513-04161_zh-TW_300dpi_none-na-zero.svg	18dcec213e83aa40d8eb47c3bf569702f94402b22d3b336e2c09298e43c54144	11903	0	22	unset	unspecified	False	
+reports/v2c/c1ac/b_regression/samples/B_FIA01_9875513-04162_en_300dpi.pdf	1f8d64c4cae7c0220ee8b77b73ff3fe933eb6061d729cefd126b1d087fbb7fad	38714	1	154	unset	unspecified	False	CRLF-in-text
+reports/v2c/c1ac/b_regression/samples/B_FIA01_9875513-04162_en_300dpi.png	469cb62ca256983c4c64edf08b8e3f55a2597c343ab39696c1ab5ea7edfa8e16	42973	1	125	unset	unspecified	False	CRLF-in-text
+reports/v2c/c1ac/b_regression/samples/B_FIA01_9875513-04162_en_300dpi.svg	5e4951c0136fadf2aa9399182852a60d0229b6e5c6e2a08d3fee1fd09bab13db	13911	0	32	unset	unspecified	False	
+reports/v2c/c1ac/b_regression/samples/B_FIA01_9875513-04162_zh-TW_300dpi.pdf	e3d842d2ae88e6e29245f60a22a3393e0f2f5a7ad61c23bf930d923117018e76	38598	0	134	unset	unspecified	False	
+reports/v2c/c1ac/b_regression/samples/B_FIA01_9875513-04162_zh-TW_300dpi.png	7c69efe60057618b640e30318f773827b844488d5186eeae69be496fee645f04	44001	2	132	unset	unspecified	False	CRLF-in-text
+reports/v2c/c1ac/b_regression/samples/B_FIA01_9875513-04162_zh-TW_300dpi.svg	253d490a9b5038fd07e52d4c1efd3747bb5229b0657d58289100cb78b559daec	13863	0	32	unset	unspecified	False	
+reports/v2c/c1ac/b_regression/samples/B_SAMPLES_COMPARE.tsv	486145d85997c790c0e838d8e651de8431cb8d3d7598d10c0e7755a10ac69610	8627	0	51	unset	unspecified	False	
+reports/v2c/c1ac/changes.diff	680f9bf6119484eb7b92aa9622650b1d6c171dc5fff9b3fe49d1bf82c729b07e	7264	0	150	unset	unspecified	False	
+reports/v2c/c1ac/comparison/ABC_FIA01_9875513-04158_en_300dpi.png	51c994e1d07a2f5ad57c9d1bebeee90355ce9bace3f22168712d35579b760b3f	91869	1	300	unset	unspecified	False	CRLF-in-text email-like:z@L…
+reports/v2c/c1ac/comparison/ABC_FIA01_9875513-04158_zh-TW_300dpi.png	c9f78325e260950ad3c63d30575c8213a3d2d9e963699aea66883916afa8bb21	97980	1	292	unset	unspecified	False	CRLF-in-text
+reports/v2c/c1ac/comparison/ABC_FIA01_9875513-04160_en_300dpi.png	3564b79be587c0da69d6cea37b6bfb5c97cb51507c950611c5de5b793dc8f72b	59543	2	261	unset	unspecified	False	CRLF-in-text
+reports/v2c/c1ac/comparison/ABC_FIA01_9875513-04162_zh-TW_300dpi.png	19f449c1a563d261ea2607a8ef3c22c5046be9768b12ada3e263c77328e7d126	104820	1	319	unset	unspecified	False	CRLF-in-text
+reports/v2c/c1ac/fields_before.py.bin	9503f52740dcb6acca46c77da0be8cc5a10bb044475e2ad29574a16800d635be	3825	0	89	unset	unspecified	False	
+reports/v2c/c1ac/layout_AC_coordinates.txt	08e3c720f9607d4c05f63b9d39f3cd1114e8291bb5a614e287dad879af07585b	50187	0	447	unset	unspecified	False	
+reports/v2c/c1ac/layout_before.py.bin	0373ac7db71b72f2498006872b935e39f512cc8df6448252de54b9eec6e97849	16693	0	363	unset	unspecified	False	
+reports/v2c/c1ac/refusals.txt	aaf51d8a3c78ae910800ca84f2d86a3dbb55bdb0ddfab9cd262758f1e39f04d3	4257	0	27	unset	unspecified	False	
+reports/v2c/c1ac/regression/pip_check.raw.bin	672aec65a45bed50e70229c70934a7eebf0462595c459b83023027645d57cccf	31	1	1	unset	unspecified	False	
+reports/v2c/c1ac/regression/pytest_all.raw.bin	6cb63e9c461a5266d39ae84e2d00188e476633106964b16b4530070a12095b9c	126856	1556	1556	unset	unspecified	False	email-like:pas…,use… secret-word
+reports/v2c/c1ac/regression/pytest_all.txt	03a5c28af372f7ec8ceb7136411531e891b75a91442160d72652882a584264ec	125300	0	1556	unset	unspecified	False	email-like:pas…,use… secret-word
+reports/v2c/c1ac/regression/pytest_labelgen.raw.bin	d819fa6146bbf7d6049f777fb0a7e6b3a02d1bb558857dcb25f8c93b703c5adb	46060	567	567	unset	unspecified	False	
+reports/v2c/c1ac/regression/pytest_labelgen.txt	bd37b73be9059467d68ce6ba11733faac02f8ae28a3f29d64eae6849e06fd9b7	45493	0	567	unset	unspecified	False	
+reports/v2c/c1ac/regression/pytest_v1.raw.bin	cecfdc024e2e1cf3163b7203a6b21d589d5c67cea173adb1d363f9f66693bdd5	26184	323	323	unset	unspecified	False	email-like:pas…,use… secret-word
+reports/v2c/c1ac/regression/pytest_v1.txt	4f1cdb69d5d590c4364436a789b577ecbc4f73783eacd61ba373bad70cefd667	25861	0	323	unset	unspecified	False	email-like:pas…,use… secret-word
+reports/v2c/c1ac/regression/pytest_v2.raw.bin	9446e530e63bc39cea459a3e09914cae154c5e1742cbe1e4106cce6f382f0713	55975	693	693	unset	unspecified	False	email-like:pas…,use… secret-word
+reports/v2c/c1ac/regression/pytest_v2.txt	0cef3dec5dc2e3f8bfe48f7f01cb311d7f5b90df6e3417badcaab7365414c1cf	55282	0	693	unset	unspecified	False	email-like:pas…,use… secret-word
+reports/v2c/c1ac/regression/regression_summary.txt	6105ceba9a41f680ebe36cc2b22c75dea3181ed6ba01d0d36521433823d66291	1264	0	18	unset	unspecified	False	
+reports/v2c/c1ac/samples/A_FIA01_9875513-04158_en_203dpi.pdf	4aa6225dcf05902fef79e1a2a8c32afd50be288254a3911ff5ef9b7e05fd8821	9138	0	53	unset	unspecified	False	
+reports/v2c/c1ac/samples/A_FIA01_9875513-04158_en_203dpi.png	8120752b477f22afa01a0e85d70881d7d50f2485371fe1cc71195c4b7a08c1fb	9709	2	36	unset	unspecified	False	CRLF-in-text
+reports/v2c/c1ac/samples/A_FIA01_9875513-04158_en_203dpi.svg	9093899a19683697c544055f709336d0a1065ddd1c85bc5afedfb356d5af9e0b	11895	0	21	unset	unspecified	False	
+reports/v2c/c1ac/samples/A_FIA01_9875513-04158_en_300dpi.pdf	f87dec03bf998e5bae0374bee3018429fcaa7642d4a28546e56742240fe89488	15456	0	90	unset	unspecified	False	
+reports/v2c/c1ac/samples/A_FIA01_9875513-04158_en_300dpi.png	3a3ca7d90f9c545829ca4719b2e51462efeb0d9db875947b6b08f723bbd5df49	16957	1	56	unset	unspecified	False	CRLF-in-text
+reports/v2c/c1ac/samples/A_FIA01_9875513-04158_en_300dpi.svg	11e1c607bfa34215740e763e945437210b72161f3149eda438272537901a7141	11701	0	21	unset	unspecified	False	
+reports/v2c/c1ac/samples/A_FIA01_9875513-04158_en_600dpi.pdf	eacb0d978169005ccc84dd4a73b86be8e981d02e79304c8b6a4627e8a40075a3	36150	0	120	unset	unspecified	False	
+reports/v2c/c1ac/samples/A_FIA01_9875513-04158_en_600dpi.png	8117ce5a1f914a2ddb5e2b932ce4eddabd384dca18052d585d7fcfb1db5e9d67	40698	1	126	unset	unspecified	False	CRLF-in-text
+reports/v2c/c1ac/samples/A_FIA01_9875513-04158_en_600dpi.svg	c078f4b58694be88ccea5bfd92e737197fee531dd0ff271ccb059636c7e4bd61	10934	0	21	unset	unspecified	False	
+reports/v2c/c1ac/samples/A_FIA01_9875513-04158_zh-TW_300dpi.pdf	65f3d81754f3cd228c0f49ff7c0ab244d0894ff5df8d77926dfb95bb74a2bcce	16317	0	77	unset	unspecified	False	
+reports/v2c/c1ac/samples/A_FIA01_9875513-04158_zh-TW_300dpi.png	789b982c40cf0bc25f0dd5fd6068602ce06f373bd11bca88ff5479f40ea3062c	18821	1	61	unset	unspecified	False	CRLF-in-text
+reports/v2c/c1ac/samples/A_FIA01_9875513-04158_zh-TW_300dpi.svg	348ad6d6e9299e0137d4698d97f063854f4329d155824b1159caa33927ebe871	11703	0	21	unset	unspecified	False	
+reports/v2c/c1ac/samples/A_FIA01_9875513-04159_en_300dpi.pdf	50f9ca6b3c3e2876f82795b9c50a7b71bdd977f13c8537143ba5a258cbca7931	15495	0	85	unset	unspecified	False	
+reports/v2c/c1ac/samples/A_FIA01_9875513-04159_en_300dpi.png	6ea33d60968a58e793503738c0c37f8d9972efab7464e47874ec239d00e64459	16983	1	64	unset	unspecified	False	CRLF-in-text
+reports/v2c/c1ac/samples/A_FIA01_9875513-04159_en_300dpi.svg	6d93d81f970ad1a3e7955463c691e4050e407d53b9a68cb41093fc7a78315ecc	11651	0	21	unset	unspecified	False	
+reports/v2c/c1ac/samples/A_FIA01_9875513-04159_zh-TW_300dpi.pdf	d0221f990447443daa4975bf86628fc04946891a140349ccd7181da86344df8c	16332	0	85	unset	unspecified	False	
+reports/v2c/c1ac/samples/A_FIA01_9875513-04159_zh-TW_300dpi.png	3310f060a68aa32319d1622ed8a637ca0877159e9359ca9006b12d3a1bcc5a71	18895	1	76	unset	unspecified	False	CRLF-in-text
+reports/v2c/c1ac/samples/A_FIA01_9875513-04159_zh-TW_300dpi.svg	9ee2cbe82e39c37478d82825ddea1c1812a44aa3de68119b4ee212911ff16642	11654	0	21	unset	unspecified	False	
+reports/v2c/c1ac/samples/A_FIA01_9875513-04160_en_300dpi.pdf	7d3081cf4f9cbe157b0a4477e9255e20ebad192536cbbc10b90ce8f537557e03	11960	0	68	unset	unspecified	False	
+reports/v2c/c1ac/samples/A_FIA01_9875513-04160_en_300dpi.png	a5c141931959fab3b7848033c729ad9d91ec4cbde769c85814f996757098a32d	13050	2	31	unset	unspecified	False	CRLF-in-text
+reports/v2c/c1ac/samples/A_FIA01_9875513-04160_en_300dpi.svg	1584c0fed37071c674c154fd798934762a5817ef1db21726362c59a68dc9f78e	10854	0	16	unset	unspecified	False	
+reports/v2c/c1ac/samples/A_FIA01_9875513-04160_en_300dpi_show-na.pdf	a6787e9b5ade12f08bb27b2c058910c30b160a4afca8c3993563a3eed28f3976	14137	1	73	unset	unspecified	False	CRLF-in-text
+reports/v2c/c1ac/samples/A_FIA01_9875513-04160_en_300dpi_show-na.png	dcb3cfa5200f70ecbf0a417082fcd4c14ba6d79a5fe59b6e09f1cde6fcb7f3fc	15771	1	51	unset	unspecified	False	CRLF-in-text
+reports/v2c/c1ac/samples/A_FIA01_9875513-04160_en_300dpi_show-na.svg	f8c821147015f84401a1d4b5097fd2917b976ab5860fdc44d17c6ceffd1f8af4	11842	0	21	unset	unspecified	False	
+reports/v2c/c1ac/samples/A_FIA01_9875513-04160_zh-TW_300dpi.pdf	2ebb5d5004458ee6729560ca49aaf6c9fc3aaf0b2c88af69d0bc40ae3b4bef29	11593	0	67	unset	unspecified	False	
+reports/v2c/c1ac/samples/A_FIA01_9875513-04160_zh-TW_300dpi.png	fe70e6e233b048a6e1b8887fa24eba1fc86a4a2a8a45a293847f1f2c6ad9d385	13195	3	39	unset	unspecified	False	CRLF-in-text
+reports/v2c/c1ac/samples/A_FIA01_9875513-04160_zh-TW_300dpi.svg	fa50e9e7b2a604888055087449598082a4eddb5b4ac40b0db058ec99da45f0d7	10832	0	16	unset	unspecified	False	
+reports/v2c/c1ac/samples/A_FIA01_9875513-04160_zh-TW_300dpi_show-na.pdf	8292e003de1ea25d284897a3fa12eecfc49389feea4a1a8fcd68c41c215f0862	14025	1	67	unset	unspecified	False	CRLF-in-text
+reports/v2c/c1ac/samples/A_FIA01_9875513-04160_zh-TW_300dpi_show-na.png	f7ba9929aa6e0cdbfca7ee8379b13afea402d15b3762e487806fa8b35a5db768	16147	1	47	unset	unspecified	False	CRLF-in-text
+reports/v2c/c1ac/samples/A_FIA01_9875513-04160_zh-TW_300dpi_show-na.svg	0bef108f771da62ddf29494efd71f1183c070d6ed0e82e066451b0228acfb64a	11622	0	20	unset	unspecified	False	
+reports/v2c/c1ac/samples/A_FIA01_9875513-04161_en_300dpi.pdf	111dd7ec406212aa88fe8b2e2fd321148076032494c749c1fa14793aecfe61b5	12550	0	67	unset	unspecified	False	
+reports/v2c/c1ac/samples/A_FIA01_9875513-04161_en_300dpi.png	8d88dd928be130b30342ab66a1e769a05ff87a2720f181dbc5a298a93d8d94b2	13838	1	48	unset	unspecified	False	CRLF-in-text
+reports/v2c/c1ac/samples/A_FIA01_9875513-04161_en_300dpi.svg	7acc45c52b95ebba62f287ff96eeeb10e4258910d016ad7576bd75cbbed045a0	10726	0	16	unset	unspecified	False	
+reports/v2c/c1ac/samples/A_FIA01_9875513-04161_en_300dpi_none-na-zero.pdf	ad3bcf06afe3277dc2e934938cea4a06999117bdcfedfa8b89b2e788c980bf26	14691	0	71	unset	unspecified	False	
+reports/v2c/c1ac/samples/A_FIA01_9875513-04161_en_300dpi_none-na-zero.png	fa4a8f7bb2b4f545e464f183b9de290f70da973d56965fe28f85f33880bcd2c1	16264	2	50	unset	unspecified	False	CRLF-in-text
+reports/v2c/c1ac/samples/A_FIA01_9875513-04161_en_300dpi_none-na-zero.svg	bbdcef1d20dc9b66b6decc494997f2eb03248d4b5e2d0e6d4718c520bb673f77	11723	0	21	unset	unspecified	False	
+reports/v2c/c1ac/samples/A_FIA01_9875513-04161_zh-TW_300dpi.pdf	3fa0c485520f423ace67b617d3676fb654bcaa03e89884dd7db044d028c5b1b1	13156	0	66	unset	unspecified	False	
+reports/v2c/c1ac/samples/A_FIA01_9875513-04161_zh-TW_300dpi.png	c11ff425077470ff83a63f5a115c6262341dbe7d40bddb22ba42071ed2c7d00e	15046	1	47	unset	unspecified	False	CRLF-in-text
+reports/v2c/c1ac/samples/A_FIA01_9875513-04161_zh-TW_300dpi.svg	985a4414fee9897439a6e20b78a7c77b022eeee277aeab706b990f0cd348da46	10707	0	16	unset	unspecified	False	
+reports/v2c/c1ac/samples/A_FIA01_9875513-04161_zh-TW_300dpi_none-na-zero.pdf	bf9420c29b37bef19ff9cb49b8245c1b93df470a5e50df462b06963f2086362c	15925	0	79	unset	unspecified	False	
+reports/v2c/c1ac/samples/A_FIA01_9875513-04161_zh-TW_300dpi_none-na-zero.png	8b6a7f233e87da8d96cb1b02310063c056f2c97b53aaf6f37b8bb30fa4a8060d	18507	3	67	unset	unspecified	False	CRLF-in-text
+reports/v2c/c1ac/samples/A_FIA01_9875513-04161_zh-TW_300dpi_none-na-zero.svg	d8a17776f114e189c12e33ed0cd3b68cd6517e72d194b92c4aada193b3c3d78c	11498	0	20	unset	unspecified	False	
+reports/v2c/c1ac/samples/A_FIA01_9875513-04162_en_300dpi.pdf	2f9cedde033e61489424aefa4b4b392c32c71a2f3eebd410d3d06fdb9f802db4	15803	0	89	unset	unspecified	False	
+reports/v2c/c1ac/samples/A_FIA01_9875513-04162_en_300dpi.png	3e54fc56a0e44f277d42fbd5ca718fc1c6959a2ebfa3221339cc991212041311	17586	1	71	unset	unspecified	False	CRLF-in-text
+reports/v2c/c1ac/samples/A_FIA01_9875513-04162_en_300dpi.svg	9ecefd00f5e21f21c23eed487e5bf869a0a643d701de5403b6addd5fb568f7b1	11359	0	20	unset	unspecified	False	
+reports/v2c/c1ac/samples/A_FIA01_9875513-04162_zh-TW_300dpi.pdf	bcf64d2bd37249b3064b156263b5d10ccddfa65d6f92548b508014f829d325b6	16514	0	139	unset	unspecified	False	
+reports/v2c/c1ac/samples/A_FIA01_9875513-04162_zh-TW_300dpi.png	07229b8d026d7df6d5cc5f926413abf28a637acd0f125f9de3634980dbd7ae74	19032	1	84	unset	unspecified	False	CRLF-in-text
+reports/v2c/c1ac/samples/A_FIA01_9875513-04162_zh-TW_300dpi.svg	ba8f874d5ef892757855c2c85d10bf0e3511b85900fca3f92076161256559aa7	11336	0	20	unset	unspecified	False	
+reports/v2c/c1ac/samples/C_FIA01_9875513-04158_en_203dpi.pdf	abc80c32f6c4fe2a4de3a6df4b895965bdabca8272f5ba725aeb9d93f2f8d094	13014	0	68	unset	unspecified	False	
+reports/v2c/c1ac/samples/C_FIA01_9875513-04158_en_203dpi.png	eb3e26a5396c7210467140c54a843ef7e301e28e9f467dbea3df4777667efc4c	15103	2	44	unset	unspecified	False	CRLF-in-text
+reports/v2c/c1ac/samples/C_FIA01_9875513-04158_en_203dpi.svg	6e0cc1292bf1315209e02d7ced9d9e22a5d9076244ff7f18d3180d9f529982a0	13706	0	30	unset	unspecified	False	
+reports/v2c/c1ac/samples/C_FIA01_9875513-04158_en_300dpi.pdf	6d7f22ff181d37b6f2e173c902c2d9c99e77e9a4ae818c8ae72162d5571685a8	22564	0	93	unset	unspecified	False	
+reports/v2c/c1ac/samples/C_FIA01_9875513-04158_en_300dpi.png	58d5c738ed1d1ff8dec8f5074ac16f4118c4c03c6644b9759350fa52d6dc4ad5	25933	1	85	unset	unspecified	False	CRLF-in-text
+reports/v2c/c1ac/samples/C_FIA01_9875513-04158_en_300dpi.svg	b05ae0388b6c61d2e2c55dd5d7b2466e7269f9f99d85ab5ce502b78e549758c4	13405	0	30	unset	unspecified	False	
+reports/v2c/c1ac/samples/C_FIA01_9875513-04158_en_600dpi.pdf	1ee7983b02bdc8e99ad9ae05f6bdb90278ecb46c652a725e4bad0a8f96c5dfa3	55913	0	153	unset	unspecified	False	
+reports/v2c/c1ac/samples/C_FIA01_9875513-04158_en_600dpi.png	21b235f364102ae68e7dad779d1b7a12554df26c92c4f5d1dd0cf5b3f4b283df	64052	2	148	unset	unspecified	False	CRLF-in-text
+reports/v2c/c1ac/samples/C_FIA01_9875513-04158_en_600dpi.svg	e85238ade55ddfb081c4180cf4c54a5a32e988dfbc8a09d90b44831d6b46eaa6	13117	0	30	unset	unspecified	False	
+reports/v2c/c1ac/samples/C_FIA01_9875513-04158_zh-TW_300dpi.pdf	3fe7671bc80ac3adc03b9ad6c3fbc8d88f2ce94cd63096170d42584f0e03613c	24181	0	91	unset	unspecified	False	
+reports/v2c/c1ac/samples/C_FIA01_9875513-04158_zh-TW_300dpi.png	b2c963a1b293b0cd3c6c23f03aac55637ca196d27a29e43741d19d6ed6f61daf	29530	2	78	unset	unspecified	False	CRLF-in-text
+reports/v2c/c1ac/samples/C_FIA01_9875513-04158_zh-TW_300dpi.svg	9c9497706a616f61281a658a1b8a94229e033753a94af47066f58e3c9c444b02	13049	0	28	unset	unspecified	False	
+reports/v2c/c1ac/samples/C_FIA01_9875513-04159_en_300dpi.pdf	198734efe3ce53e3a7920e515c9112beaf53c05a1a977bb824413791d6f7c2a8	20871	0	84	unset	unspecified	False	
+reports/v2c/c1ac/samples/C_FIA01_9875513-04159_en_300dpi.png	a755c94f179241765923281222f599f78117dcef49fe5265afea0a38d2e3a171	23976	1	74	unset	unspecified	False	CRLF-in-text
+reports/v2c/c1ac/samples/C_FIA01_9875513-04159_en_300dpi.svg	fe8e1f259ab6e5ff36164d1e94d3eb96ae0ee69151744a229a99a2682a02568b	11979	0	23	unset	unspecified	False	
+reports/v2c/c1ac/samples/C_FIA01_9875513-04159_zh-TW_300dpi.pdf	b2cf4da66d3251daec41d432f70766ffa5045e0cb2756b1e0878add78e7f4a2e	21136	0	88	unset	unspecified	False	
+reports/v2c/c1ac/samples/C_FIA01_9875513-04159_zh-TW_300dpi.png	4474a93b9ceeb0a8b92175f583d26c5913b3ebd6a706ac9970a10a0b5db65ba8	25040	2	60	unset	unspecified	False	CRLF-in-text
+reports/v2c/c1ac/samples/C_FIA01_9875513-04159_zh-TW_300dpi.svg	28d6e0372b7611e9659deabcf0731411ac411ee35772cbefa5a8601e7739ac07	11767	0	22	unset	unspecified	False	
+reports/v2c/c1ac/samples/C_FIA01_9875513-04160_en_300dpi.pdf	f02b538cfb074e1b387db5e30aded0b315e206e7151122c978b34d973512f7af	16656	0	85	unset	unspecified	False	
+reports/v2c/c1ac/samples/C_FIA01_9875513-04160_en_300dpi.png	ee0ec55ec6c760cd31d675ab2edb7bb3d12cc365b20c40e6f60b8da7e89c940c	19300	1	63	unset	unspecified	False	CRLF-in-text
+reports/v2c/c1ac/samples/C_FIA01_9875513-04160_en_300dpi.svg	f463c76db5c6c3f207c63f4bfe0ffb038dee412132d1d5941fc2dddce103833e	11174	0	18	unset	unspecified	False	
+reports/v2c/c1ac/samples/C_FIA01_9875513-04160_en_300dpi_show-na.pdf	4dcbc07f064502ac06e49147eb8cc8d4b4c9972b94d8eb5a4d0d5931db51739c	20512	0	84	unset	unspecified	False	
+reports/v2c/c1ac/samples/C_FIA01_9875513-04160_en_300dpi_show-na.png	94f968f0a62e14729724e903b2f8a4429c79c3b96d0157ab00b77aaa8ef24718	23841	1	72	unset	unspecified	False	CRLF-in-text
+reports/v2c/c1ac/samples/C_FIA01_9875513-04160_en_300dpi_show-na.svg	916ae30892259464e049481a371e613bca6055f96bf6a1b844cff1e6379222f5	13497	0	30	unset	unspecified	False	
+reports/v2c/c1ac/samples/C_FIA01_9875513-04160_zh-TW_300dpi.pdf	dfbf8efedcd4f54a4423455164e23545a5d8e4e8c16819455ec90b7155a69570	16541	0	80	unset	unspecified	False	
+reports/v2c/c1ac/samples/C_FIA01_9875513-04160_zh-TW_300dpi.png	4a7bd8ede7f10db4cbbeab54454262d988d3fc561a195b31b3ae59939ae6641d	19738	3	42	unset	unspecified	False	CRLF-in-text
+reports/v2c/c1ac/samples/C_FIA01_9875513-04160_zh-TW_300dpi.svg	eab77896294999dcec0e8690ffd53789422b024511206c18d8349134772ad017	11153	0	18	unset	unspecified	False	
+reports/v2c/c1ac/samples/C_FIA01_9875513-04160_zh-TW_300dpi_show-na.pdf	4077afe2682fff45165153d7592e670bc1ea7a282d1d760deffadaf4353b60fd	21372	0	91	unset	unspecified	False	
+reports/v2c/c1ac/samples/C_FIA01_9875513-04160_zh-TW_300dpi_show-na.png	cc324013ab29894e577d48e25b8c4dbf99fe8e9b38baa9ddec208b9c54b8afdb	26037	1	74	unset	unspecified	False	CRLF-in-text
+reports/v2c/c1ac/samples/C_FIA01_9875513-04160_zh-TW_300dpi_show-na.svg	f0e26c0090a8620d05de57e7d011305e40d8b987201df5264028a1d86422e8d6	13132	0	28	unset	unspecified	False	
+reports/v2c/c1ac/samples/C_FIA01_9875513-04161_en_300dpi.pdf	589a86051bcad85d040d8316db6271a503cbb6738aa477ac38e005f510b24b95	16774	0	91	unset	unspecified	False	
+reports/v2c/c1ac/samples/C_FIA01_9875513-04161_en_300dpi.png	fd26dec03e51214429651d6e75ebb4f87622b06c2478442a4cc843b6ac037ea6	19372	1	49	unset	unspecified	False	CRLF-in-text
+reports/v2c/c1ac/samples/C_FIA01_9875513-04161_en_300dpi.svg	5b9dbd6d83472b19f53c6aaf20f475c1c408e2ed8c98381a985a060156b12776	11045	0	18	unset	unspecified	False	
+reports/v2c/c1ac/samples/C_FIA01_9875513-04161_en_300dpi_none-na-zero.pdf	f9bc1fccda492b7a2812475db3b255df2be076e42e1ca1d4c12acce9f6d86fe2	17040	0	83	unset	unspecified	False	
+reports/v2c/c1ac/samples/C_FIA01_9875513-04161_en_300dpi_none-na-zero.png	831fadd3ba845822f1bb5fa799626728670d794b08e2a2a2b4f2ed0983347c3b	19636	1	54	unset	unspecified	False	CRLF-in-text
+reports/v2c/c1ac/samples/C_FIA01_9875513-04161_en_300dpi_none-na-zero.svg	246f2bac4090c84b4e538d4da9d30629a2e623f8daecbca285498b5bd523becb	11637	0	21	unset	unspecified	False	
+reports/v2c/c1ac/samples/C_FIA01_9875513-04161_zh-TW_300dpi.pdf	520c1f534a743f9adba7a93d580f13260d72ec609fd5cde3d4242e7d5be1d7b7	17262	1	92	unset	unspecified	False	CRLF-in-text
+reports/v2c/c1ac/samples/C_FIA01_9875513-04161_zh-TW_300dpi.png	e5d0c360c4e9e918e0eedf0bbb2b445ab4f67209dbc4697c46405fffccb8b589	20475	3	59	unset	unspecified	False	CRLF-in-text
+reports/v2c/c1ac/samples/C_FIA01_9875513-04161_zh-TW_300dpi.svg	93c7d073e83d60678a735869bbd1baf347049a6dffa00c60366d44bcced714b6	11032	0	18	unset	unspecified	False	
+reports/v2c/c1ac/samples/C_FIA01_9875513-04161_zh-TW_300dpi_none-na-zero.pdf	b7ac50acbae8f811e97723444c62ee22506ff1d0a5a95e328e3095e802f734f2	18482	0	88	unset	unspecified	False	
+reports/v2c/c1ac/samples/C_FIA01_9875513-04161_zh-TW_300dpi_none-na-zero.png	22fb42bf782e2c140bd21cc321d13a4736a525fb37a85c2fa8152d33c882aa6e	21787	1	64	unset	unspecified	False	CRLF-in-text
+reports/v2c/c1ac/samples/C_FIA01_9875513-04161_zh-TW_300dpi_none-na-zero.svg	2d5faa79f753f08bf8bde50913aa2476f09ca5e396359b37fb946b3b5ca3cf33	11420	0	20	unset	unspecified	False	
+reports/v2c/c1ac/samples/C_FIA01_9875513-04162_en_300dpi.pdf	29f649c210d3488b45bce04873e320ee6beb3745f16285c3453d5ab53252d207	26741	0	103	unset	unspecified	False	
+reports/v2c/c1ac/samples/C_FIA01_9875513-04162_en_300dpi.png	464bbdda28714744c9ef6254aba4293a8eb77a368c705dc8c292e7f41ef0f3e1	30553	1	90	unset	unspecified	False	CRLF-in-text
+reports/v2c/c1ac/samples/C_FIA01_9875513-04162_en_300dpi.svg	f9aa6c2ba22ed97c032390e70426d1d72b54cbd814aa1d6518577cad073b75f2	13462	0	31	unset	unspecified	False	
+reports/v2c/c1ac/samples/C_FIA01_9875513-04162_zh-TW_300dpi.pdf	2bac243e09ddae95c86373184ac2d7b3847319a22ea46a57cc5b23a21906410b	26237	0	101	unset	unspecified	False	
+reports/v2c/c1ac/samples/C_FIA01_9875513-04162_zh-TW_300dpi.png	9a62680897369ef7683997f62f457e74f787bc6633f18106857be132130530f6	30669	1	92	unset	unspecified	False	CRLF-in-text
+reports/v2c/c1ac/samples/C_FIA01_9875513-04162_zh-TW_300dpi.svg	df2dabbc4d53e1a3fbfe5f30cfc542449faa36172a71d0680075c0202cb84a06	13233	0	30	unset	unspecified	False	
+reports/v2c/c1ac/samples/SAMPLES.tsv	54a813dee7b479c743c03effdea091fbf28b5e777209bde6074d0ddca10b57c2	30597	0	131	unset	unspecified	False	
+reports/v2c/c1ac/state_after.json	ca890e50582eef3f8b2df6681af330fa8e02f1c83e098a0cccbedfa5541505da	349745	0	2731	unset	unspecified	False	
+reports/v2c/c1ac/state_before.json	d503464022970575f1f6e4e80346bf79330ba2c6ad553fe3c5459f59147b51b8	336758	0	2556	unset	unspecified	False	
+reports/v2c/c1ac/state_compare.txt	cdcd27d055f230037c6ae962b872ed48567cb1cd348160d625c0918a9f3a839f	1284	0	24	unset	unspecified	False	
+reports/v2c/c1ac/templates_before.py.bin	92f9fc302d8bd894778f3af2c6e8b3b4286528fb1d9b8d3e94d7ca5f5e16924d	5719	0	141	unset	unspecified	False	
+reports/v2c/c1ac/tools/c1ac_b_baseline.py	7f837771b2390d9b85c86020e832f677a416fc4a009cd3e5a2991d53db13d67f	2229	0	47	unset	unspecified	False	
+reports/v2c/c1ac/tools/c1ac_b_compare.py	7b407afd19ac585b8dae846da6f3eed1e10a8b245be03b260d8dac1386279925	900	0	16	unset	unspecified	False	
+reports/v2c/c1ac/tools/c1ac_files.py	da4936d2deab5e8d3c75328c49e7be590aa339d39700ce6b87ae72b6a3723249	3327	0	63	unset	unspecified	False	secret-word
+reports/v2c/c1ac/tools/c1ac_pytest.py	72fca72725643435c1d98fd8d8c5dd43674e61c091eaaf296da241314ac6b90d	4251	0	80	unset	unspecified	False	
+reports/v2c/c1ac/tools/c1ac_samples.py	48cfe966aaa45c19a0d7a500aa349173d308c3ea7bf9ab4cc1c694ca40ba0eae	8932	0	180	unset	unspecified	False	
+reports/v2c/c1ac/tools/c1ac_state.py	5b9e7dab021e8ee9b5a7b5bf256e0ce9c2c3aed46f8edb4db4b9d081c230c623	3020	0	49	unset	unspecified	False	
+reports/v2c/c1b/C1B_REPORT.md	e78bbee7d8aa06533489bc373903a05a21ec42fa57c6fb15f5f47f26c003c401	12118	1	153	unset	unspecified	False	CRLF-in-text email-like:pas…,use… secret-word
+reports/v2c/c1b/FILES.txt	696a7a70292b1da941a003208920c771647b0625d77ced8ff56adff11348828c	19835	0	135	unset	unspecified	False	secret-word
+reports/v2c/c1b/SHA256SUMS.txt	c17aa7c67a6b3d01ba1814fc8d9f568e5b11cfaa35697ed2079414f6c438d03f	7762	0	73	unset	unspecified	False	
+reports/v2c/c1b/gitattributes/attr_after.json	729baf9045dcf42c27b244dd5e27419fab0a013b130832b35faea0a985243924	911649	0	20384	unset	unspecified	False	
+reports/v2c/c1b/gitattributes/attr_before.json	4d7c19015133e9dad8032ba31d7c81404fc49a52fdbe7308473b41740dccffe1	911757	0	20373	unset	unspecified	False	
+reports/v2c/c1b/gitattributes/attr_compare.txt	ad842f170db2ab6843c131ef4040c42fa964a6de78792be026e7f01d104a60d8	4909	0	58	unset	unspecified	False	
+reports/v2c/c1b/gitattributes/check_attr_precedence.txt	926469a7bf677225ade5ea7228d29e60cfd8440db6753b8c7ddc0b2b74b03372	1426	0	22	unset	unspecified	False	
+reports/v2c/c1b/gitattributes/gitattributes_before.bin	a60cee7f894859fede0b66771dfe1891796d54b6aabe83a59e039facf3330b94	640	0	23	unset	unspecified	False	
+reports/v2c/c1b/regression/pip_check.raw.bin	672aec65a45bed50e70229c70934a7eebf0462595c459b83023027645d57cccf	31	1	1	unset	unspecified	False	
+reports/v2c/c1b/regression/pytest_all.raw.bin	793f0c02125baa859ade942103b10f744cfca94493493761835410f0d5a2ea5a	111499	1386	1386	unset	unspecified	False	email-like:pas…,use… secret-word
+reports/v2c/c1b/regression/pytest_all.txt	dfeb919726421d50f5330e6574346ecf1bdaddb2bbce2d87c66c3317c7d4c010	110113	0	1386	unset	unspecified	False	email-like:pas…,use… secret-word
+reports/v2c/c1b/regression/pytest_labelgen.raw.bin	8904e859eca25606130f0895707e525738928e347aaa07b7d20a966b8afcc8a2	30727	397	397	unset	unspecified	False	
+reports/v2c/c1b/regression/pytest_labelgen.txt	7fb2d4674b41be8331cf11cde08defff6311c254711bdd7d6f586da0f89fbcf2	30330	0	397	unset	unspecified	False	
+reports/v2c/c1b/regression/pytest_v1.raw.bin	7bcd25c3fb2c7fe208edc13eedfaa952263ac528a4cd53d1253c4e37e88dda59	26176	323	323	unset	unspecified	False	email-like:pas…,use… secret-word
+reports/v2c/c1b/regression/pytest_v1.txt	fae724968a6b7a48a6e71c15e254734f98b6e53810394a0d30ff89f01c9da00c	25853	0	323	unset	unspecified	False	email-like:pas…,use… secret-word
+reports/v2c/c1b/regression/pytest_v2.raw.bin	bbc3a49545a2dfbfee47181dfd7a9f9699efe20f2d5a758f19c7c3fbc3177f88	55960	693	693	unset	unspecified	False	email-like:pas…,use… secret-word
+reports/v2c/c1b/regression/pytest_v2.txt	ab52723b768aa09aeee271385d2b4baf7596d35e45871de7823cfefea62e1273	55267	0	693	unset	unspecified	False	email-like:pas…,use… secret-word
+reports/v2c/c1b/regression/regression_summary.txt	7f453ca80f505c201c7673cfad8e7cc10380599afbd3d3f44930e7b3f5e7ba8c	1265	0	18	unset	unspecified	False	
+reports/v2c/c1b/samples/B_FIA01_9875513-04158_en_203dpi.pdf	50bc1de5a2421c3ed6d7165afdf33d9b3f9e94dc03cea92791f66bb6aed66e04	1036670	0	13155	unset	unspecified	False	
+reports/v2c/c1b/samples/B_FIA01_9875513-04158_en_203dpi.png	4544d6a6ad20f7b232ec54b6a35f222e5c55c41dd440cf60ff2a6b16119e0afb	22326	1	57	unset	unspecified	False	CRLF-in-text
+reports/v2c/c1b/samples/B_FIA01_9875513-04158_en_203dpi.svg	553acf8cfc8c2fc5cf964b84eedd986c11b5ebb50e187012fa47e605f196b18d	13748	0	30	unset	unspecified	False	
+reports/v2c/c1b/samples/B_FIA01_9875513-04158_en_300dpi.pdf	055f8d62f9ff2d83c3920d38b8eea7effa9ffaf2ad6638a12e7c510b36fcff78	2263139	0	28680	unset	unspecified	False	
+reports/v2c/c1b/samples/B_FIA01_9875513-04158_en_300dpi.png	0a5be74098a4ca01358a8ed6470e1087eb7d6c0bb1208c9f1075ae35b2f36639	39376	1	116	unset	unspecified	False	CRLF-in-text
+reports/v2c/c1b/samples/B_FIA01_9875513-04158_en_300dpi.svg	de7ea39d397349d4aacb08763b2dc49e3f3306cfaf3a9bce5cbba00eb0fbb3ce	13593	0	30	unset	unspecified	False	
+reports/v2c/c1b/samples/B_FIA01_9875513-04158_en_600dpi.pdf	dc0be707b778ce1d23bc4e244d8d4bb87c4786f3c344d914f0463a62e5bc433d	9045260	0	114530	unset	unspecified	False	
+reports/v2c/c1b/samples/B_FIA01_9875513-04158_en_600dpi.png	a93cabd8046aab306478346bd99170a4d6522dc01459d9a90438def3dd3f4201	90292	2	241	unset	unspecified	False	CRLF-in-text
+reports/v2c/c1b/samples/B_FIA01_9875513-04158_en_600dpi.svg	7f1700d1f5469e7e40cb9344603f2a975c0c5ccdd1a597fe042975677bbd786c	13574	0	30	unset	unspecified	False	
+reports/v2c/c1b/samples/B_FIA01_9875513-04158_zh-TW_300dpi.pdf	1e3a029de526548471a2f8520e27ce7a799b46fea0a908d81240799804460033	2263139	0	28680	unset	unspecified	False	
+reports/v2c/c1b/samples/B_FIA01_9875513-04158_zh-TW_300dpi.png	d4212a1014876e5b58e72ac72782db643d101ea4d55520fac5b8f410b99bda47	39844	1	115	unset	unspecified	False	CRLF-in-text
+reports/v2c/c1b/samples/B_FIA01_9875513-04158_zh-TW_300dpi.svg	d80714a9967740daa2dc34e40b67aaf772e05251ae664e30099852f87d962678	13543	0	30	unset	unspecified	False	
+reports/v2c/c1b/samples/B_FIA01_9875513-04159_en_300dpi.pdf	70dce0dae633f75901e5c57483cfa6ee8af076818d37b88952a6777a2143f32c	2263139	0	28680	unset	unspecified	False	
+reports/v2c/c1b/samples/B_FIA01_9875513-04159_en_300dpi.png	1b28efa309ec410fda263d00c1bb85ab4e21a16e3e2b0556fc706f5eebc8c0e9	32100	1	92	unset	unspecified	False	CRLF-in-text
+reports/v2c/c1b/samples/B_FIA01_9875513-04159_en_300dpi.svg	2a2592e342c1484abffce9f6162c49d87da7bfea07115e103f9c033735f076c1	12324	0	24	unset	unspecified	False	
+reports/v2c/c1b/samples/B_FIA01_9875513-04159_zh-TW_300dpi.pdf	cc611ccae8adbe1b32e9224d37bcad4ea937f72d596a0352bb4b7c65427a7422	2263139	0	28680	unset	unspecified	False	
+reports/v2c/c1b/samples/B_FIA01_9875513-04159_zh-TW_300dpi.png	e884e43f809c6d51dbddef3a615c480e1543f9c3b39c329bd4813d3bc10eb380	33095	1	102	unset	unspecified	False	CRLF-in-text
+reports/v2c/c1b/samples/B_FIA01_9875513-04159_zh-TW_300dpi.svg	1722d094bb804492ae9bbd0d58464d5b3cf4bcb191b602dbb57b062527041a94	12293	0	24	unset	unspecified	False	
+reports/v2c/c1b/samples/B_FIA01_9875513-04160_en_300dpi.pdf	6de6896cea78e4d943b069fafdda74de978aa28d5ad4d7dc0d023513dd4fbab9	2263139	0	28680	unset	unspecified	False	
+reports/v2c/c1b/samples/B_FIA01_9875513-04160_en_300dpi.png	69ca7fe52adcf1086a5eb1d70cf2d4493311ea4e42af96b277f2a5e22ebb8962	21498	1	61	unset	unspecified	False	CRLF-in-text
+reports/v2c/c1b/samples/B_FIA01_9875513-04160_en_300dpi.svg	e7df528c69e7fbfa0abab125a68c0db52f37aa4dd3d06f70c165d65261237d12	11274	0	18	unset	unspecified	False	
+reports/v2c/c1b/samples/B_FIA01_9875513-04160_en_300dpi_show-na.pdf	04d541d9b06699737ac56510e190de2eea7202c18011a6e9cca6bfbd9a23bd7c	2263139	0	28680	unset	unspecified	False	
+reports/v2c/c1b/samples/B_FIA01_9875513-04160_en_300dpi_show-na.png	c5df9901e05a3edf7fef5152d6ace95c96ab0449f91baafb49c0b6460b36dca9	33925	1	119	unset	unspecified	False	CRLF-in-text
+reports/v2c/c1b/samples/B_FIA01_9875513-04160_en_300dpi_show-na.svg	c36649c03240f106e25980f279ab057ee6338c6ee994f132c8802fd3500eebdd	14059	0	32	unset	unspecified	False	
+reports/v2c/c1b/samples/B_FIA01_9875513-04160_zh-TW_300dpi.pdf	f6d1182a63554530563267a0c2aadeef592f1045e6e789571d19251f6069dba8	2263139	0	28680	unset	unspecified	False	
+reports/v2c/c1b/samples/B_FIA01_9875513-04160_zh-TW_300dpi.png	5bb490020ad7493150cd2af9632ad4f0012ff9e7e0acbeb8b250e958c0277e8f	21738	1	54	unset	unspecified	False	CRLF-in-text
+reports/v2c/c1b/samples/B_FIA01_9875513-04160_zh-TW_300dpi.svg	9b805a90d9afb5c5f442af09cba493fa0946caab344d088d0caf54bc5bfe5d8a	11253	0	18	unset	unspecified	False	
+reports/v2c/c1b/samples/B_FIA01_9875513-04160_zh-TW_300dpi_show-na.pdf	d05068d4af0ed8ebe2d6b5ace4a21b9d570fde4b50a7662d1db67bf2aaa95111	2263139	0	28680	unset	unspecified	False	
+reports/v2c/c1b/samples/B_FIA01_9875513-04160_zh-TW_300dpi_show-na.png	7d699695e3ab9678beeda3aee919bda1c166e935ba4baa639196ee04def2ada1	33068	1	90	unset	unspecified	False	CRLF-in-text
+reports/v2c/c1b/samples/B_FIA01_9875513-04160_zh-TW_300dpi_show-na.svg	411ba8d9bba57dedc80f99fb8a38d55dd576eedb001d82785c099e6f4f42e149	14000	0	32	unset	unspecified	False	
+reports/v2c/c1b/samples/B_FIA01_9875513-04161_en_300dpi.pdf	b87801cfb1edef73729b4edab1f4a9ee6502d7b359f6ad316c6e74613907869a	2263139	0	28680	unset	unspecified	False	
+reports/v2c/c1b/samples/B_FIA01_9875513-04161_en_300dpi.png	ec4009b8f5fa7ec7c27f3b47043d39fcc07caee7e78a5de4bcb4595438704a12	23116	1	50	unset	unspecified	False	CRLF-in-text
+reports/v2c/c1b/samples/B_FIA01_9875513-04161_en_300dpi.svg	73bbd2a401603da98b7f49e7345b3648bfe54d4402bdcd0ffd3b55534078081f	11144	0	18	unset	unspecified	False	
+reports/v2c/c1b/samples/B_FIA01_9875513-04161_en_300dpi_none-na-zero.pdf	67bee4628fd0647a83cc2a06c850d2dbd06f3cac20b76ea0b5c16ed14a2456a0	2263139	0	28680	unset	unspecified	False	
+reports/v2c/c1b/samples/B_FIA01_9875513-04161_en_300dpi_none-na-zero.png	55daab0c15d4e685b8ca0eba275464a82c1ac9043fbd5b5dc6e89709590a5936	26969	1	79	unset	unspecified	False	CRLF-in-text
+reports/v2c/c1b/samples/B_FIA01_9875513-04161_en_300dpi_none-na-zero.svg	4abc091d1f49f2d9b5db115ff1de3aa9cc516afe2a5bd8dc00a79a15c49c165f	12127	0	23	unset	unspecified	False	
+reports/v2c/c1b/samples/B_FIA01_9875513-04161_zh-TW_300dpi.pdf	3741f02bff45a36531e0b8abc1b6c163e28ea432f6bcd822c42e88a3844f22d7	2263139	0	28680	unset	unspecified	False	
+reports/v2c/c1b/samples/B_FIA01_9875513-04161_zh-TW_300dpi.png	96873cb930491d1bd6238fee87460ba95ea62c4759dfc1fab5a82da5838c7031	24234	1	70	unset	unspecified	False	CRLF-in-text
+reports/v2c/c1b/samples/B_FIA01_9875513-04161_zh-TW_300dpi.svg	92acb2761ea999adb8693e815f9678e48e66061d154069eb2dc93bbf7ec9ce02	11126	0	18	unset	unspecified	False	
+reports/v2c/c1b/samples/B_FIA01_9875513-04161_zh-TW_300dpi_none-na-zero.pdf	e2965538c6e6901a945a1e8b0ef9d6689680486f68596240b57fa552090e7c86	2263139	0	28680	unset	unspecified	False	
+reports/v2c/c1b/samples/B_FIA01_9875513-04161_zh-TW_300dpi_none-na-zero.png	5995225fb5b5c2352e2d7e6143e1a6fa080fe970718026ee1032d86a977c4638	27180	1	83	unset	unspecified	False	CRLF-in-text
+reports/v2c/c1b/samples/B_FIA01_9875513-04161_zh-TW_300dpi_none-na-zero.svg	18dcec213e83aa40d8eb47c3bf569702f94402b22d3b336e2c09298e43c54144	11903	0	22	unset	unspecified	False	
+reports/v2c/c1b/samples/B_FIA01_9875513-04162_en_300dpi.pdf	1428409c1919c024225b44bd5a574a89652f2c668318c066bb19f21e02a8ecc7	2263139	0	28680	unset	unspecified	False	
+reports/v2c/c1b/samples/B_FIA01_9875513-04162_en_300dpi.png	469cb62ca256983c4c64edf08b8e3f55a2597c343ab39696c1ab5ea7edfa8e16	42973	1	125	unset	unspecified	False	CRLF-in-text
+reports/v2c/c1b/samples/B_FIA01_9875513-04162_en_300dpi.svg	5e4951c0136fadf2aa9399182852a60d0229b6e5c6e2a08d3fee1fd09bab13db	13911	0	32	unset	unspecified	False	
+reports/v2c/c1b/samples/B_FIA01_9875513-04162_zh-TW_300dpi.pdf	fdf52cf6a0383c38446ecf4e4bdc7234caa66ff2e71d0562f4000270d517eee6	2263139	0	28680	unset	unspecified	False	
+reports/v2c/c1b/samples/B_FIA01_9875513-04162_zh-TW_300dpi.png	7c69efe60057618b640e30318f773827b844488d5186eeae69be496fee645f04	44001	2	132	unset	unspecified	False	CRLF-in-text
+reports/v2c/c1b/samples/B_FIA01_9875513-04162_zh-TW_300dpi.svg	253d490a9b5038fd07e52d4c1efd3747bb5229b0657d58289100cb78b559daec	13863	0	32	unset	unspecified	False	
+reports/v2c/c1b/samples/SAMPLES.tsv	92cf201fcff840efc95b3ab02db034c062669d94371224c12bb4d88ea4c7061c	18479	0	67	unset	unspecified	False	
+reports/v2c/c1b/state_after.json	34e54a6f455b3468c8adb19e874e61858f4cbb8b7a8d42ba2c068bfba7186040	332689	0	2496	unset	unspecified	False	
+reports/v2c/c1b/state_compare.txt	face4d96d261d0b7c7e0bd6259f49ac289d12ac2c5a63d5c73df8ca8b269349c	5433	0	14	unset	unspecified	False	
+reports/v2c/c1b/tools/c1b_files.py	33a772e8db9edebb3a626bdef1fe5378c0a63e3b75c5abad3be5bf3ee095cd76	3306	0	63	unset	unspecified	False	secret-word
+reports/v2c/c1b/tools/c1b_gitattr.py	b77344be5474674dee3eada13f633f516f51bd5d1f04bca520511bf16a18da4b	5472	0	86	unset	unspecified	False	
+reports/v2c/c1b/tools/c1b_pytest.py	31def8450bc8f9426d3b33dea9cdca746c9f316df74166f6c07f37453b1b1376	4199	0	76	unset	unspecified	False	
+reports/v2c/c1b/tools/c1b_samples.py	3c5eab2f7ab1d20b29270d4113bc5f05f1523234048a7a0f9a0667c9a286ed5c	4638	0	81	unset	unspecified	False	
+reports/v2c/c1b/tools/c1b_state.py	2b74deadc1eec0e5464e3b356ab3c20530d32193d475b4af5aaa80ea1920e881	2547	0	37	unset	unspecified	False	
+reports/v2c/c1b_optimization/C1B_PDF_OPTIMIZATION_REPORT.md	9828f887ea6a8232571ff8b48e9461cdac7015a583dbcc75f120b366cab28c6f	10474	0	142	unset	unspecified	False	
+reports/v2c/c1b_optimization/COMPARISON.tsv	ceabdecbf17ee576d7a4784e20273e2094edde85877bab5a34029ff02fdb281f	6187	0	28	unset	unspecified	False	
+reports/v2c/c1b_optimization/FILES.txt	24993c5857717bc9b5da5bd5f2530cf31fb5b31059f2653f51223a28531566d7	29138	0	189	unset	unspecified	False	secret-word
+reports/v2c/c1b_optimization/ORIGINAL_SAMPLES_SHA256.txt	6721ca5586fef4205b52904d6522e29d26a23455080ed00843229ed7358992c4	5163	0	49	unset	unspecified	False	
+reports/v2c/c1b_optimization/RENDERING_before.md.bin	1feb85eb95d81bc25053d4eba28c85eb723f00d822afef71a9b76db4fd270966	6570	0	93	unset	unspecified	False	
+reports/v2c/c1b_optimization/SHA256SUMS.txt	603255a854701bfb13feb1640fc396f10f12f7c638ba047dfc3d1911be53499a	5180	0	52	unset	unspecified	False	
+reports/v2c/c1b_optimization/changes.diff	e074e4ec1e074952d7692b67e82fc45a677efeef416f3c5510e403d0e54dab0b	17669	0	317	unset	unspecified	False	
+reports/v2c/c1b_optimization/output_check_before.py.bin	4c56dd16461fece97b9a3986cc811ba3ee2e3b1a8a4a225874705e5d00814fc7	3777	0	91	unset	unspecified	False	
+reports/v2c/c1b_optimization/regression/pip_check.raw.bin	672aec65a45bed50e70229c70934a7eebf0462595c459b83023027645d57cccf	31	1	1	unset	unspecified	False	
+reports/v2c/c1b_optimization/regression/pytest_all.raw.bin	10e33f6b95861069ce3eddc31f504c7c5352b22ee179bed406fe904720bb8a33	113849	1411	1411	unset	unspecified	False	email-like:pas…,use… secret-word
+reports/v2c/c1b_optimization/regression/pytest_all.txt	2a100d00b7e5b1839368f2872caa4462532c0ec5cf82c157af332efdbf699da4	112438	0	1411	unset	unspecified	False	email-like:pas…,use… secret-word
+reports/v2c/c1b_optimization/regression/pytest_labelgen.raw.bin	bac5af4e8717bcc609b71d0e427551e4142368b7e67203c549192021e3f9347b	33008	422	422	unset	unspecified	False	
+reports/v2c/c1b_optimization/regression/pytest_labelgen.txt	67f9eb1a62463b13f76f92c2620d4a99c135a2425e6aed8ea27ae069f6c88bd1	32586	0	422	unset	unspecified	False	
+reports/v2c/c1b_optimization/regression/pytest_v1.raw.bin	6fa00377dbbb2c3dfe754a994ea984bd08d497a6ff09b4860eec3c243db386b1	26200	323	323	unset	unspecified	False	email-like:pas…,use… secret-word
+reports/v2c/c1b_optimization/regression/pytest_v1.txt	f5e99239270b94a64964feeb0103739dd813c29991a6053a20da29ed81b8088a	25877	0	323	unset	unspecified	False	email-like:pas…,use… secret-word
+reports/v2c/c1b_optimization/regression/pytest_v2.raw.bin	9bc613d50f4d991a148cdf8f44a2c67f384394b2327d436e70f351dc3aba9bf8	56005	693	693	unset	unspecified	False	email-like:pas…,use… secret-word
+reports/v2c/c1b_optimization/regression/pytest_v2.txt	9e98c6c6de30fd1d235da44fe4f4e1b4be06c17fb99c782f46d3ce52a97fd44e	55312	0	693	unset	unspecified	False	email-like:pas…,use… secret-word
+reports/v2c/c1b_optimization/regression/regression_summary.txt	853a5a4dc29232e32a9d90d652ac96389fe5154131558cd96a7dd32f44d6a3b6	1265	0	18	unset	unspecified	False	
+reports/v2c/c1b_optimization/regression_run2/pip_check.raw.bin	672aec65a45bed50e70229c70934a7eebf0462595c459b83023027645d57cccf	31	1	1	unset	unspecified	False	
+reports/v2c/c1b_optimization/regression_run2/pytest_all.raw.bin	6a11f051bbcc16a89241d97a7d93c39995e925c167787917b8b926c1efec5898	114083	1411	1411	unset	unspecified	False	email-like:pas…,use… secret-word
+reports/v2c/c1b_optimization/regression_run2/pytest_all.txt	2ffef45e5936ae31128d090304ff622a028645a5c17537ff81a929a09e101e59	112672	0	1411	unset	unspecified	False	email-like:pas…,use… secret-word
+reports/v2c/c1b_optimization/regression_run2/pytest_labelgen.raw.bin	41b77a4f297bdd2b55c3bb8fd727fddc56b06e290657f8f22674be6a3c56c930	33008	422	422	unset	unspecified	False	
+reports/v2c/c1b_optimization/regression_run2/pytest_labelgen.txt	8bf09bff58c2eedf1511565592cd40db019f369358d91f5ffbcc9e0241a3920d	32586	0	422	unset	unspecified	False	
+reports/v2c/c1b_optimization/regression_run2/pytest_v1.raw.bin	e5ae1cdac9aa9971146d6217de03686953bfda88a74084e19deddfd66b7afb67	26282	323	323	unset	unspecified	False	email-like:pas…,use… secret-word
+reports/v2c/c1b_optimization/regression_run2/pytest_v1.txt	f4ae417e71dfeff9d1a2538e87dad9c2ac9accecd214bd876c028117c388635e	25959	0	323	unset	unspecified	False	email-like:pas…,use… secret-word
+reports/v2c/c1b_optimization/regression_run2/pytest_v2.raw.bin	59337b8fed8db02fd6a4b3cc498d3fb0b590583b0499a1e387cd68aa5b7ee7ff	56157	693	693	unset	unspecified	False	email-like:pas…,use… secret-word
+reports/v2c/c1b_optimization/regression_run2/pytest_v2.txt	f70cd1ad4369d14962110785440a1985532e2b2272e6feb4ab33c52fc05c7f78	55464	0	693	unset	unspecified	False	email-like:pas…,use… secret-word
+reports/v2c/c1b_optimization/regression_run2/regression_summary.txt	47ef1f88c4da2184ab440233770ce2f411ebfe01786e365467a830de77ac3499	1377	0	19	unset	unspecified	False	
+reports/v2c/c1b_optimization/render_pdf_before.py.bin	2f9fc9538417d602439b48b0e447739b9a18b8e8cf9a3358df24b2531b18f847	1308	0	28	unset	unspecified	False	
+reports/v2c/c1b_optimization/samples/B_FIA01_9875513-04158_en_203dpi.pdf	bb542ef5659c258a6063b3b3268e6920727100c070c2c547bc844694ceb2c2da	20005	0	91	unset	unspecified	False	
+reports/v2c/c1b_optimization/samples/B_FIA01_9875513-04158_en_300dpi.pdf	f762c3d187f4e37b86313af737eff6135bb588df0456d811eef74d6173a06669	35240	0	134	unset	unspecified	False	
+reports/v2c/c1b_optimization/samples/B_FIA01_9875513-04158_en_600dpi.pdf	9c89645533f11aced9b0cde2865a93930111d73a842a922e93b2f9279adbc366	80057	0	212	unset	unspecified	False	
+reports/v2c/c1b_optimization/samples/B_FIA01_9875513-04158_zh-TW_300dpi.pdf	20d5ee6db3be9fa9d796261b2168ae1f8d393a54e064f24fe2ec00def163305d	34209	0	113	unset	unspecified	False	
+reports/v2c/c1b_optimization/samples/B_FIA01_9875513-04159_en_300dpi.pdf	68fbc84925396f799bd59c873fb7df76412c23576b1e4671a7cd11ee7f6a8860	28367	0	100	unset	unspecified	False	
+reports/v2c/c1b_optimization/samples/B_FIA01_9875513-04159_zh-TW_300dpi.pdf	b71c2f722571bff099e41540af6308241ae6f4a252aa74aeff87e208ff068829	28365	0	120	unset	unspecified	False	
+reports/v2c/c1b_optimization/samples/B_FIA01_9875513-04160_en_300dpi.pdf	b24e69b70fc6dddf6d94f7a0c86abdf2d4c239009dcfb146393beb22498edd6a	18677	0	81	unset	unspecified	False	
+reports/v2c/c1b_optimization/samples/B_FIA01_9875513-04160_en_300dpi_show-na.pdf	2f9ccf1e9b48b403c3ec8ed40b84a0c29e29b74ce4a085dd2722d9632d56895e	30687	0	125	unset	unspecified	False	
+reports/v2c/c1b_optimization/samples/B_FIA01_9875513-04160_zh-TW_300dpi.pdf	80a7ae94ab34b098aa1ffe643f0cde42cb1f8d57aaecbab932ff0c711c6b4b97	18305	0	73	unset	unspecified	False	
+reports/v2c/c1b_optimization/samples/B_FIA01_9875513-04160_zh-TW_300dpi_show-na.pdf	f344e057899488fc9e7d4d973133bcbf5cd3f6a4921c8c706e07caffb6f6e582	28637	1	124	unset	unspecified	False	CRLF-in-text
+reports/v2c/c1b_optimization/samples/B_FIA01_9875513-04161_en_300dpi.pdf	79b893108c7dbc6fa1c6a3b16243cd93b7d0447df6686e5ac4be4fac3f8297cb	19879	1	83	unset	unspecified	False	CRLF-in-text
+reports/v2c/c1b_optimization/samples/B_FIA01_9875513-04161_en_300dpi_none-na-zero.pdf	2e15c25bc2522dcd278b9d80ef873fb7b97c6ed5cf0f7117e6d32d2073b94128	23354	0	78	unset	unspecified	False	
+reports/v2c/c1b_optimization/samples/B_FIA01_9875513-04161_zh-TW_300dpi.pdf	53d4ec5bb2bf3b7bba3dd9145ca05de6cc71381ab9c7f58e1041650dc09ecb12	20297	0	85	unset	unspecified	False	
+reports/v2c/c1b_optimization/samples/B_FIA01_9875513-04161_zh-TW_300dpi_none-na-zero.pdf	9489cd2599cae64372a92ff5f4fcffc6f97964f255d0b326072751b0d837a443	23009	1	108	unset	unspecified	False	CRLF-in-text
+reports/v2c/c1b_optimization/samples/B_FIA01_9875513-04162_en_300dpi.pdf	1f8d64c4cae7c0220ee8b77b73ff3fe933eb6061d729cefd126b1d087fbb7fad	38714	1	154	unset	unspecified	False	CRLF-in-text
+reports/v2c/c1b_optimization/samples/B_FIA01_9875513-04162_zh-TW_300dpi.pdf	e3d842d2ae88e6e29245f60a22a3393e0f2f5a7ad61c23bf930d923117018e76	38598	0	134	unset	unspecified	False	
+reports/v2c/c1b_optimization/state_after.json	f1719b394475eccc23e11a113173ec5414ac78ae778a93d34225db51984d21c4	336417	0	2550	unset	unspecified	False	
+reports/v2c/c1b_optimization/state_before.json	c6269b14d6dece60ba525a9f66b298dde5c6120806d69b1fe32f3f3f0c7864d2	332932	0	2502	unset	unspecified	False	
+reports/v2c/c1b_optimization/state_compare.txt	f3269a4632f26d897c64ee723e57912b2e73a79bc18e01b9ad8279332a46dd4c	898	0	17	unset	unspecified	False	
+reports/v2c/c1b_optimization/test_render_b_before.py.bin	63cf563f653fd3c736007c6f3b6b17644421d8e10eba44724bf3d78877002c86	13160	0	260	unset	unspecified	False	
+reports/v2c/c1b_optimization/tools/c1bopt_files.py	52c7174467fb9696e4aee9d076558e2feeafd3c5219dc3be132aec7d6f1cc5e3	3351	0	63	unset	unspecified	False	secret-word
+reports/v2c/c1b_optimization/tools/c1bopt_pytest.py	3b0858d0e4863d48e714d37b548ff7aebe17066a565f88854d2173f37818fe47	4635	0	82	unset	unspecified	False	
+reports/v2c/c1b_optimization/tools/c1bopt_samples.py	bce9cc352af03d0a2df007a4437cc57767dd85f512de2f830a800d843aaa42ac	6287	0	108	unset	unspecified	False	
+reports/v2c/c1b_optimization/tools/c1bopt_state.py	788a370708def438ecd0aa3a41380550c4294b4977f97cf0f77bb6f301d7e952	2751	0	41	unset	unspecified	False	
+reports/v2c/c2/C2_REPORT.md	ec8999596bcb4afd1087e03a62db00e89e3f66a6df549b182b562dfee34e7811	8910	0	131	unset	unspecified	False	secret-word
+reports/v2c/c2/DESIGN_before.md.bin	8fd709e0b602ad0527b3c4e9dedb6e34e40fb19d7d09c5f319357274c3bea3b9	13146	0	204	unset	unspecified	False	
+reports/v2c/c2/baselines.txt	8e2a5e482353c043996c5e1b5eff731bb51f12c068ef89becaa602e064ce8dd4	1687	0	19	unset	unspecified	False	
+reports/v2c/c2/changes_DESIGN.diff	59ffb2d533b69f3077b36333b1aac75ef379c0f63692788407291e65f6d11f29	1279	0	21	unset	unspecified	False	
+reports/v2c/c2/consistency.tsv	747053f7076ee4dd8cacfc7cd2965477393ff87e91cbb32fdd44e05b902f0f6d	5990	0	54	unset	unspecified	False	
+reports/v2c/c2/regression/pip_check.raw.bin	672aec65a45bed50e70229c70934a7eebf0462595c459b83023027645d57cccf	31	1	1	unset	unspecified	False	
+reports/v2c/c2/regression/pytest_all.raw.bin	a68f5c2c0beab5c7e2cd17c82aac23e36c5128c52e35fd3eee37e8d11fc55d9e	137272	1665	1665	unset	unspecified	False	email-like:pas…,use… secret-word
+reports/v2c/c2/regression/pytest_all.txt	545d1418cc2684a7e245b78cac0a5fabf8e16daf39ebbce27d503660b5846ae5	135607	0	1665	unset	unspecified	False	email-like:pas…,use… secret-word
+reports/v2c/c2/regression/pytest_labelgen.raw.bin	a5356aafb41d782d981bfc30cce65997d2fe49bfa5b6f44a0620543a9eef9473	57017	682	682	unset	unspecified	False	
+reports/v2c/c2/regression/pytest_labelgen.txt	d61293fdf3fc4e28acbeb11649a39d15806dcb3fcb274272815df57134313c64	56335	0	682	unset	unspecified	False	
+reports/v2c/c2/regression/pytest_v1.raw.bin	e6d27c73f923c5ef6fff75e43d165147e1ee03292995b6e2c9159096d022bc6c	26168	323	323	unset	unspecified	False	email-like:pas…,use… secret-word
+reports/v2c/c2/regression/pytest_v1.txt	fd48960306738b3d32e2fd5a5bdd079663a81d9bd3806ebad0d7a292b738c216	25845	0	323	unset	unspecified	False	email-like:pas…,use… secret-word
+reports/v2c/c2/regression/pytest_v2.raw.bin	7f9fc4db5becf96bb6c1c439e9ffc7b7f5adeeec2e83dd2d670a8aafdbd903d4	55945	693	693	unset	unspecified	False	email-like:pas…,use… secret-word
+reports/v2c/c2/regression/pytest_v2.txt	03bf4bb744980fad6e13f058b09c8c8724a7e095fd6920dfd1457b85635a8b4d	55252	0	693	unset	unspecified	False	email-like:pas…,use… secret-word
+reports/v2c/c2/regression/regression_summary.txt	5fb4bec691ca355ce6d8e67ac667a68d8f366c4f1a9f2f4f890de913aae7f057	1404	0	18	unset	unspecified	False	
+reports/v2c/c2/security_probe.tsv	0fc4f493a898ef4b6a46c3774510d6cef7a5f908d3e91351da3e41aff1cea372	1689	0	26	unset	unspecified	False	
+reports/v2c/c2/state_after.json	946cd6dd106ed785a63526c97c51ac2c9c57ce498aa800b4ef863bef70382a87	351322	0	2768	unset	unspecified	False	
+reports/v2c/c2/state_before.json	1af47e4c89327d756568bd15ac126a73e057c79dc5aa2283935ae83f33865a92	350035	0	2738	unset	unspecified	False	
+reports/v2c/c2/state_compare.txt	a4feedadf5b506c0178580d7a2967cca80167f4c9da20e4ac5ed41e64c38d5d6	1224	0	13	unset	unspecified	False	
+reports/v2c/c2/tools/c2_evidence.py	a2a6315846d55ef27d63fe71191d34db1d4c3a0f010aecdf1b2767a173ae9cf4	11916	0	219	unset	unspecified	False	
+reports/v2c/c2/tools/c2_files.py	a0f456034ef1005d62f71b4f69bb0e5622fb4ce738e34e437b7d4372423573fe	3306	0	63	unset	unspecified	False	secret-word
+reports/v2c/c2/tools/c2_pytest.py	d8024b7f346ea36df448cca56aa1e05b7540a6f53ff0d06da12607cf3b6dc69b	4654	0	85	unset	unspecified	False	
+reports/v2c/c2/tools/c2_state.py	e26c7413653a462c9a418083bbacfbc3f2e01e66422c3b511857a2c973e3e0ea	3134	0	50	unset	unspecified	False	
+
+labelgen __pycache__ dirs: 4; ignored by .gitignore: True
+files: 404; text files with CRLF: 80; .bin files: 41; git-ignored: 0

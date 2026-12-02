@@ -1,0 +1,8 @@
+path	git_status	bytes	sha256	note
+README.md	 M	26375	60f2450c05d63f2b5f4ed8d1cc5645b9bc2fa3f70f87efdf32b22afd6417ee69	approved C6-C2 change
+labelgen/docs/BATCH.md	??	14946	45d685e3a362f999909d66c71b4434e2ba4cb0533735a12535c1914be446ea0f	as is (== C6-C1)
+labelgen/docs/DESIGN.md	??	17196	d688f1ac1abf2c32c748cb54dba8d652ea807959ed4cd48ec5f76049ba1d3214	as is (== C6-C1)
+labelgen/docs/PRINT.md	??	10174	eac98069a6b1d660c27eb19725e3081d08d2b3fce91fa42bc0f146b8d949af7a	approved C6-C2 change
+labelgen/docs/RENDERING.md	??	10757	a7f6dbec576efa90e1622cf7f62326061bd25695e2d7353007f856d124d5866e	as is (== C6-C1)
+labelgen/docs/TEMPLATES_AC.md	??	4701	e6660596a1e40b31f5259c6de52d260dfd5e467c836e905359e134cb4d94d03d	as is (== C6-C1)
+labelgen/docs/WEB.md	??	23932	ee0a572b4e8bf054a930d3e53a45e55b03ef5fa8bdcebf29e7298957b25e5a2f	as is (== C6-C1)
