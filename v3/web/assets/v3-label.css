@@ -1,0 +1,259 @@
+/* FIA01 V2 Demo - mobile-first card label page. No external fonts, CDN or JavaScript.
+   Layout: <600px single column (phone) / 600-959px single column centered / >=960px two columns.
+   Fields: name on top, value below. Real values are dark and bold; N/A is lighter but readable. */
+
+:root {
+  --bg: #eef4f2;          /* pale grey-green page background */
+  --surface: #ffffff;
+  --text: #17262b;
+  --label: #5d6d72;       /* field names */
+  --muted: #687579;       /* N/A / NONE: lighter than values, still >= 4.5:1 on white */
+  --line: #dfe8e5;
+  --teal: #0b7a70;        /* card titles (>= 4.5:1 on white) */
+  --brand: #17262b;
+  --notice-bg: #fff6db;
+  --notice-text: #6b4e00;
+  --radius: 14px;
+  --page-narrow: 640px;
+  --page-wide: 1040px;
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans TC",
+    "PingFang TC", "Microsoft JhengHei", sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.icon { width: 20px; height: 20px; flex: none; color: var(--label); }
+.icon-small { width: 16px; height: 16px; }
+
+/* Header */
+.site-header {
+  background: var(--surface);
+  border-bottom: 1px solid var(--line);
+}
+
+.site-header-inner,
+.page,
+.site-footer {
+  width: 100%;
+  margin: 0 auto;
+  padding-left: 16px;
+  padding-right: 16px;
+}
+
+.site-header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding-top: 12px;
+  padding-bottom: 12px;
+}
+
+.brand {
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--brand);
+}
+
+.brand.small { font-size: 1rem; }
+
+.subtitle { color: var(--label); font-size: 0.875rem; }
+
+/* Language dropdown (details/summary, no JavaScript) */
+.lang-menu { position: relative; }
+
+.lang-menu summary {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  padding: 6px 12px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  cursor: pointer;
+  list-style: none;
+  color: var(--text);
+  font-size: 0.875rem;
+  white-space: nowrap;
+}
+
+.lang-menu summary::-webkit-details-marker { display: none; }
+
+.lang-list {
+  position: absolute;
+  right: 0;
+  z-index: 10;
+  min-width: 140px;
+  margin: 4px 0 0;
+  padding: 4px 0;
+  list-style: none;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.lang-list a {
+  display: block;
+  padding: 10px 14px;
+  color: var(--text);
+  text-decoration: none;
+}
+
+.lang-list a:hover,
+.lang-list a:focus { background: var(--bg); }
+.lang-list a[aria-current="true"] { font-weight: 700; color: var(--teal); }
+
+/* Demo notice */
+.demo-notice {
+  margin: 0;
+  padding: 8px 16px;
+  background: var(--notice-bg);
+  color: var(--notice-text);
+  font-size: 0.875rem;
+  text-align: center;
+}
+
+/* V2-B: Mock Data notice = second line of the Demo banner (same banner style) */
+.demo-notice .mock-notice { display: block; }
+
+/* Page */
+.page { padding-top: 16px; padding-bottom: 16px; }
+
+.cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+}
+
+.info-card {
+  background: var(--surface);
+  border-radius: var(--radius);
+  padding: 18px 20px 8px;
+  min-width: 0;
+  box-shadow: 0 1px 3px rgba(23, 38, 43, 0.06);
+}
+
+.info-card-title {
+  margin: 0 0 10px;
+  font-size: 1.0625rem;
+  font-weight: 700;
+  color: var(--teal);
+}
+
+/* Fields: name on top, value below, no row dividers */
+.fields { margin: 0; }
+
+.field { padding: 0 0 14px; }
+
+.field dt {
+  margin: 0 0 2px;
+  color: var(--label);
+  font-size: 0.8125rem;
+}
+
+.field dd {
+  margin: 0;
+  color: var(--text);
+  font-size: 1.0625rem;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Main value of the page: Product Type */
+.field-primary dd {
+  font-size: 1.75rem;
+  line-height: 1.2;
+  letter-spacing: 0.01em;
+}
+
+.field dd.value-empty {
+  color: var(--muted);
+  font-weight: 400;
+}
+
+.value-list { margin: 0; padding: 0; list-style: none; }
+
+/* V2-B data: long text keeps its line breaks and reads as a paragraph; list items get a small gap */
+.field dd[data-state="value"] { white-space: pre-line; }
+.field dd[data-field="disposal_recycling"][data-state="value"] { font-weight: 500; line-height: 1.6; }
+.value-list li + li { margin-top: 6px; }
+
+/* Error card */
+.error-card { padding-bottom: 18px; }
+.error-card .error-title { margin: 0; font-size: 1.25rem; font-weight: 700; }
+.error-card .error-body { margin: 4px 0 0; color: var(--label); }
+.error-card .fields { margin-top: 14px; }
+
+/* Footer */
+.site-footer {
+  padding-top: 16px;
+  padding-bottom: 24px;
+  color: var(--label);
+  font-size: 0.875rem;
+  text-align: center;
+}
+
+/* 600-959px: single column, centered */
+@media (min-width: 600px) {
+  .site-header-inner,
+  .page,
+  .site-footer { max-width: var(--page-narrow); }
+  .page { padding-top: 24px; }
+}
+
+/* >=960px: two columns */
+@media (min-width: 960px) {
+  .site-header-inner,
+  .page,
+  .site-footer { max-width: var(--page-wide); }
+  .cards { grid-template-columns: 1fr 1fr; gap: 16px; align-items: start; }
+}
+
+
+/* ---------------------------------------------------------------------------------------------
+   V3 CSR additions (V3-P4). Everything above this line is an exact copy of v2/app/static/css/label.css.
+   --------------------------------------------------------------------------------------------- */
+
+/* Loading / error state text inside <main> */
+.state-message {
+  margin: 0;
+  padding: 18px 20px;
+  background: var(--surface);
+  border-radius: var(--radius);
+  color: var(--label);
+  box-shadow: 0 1px 3px rgba(23, 38, 43, 0.06);
+}
+
+.page[aria-busy="true"] .state-message { color: var(--label); }
+
+/* Manual retry (no automatic retry, no polling) */
+.retry-button {
+  margin-top: 14px;
+  min-height: 44px;
+  padding: 8px 18px;
+  border: 1px solid var(--teal);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--teal);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.retry-button:hover,
+.retry-button:focus { background: var(--bg); }
+
+.retry-button:disabled { opacity: 0.6; cursor: default; }
