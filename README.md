@@ -47,7 +47,7 @@ FIA01/
 ├── requirements.txt        共用 Runtime 套件（固定版本）
 ├── requirements-dev.txt    共用 Runtime + 測試套件（固定版本）
 ├── requirements-lock.txt   共用完整 pip freeze 結果
-├── pytest.ini              測試設定（testpaths = v1/tests v2/tests labelgen/tests）
+├── pytest.ini              測試設定（testpaths = v1/tests v2/tests labelgen/tests v3/tests v3/web/tests；Full 1826 項）
 ├── v1/                     V1 Demo 獨立程式（已驗收，維持不變）
 │   ├── app/                main.py（路由、錯誤處理）· config.py · models.py · repository.py · i18n.py
 │   │                       templates/ base.html label.html error.html · static/css/label.css
@@ -63,6 +63,10 @@ FIA01/
 │   ├── web/                Web 介面（FastAPI）：app.py · service.py · models.py · i18n.py · templates/ · static/
 │   ├── tests/              Label Generator 測試（904 項）
 │   └── docs/               DESIGN · RENDERING · TEMPLATES_AC · WEB · BATCH · PRINT
+├── v3/                     V3 JSON API 及 CSR Frontend（唯讀使用 v2.app 的資料模型與 Repository）
+│   ├── app/ · tests/       Backend API；V3 Backend 測試（201 項）
+│   ├── web/                Frontend：site.py · page.html · assets/；tests/ Python 測試（150 項）；jstests/ JavaScript 測試（26 項，Node 內建測試，不計入 pytest）
+│   └── docs/               API.md · FRONTEND.md
 ├── tools/
 │   └── gen_qr.py           跨版本共用的 QR Code Generator（獨立單一檔案）
 ├── output/                 QR Code 輸出（不納入版本管理）
@@ -305,12 +309,14 @@ python -m venv .venv
 .venv\Scripts\python.exe -m pytest labelgen/tests -q                      # Labelgen：904 passed
 .venv\Scripts\python.exe -m pytest v1/tests v2/tests labelgen/tests -q    # V2-C Baseline：1475 passed
 .venv\Scripts\python.exe -m pytest v3/tests -q                            # V3 Backend：201 passed
-.venv\Scripts\python.exe -m pytest -q                                     # V3 Full Regression：1676 passed
+.venv\Scripts\python.exe -m pytest v3/web/tests -q                        # V3 Frontend（Python）：150 passed
+.venv\Scripts\python.exe -m pytest -q                                     # Full Regression：1826 passed（V3-A 1676＋150）
 .venv\Scripts\python.exe -m pip check
 ```
 
-`pytest.ini` 的 testpaths 包含 `v1/tests v2/tests labelgen/tests v3/tests`，所以不指定路徑的 `pytest -q`
-是 V3 Full Regression（1475＋201＝1676）；V2-C Baseline 1475 請以明確路徑執行。
+`pytest.ini` 的 testpaths 包含 `v1/tests v2/tests labelgen/tests v3/tests v3/web/tests`，所以不指定路徑的 `pytest -q`
+是 Full Regression（1475＋201＋150＝1826）；V2-C Baseline 1475、V3-A 1676（`v1/tests v2/tests labelgen/tests v3/tests`）請以明確路徑執行。
+V3 Frontend 的 JavaScript 測試（26 項）以 Node 內建測試執行，獨立統計，不計入 pytest。
 
 Label Generator 的測試只使用預設路徑的字型（不讀取 `FIA01_LABELGEN_FONT`）；字型不存在時相關測試直接 FAIL，不會 SKIP。
 
@@ -448,8 +454,25 @@ V1、V2、Label Generator 都沒有修改。
 ```powershell
 .venv\Scripts\python.exe -m pytest v3/tests -q                            # V3 Backend：201 passed
 .venv\Scripts\python.exe -m pytest v1/tests v2/tests labelgen/tests -q    # V2-C Baseline：1475 passed
-.venv\Scripts\python.exe -m pytest -q                                     # V3 Full Regression：1676 passed
+.venv\Scripts\python.exe -m pytest -q                                     # Full Regression：1826 passed（V3-A 1676＋V3 Frontend 150）
 ```
 
 `pytest.ini` 的 testpaths 已加入 `v3/tests`，所以不指定路徑的 `pytest -q` 會包含 V3 測試；
 V2-C Baseline 1475 請以上面第二行的明確路徑執行。
+
+### V3 CSR Frontend（V3-P4，開發中）
+
+瀏覽器端產生的電子產品資訊頁：伺服器只回傳固定 HTML 外殼，瀏覽器以 Fetch API 呼叫 V3 API 取得 JSON 後呈現，
+畫面沿用 V2（8 張卡片、EN／zh-TW、RWD）。說明見 `v3/docs/FRONTEND.md`。
+
+- Frontend 整合入口 `v3.web.site:app`（API＋頁面＋靜態資源，同源）；純 Backend 入口 `v3.app.main:app` 不變。
+- 啟動（專案根目錄，只綁定 127.0.0.1，停止按 Ctrl+C）：
+  `.venv\Scripts\python.exe -m uvicorn v3.web.site:app --host 127.0.0.1 --port 8003 --no-server-header`
+- 頁面：`http://127.0.0.1:8003/v3/{ProductType}/{ProductSN}`（例：`/v3/FIA01/9875513-04158?lang=zh-TW`）。
+- 不使用前端框架、npm；Node.js 只用來執行 JavaScript 單元測試。
+
+```powershell
+.venv\Scripts\python.exe -m pytest v3/web/tests -q                                    # V3 Frontend（Python）
+& "C:\Program Files\nodejs\node.exe" --test v3/web/jstests/core.test.cjs                  # V3 Frontend（JavaScript，獨立統計）
+.venv\Scripts\python.exe -m pytest -q                                                 # Full：1826（1676＋V3 Frontend 150）
+```
