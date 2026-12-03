@@ -28,3 +28,6 @@ requirements*.txt text eol=lf
 
 # V2-C evidence — preserve original bytes
 reports/v2c/** -text !eol
+
+# V3 source
+v3/** text=auto eol=lf
