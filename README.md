@@ -300,12 +300,17 @@ python -m venv .venv
 ## 執行測試
 
 ```powershell
-.venv\Scripts\python.exe -m pytest v1/tests -q        # V1：199 passed
-.venv\Scripts\python.exe -m pytest v2/tests -q        # V2：372 passed
-.venv\Scripts\python.exe -m pytest labelgen/tests -q  # Labelgen：904 passed
-.venv\Scripts\python.exe -m pytest -q                 # 完整：1475 passed
+.venv\Scripts\python.exe -m pytest v1/tests -q                            # V1：199 passed
+.venv\Scripts\python.exe -m pytest v2/tests -q                            # V2：372 passed
+.venv\Scripts\python.exe -m pytest labelgen/tests -q                      # Labelgen：904 passed
+.venv\Scripts\python.exe -m pytest v1/tests v2/tests labelgen/tests -q    # V2-C Baseline：1475 passed
+.venv\Scripts\python.exe -m pytest v3/tests -q                            # V3 Backend：201 passed
+.venv\Scripts\python.exe -m pytest -q                                     # V3 Full Regression：1676 passed
 .venv\Scripts\python.exe -m pip check
 ```
+
+`pytest.ini` 的 testpaths 包含 `v1/tests v2/tests labelgen/tests v3/tests`，所以不指定路徑的 `pytest -q`
+是 V3 Full Regression（1475＋201＝1676）；V2-C Baseline 1475 請以明確路徑執行。
 
 Label Generator 的測試只使用預設路徑的字型（不讀取 `FIA01_LABELGEN_FONT`）；字型不存在時相關測試直接 FAIL，不會 SKIP。
 
@@ -423,3 +428,28 @@ F-17 Atomic Write／資料版本管理 · F-18 其他 UL 狀態 ·
 F-19 Starlette TestClient／httpx 棄用及未來套件相容性評估 ·
 F-20 StaticFiles 路由轉址行為及 D-15 HTTP Response Status 驗證一致性
 （V1 Demo 接受 `GET /static` 回 HTTP 307 轉址至 `/static/` 後回 HTTP 404 的既有行為）。
+
+## V3 Backend API（V3-P2，開發中）
+
+V3 是獨立的 `v3/` 套件，提供唯讀 JSON API，作為後續 V3 CSR 驗證頁的資料來源。
+V1、V2、Label Generator 都沒有修改。
+
+- Endpoint：`GET /api/v1/labels/{ProductType}/{ProductSN}`、`GET /api/v1/health`（只表示服務存活）。
+- 公開 26 個白名單欄位（不含 `ul_number`、`ul_info`），回應格式 `{ok, api_version: "v1", data}`；
+  錯誤格式 `{ok: false, error: {code, message}}`。完整 Contract 見 `v3/docs/API.md`。
+- 資料：沿用 V2 資料模型、讀取驗證程式和 `v2/data/products.json`（或 `FIA01_V2_DATA_FILE`），不複製資料。
+- Port 8003，只綁定 127.0.0.1。啟動（專案根目錄，停止按 Ctrl+C）：
+  `.venv\Scripts\python.exe -m uvicorn v3.app.main:app --host 127.0.0.1 --port 8003 --no-server-header`
+  （`--no-server-header` 不送出 `server: uvicorn` 標頭。）
+- 尚未包含：CSR 前端、Nginx 分流、MES／Database、正式部署。
+
+測試：
+
+```powershell
+.venv\Scripts\python.exe -m pytest v3/tests -q                            # V3 Backend：201 passed
+.venv\Scripts\python.exe -m pytest v1/tests v2/tests labelgen/tests -q    # V2-C Baseline：1475 passed
+.venv\Scripts\python.exe -m pytest -q                                     # V3 Full Regression：1676 passed
+```
+
+`pytest.ini` 的 testpaths 已加入 `v3/tests`，所以不指定路徑的 `pytest -q` 會包含 V3 測試；
+V2-C Baseline 1475 請以上面第二行的明確路徑執行。
