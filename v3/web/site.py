@@ -4,7 +4,8 @@
     `app` are not changed) and adds:
       GET /v3/{ProductType}/{ProductSN}  -> the fixed HTML shell (page.html). No product data is read or embedded:
                                             the browser fetches GET /api/v1/labels/{ProductType}/{ProductSN}.
-      GET /v3-assets/{name}              -> one of 3 whitelisted files, loaded once at startup, fixed MIME types.
+      GET /FIA01/{ProductSN}             -> the same shell (L2-A3 product URL without "/v3"; FIA01 only, no redirect).
+      GET /v3-assets/{name}              -> one of 5 whitelisted files, loaded once at startup, fixed MIME types.
     Everything else (API routes, security headers, JSON errors, 405 + Allow, no /docs, no trailing-slash redirect,
     no CORS, startup data check) comes unchanged from create_app().
 
@@ -33,6 +34,9 @@ ASSET_TYPES = {
     "v3-label.css": "text/css; charset=utf-8",
     "v3-core.js": "text/javascript; charset=utf-8",
     "v3-page.js": "text/javascript; charset=utf-8",
+    # Official ETICA logos (L2-A3): vector paths taken from Etica_LOGO_202411 (PDF), no script / external reference.
+    "etica-logo-combined.svg": "image/svg+xml",
+    "etica-logo.svg": "image/svg+xml",
 }
 
 # Sent with the HTML shell only. The shell has no inline script / style; data is fetched from the same origin.
@@ -48,10 +52,18 @@ def create_site(provider: LabelProvider | None = None) -> FastAPI:
     assets = {name: (ASSETS_DIR / name).read_bytes() for name in ASSET_TYPES}
     page_headers = {**SECURITY_HEADERS, "Content-Security-Policy": CONTENT_SECURITY_POLICY}
 
-    @app.get("/v3/{product_type}/{product_sn}")
-    def product_page(product_type: str, product_sn: str):
+    def shell() -> Response:
         # Same shell for every product: whether the product exists is decided by the API (Demo: HTTP 200 shell).
         return Response(page, media_type="text/html; charset=utf-8", headers=page_headers)
+
+    @app.get("/v3/{product_type}/{product_sn}")
+    def product_page(product_type: str, product_sn: str):
+        return shell()
+
+    # L2-A3: product URL without the version prefix, FIA01 only (case-sensitive). Same shell, same headers, no redirect.
+    @app.get("/FIA01/{product_sn}")
+    def product_page_unversioned(product_sn: str):
+        return shell()
 
     @app.get("/v3-assets/{name}")
     def asset(name: str):

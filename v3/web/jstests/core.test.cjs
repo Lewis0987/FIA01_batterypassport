@@ -435,3 +435,33 @@ test("26 public fields and V2 tables are present", () => {
     }
   }
 });
+
+// ---------------- L2-A3 URL routing: "/FIA01/{ProductSN}" next to the legacy "/v3/{ProductType}/{ProductSN}" ----------------
+
+test("parseProductPath: /FIA01/{SN} gives the same result as /v3/FIA01/{SN} (T46-T48)", () => {
+  for (const sn of ["9875513-04158", "9875513-04159", "9875513-04160", "9875513-04161", "9875513-04162", "9875513-09999"]) {
+    const a = plain(core.parseProductPath("/FIA01/" + sn));
+    const b = plain(core.parseProductPath("/v3/FIA01/" + sn));
+    assert.deepEqual(a, { productType: "FIA01", productSn: sn });
+    assert.deepEqual(a, b);
+  }
+  // same decoding as the legacy path
+  assert.deepEqual(plain(core.parseProductPath("/FIA01/a%20b")), plain(core.parseProductPath("/v3/FIA01/a%20b")));
+  assert.equal(core.parseProductPath("/FIA01/%E0%A4%A"), null);
+});
+
+test("parseProductPath: invalid / non-product paths are rejected (T49)", () => {
+  for (const p of ["/FIA01", "/FIA01/", "/FIA01/x/", "/FIA01/x/y", "/FIA01//x", "//FIA01/x", "/fia01/9875513-04158",
+                   "/Fia01/x", "/FIA02/x", "/NOPE/x", "/v3/v3/FIA01/9875513-04158", "/v4/FIA01/x", "/FIA01/v3/x",
+                   "/api/v1/labels/FIA01/9875513-04158", "/api/v1/health", "/v3-assets/v3-core.js",
+                   "/v3-assets/etica-logo.svg", "/nginx-health", "/__fia01_err/404.html", "FIA01/x", " /FIA01/x"]) {
+    assert.equal(core.parseProductPath(p), null, p);
+  }
+});
+
+test("parseProductPath: legacy /v3/ behaviour unchanged (T47, T50)", () => {
+  // any segment text is still accepted under /v3/ (the API decides), exactly as before
+  assert.deepEqual(plain(core.parseProductPath("/v3/NOPE/x")), { productType: "NOPE", productSn: "x" });
+  assert.deepEqual(plain(core.parseProductPath("/v3/fia01/9875513-04158")), { productType: "fia01", productSn: "9875513-04158" });
+  assert.equal(core.apiUrl("FIA01", "9875513-04158"), "/api/v1/labels/FIA01/9875513-04158");
+});

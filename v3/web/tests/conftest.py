@@ -34,6 +34,8 @@ ASSET_TYPES = {
     "v3-label.css": "text/css; charset=utf-8",
     "v3-core.js": "text/javascript; charset=utf-8",
     "v3-page.js": "text/javascript; charset=utf-8",
+    "etica-logo-combined.svg": "image/svg+xml",   # L2-A3 official logos
+    "etica-logo.svg": "image/svg+xml",
 }
 CSP = ("default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; "
        "base-uri 'none'; form-action 'none'; frame-ancestors 'none'")

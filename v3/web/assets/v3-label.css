@@ -257,3 +257,19 @@ body {
 .retry-button:focus { background: var(--bg); }
 
 .retry-button:disabled { opacity: 0.6; cursor: default; }
+
+/* Official ETICA logos (L2-A3). Height only: width follows the SVG's own aspect ratio (never stretched). */
+.brand-logo,
+.brand-logo-footer {
+  display: block;
+  width: auto;
+  max-width: 100%;
+}
+
+.brand-logo { height: 44px; margin-bottom: 4px; }
+.brand-logo-footer { height: 20px; margin: 0 auto 6px; }
+
+@media (min-width: 600px) {
+  .brand-logo { height: 52px; }
+  .brand-logo-footer { height: 24px; }
+}

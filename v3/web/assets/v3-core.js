@@ -181,9 +181,15 @@
 
   function strings(lang) { return I18N[resolveLang(lang)]; }
 
-  /* Product page path "/v3/{ProductType}/{ProductSN}" -> decoded parts, or null. */
+  /* Product page path -> decoded parts, or null. Two forms, same result for the same product:
+     "/v3/{ProductType}/{ProductSN}" (legacy, unchanged) and "/FIA01/{ProductSN}" (L2-A3: no version prefix, FIA01 only,
+     case-sensitive). Same decoding for both; identifiers are still checked by the API (IDENT_RE / product lookup). */
+  var LEGACY_PRODUCT_PATH = /^\/v3\/([^/]+)\/([^/]+)$/;
+  var PRODUCT_PATH = /^\/(FIA01)\/([^/]+)$/;
+
   function parseProductPath(pathname) {
-    var m = /^\/v3\/([^/]+)\/([^/]+)$/.exec(typeof pathname === "string" ? pathname : "");
+    var p = typeof pathname === "string" ? pathname : "";
+    var m = LEGACY_PRODUCT_PATH.exec(p) || PRODUCT_PATH.exec(p);
     if (!m) { return null; }
     try {
       return { productType: decodeURIComponent(m[1]), productSn: decodeURIComponent(m[2]) };

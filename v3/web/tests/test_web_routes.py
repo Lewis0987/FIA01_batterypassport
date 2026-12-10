@@ -22,7 +22,7 @@ from .conftest import (
 )
 
 API_PATHS = {"/api/v1/health", "/api/v1/labels/{product_type}/{product_sn}"}
-SITE_PATHS = API_PATHS | {"/v3/{product_type}/{product_sn}", "/v3-assets/{name}"}
+SITE_PATHS = API_PATHS | {"/v3/{product_type}/{product_sn}", "/FIA01/{product_sn}", "/v3-assets/{name}"}  # L2-A3: + /FIA01/
 NOT_FOUND = {"ok": False, "error": {"code": "NOT_FOUND", "message": "Not found"}}
 METHOD_NOT_ALLOWED = {"ok": False, "error": {"code": "METHOD_NOT_ALLOWED", "message": "Method not allowed"}}
 
